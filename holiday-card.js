@@ -72,7 +72,7 @@ function draw(translatedName){
  ctx.save();ctx.strokeStyle='#fa5aff';ctx.lineWidth=2;ctx.shadowColor='#ed1cff';ctx.shadowBlur=19;frame(ctx,rx+12,773,rw-24,111,18);ctx.stroke();ctx.restore();
  drawText(ctx,recipient.value.trim(),779,98,565,57,18,'700','#fff0fc',{x:cx,...violet});
  }
- drawText(ctx,body,892,142,565,35,15,'500','#fff3df',{x:cx,serif:true,outline:true});
+ drawText(ctx,body,887,149,565,30,14,'500','#fff3df',{x:cx,serif:true,outline:true});
  if(sender.value.trim()){drawText(ctx,labels[8]||labels[2],1480,38,500,26,16,'500','#ffdf9e',{x:580,serif:true,outline:true});drawText(ctx,sender.value.trim(),1521,86,500,38,15,'700','#fff0cb',{x:580,...gold,outline:true})}
  ctx.save();ctx.shadowColor='#ffcc65';ctx.shadowBlur=18;ctx.fillStyle='#e7ba65';frame(ctx,910,1430,225,225,15);ctx.fill();ctx.restore();
  drawQR(ctx,920,1440);
