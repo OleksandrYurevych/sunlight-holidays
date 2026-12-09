@@ -45,10 +45,10 @@ function draw(){
  drawText(ctx,dateText,355,60,1000,34,21,'500','#f6d58d');
  drawText(ctx,name,424,244,1000,74,24,'800','#fff0ce');
  rule(ctx,684);
- if(recipient.value.trim()){drawText(ctx,labels[1],702,40,970,26,18,'500','#deb879');drawText(ctx,recipient.value.trim(),744,125,970,60,22,'700','#fff2d7')}
+ if(recipient.value.trim()){drawText(ctx,labels[7]||labels[1],702,40,970,26,18,'500','#deb879');drawText(ctx,recipient.value.trim(),744,125,970,60,22,'700','#fff2d7')}
  drawText(ctx,body,891,300,960,42,20,'500','#fff3df');
  rule(ctx,1205);
- if(sender.value.trim()){drawText(ctx,labels[2],1220,35,990,26,17,'500','#d9b77f');drawText(ctx,sender.value.trim(),1257,110,990,43,19,'700','#fff0cb')}
+ if(sender.value.trim()){drawText(ctx,labels[8]||labels[2],1220,35,990,26,17,'500','#d9b77f');drawText(ctx,sender.value.trim(),1257,110,990,43,19,'700','#fff0cb')}
  drawQR(ctx,498,1390);drawText(ctx,'Light of the Sun Holidays',1600,38,1020,24,17,'500','#f3d18e');
  canvas.hidden=false;actions.hidden=false;status.textContent=''
 }
