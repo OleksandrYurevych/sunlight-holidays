@@ -14,18 +14,19 @@ select.replaceChildren(...codes.map(code=>new Option(greetings[code][1]+' '+gree
 select.value=ui[selected]?selected:'en';
 const sourceMaps=new Map(), machineMaps=new Map();
 let worker=null, translator=null, generation=0, observer=null, pending=[], running=0, regionNames=null, regionLocale=null;
-function machine(){const lang=locale();if(!machineMaps.has(lang))machineMaps.set(lang,new Map());return machineMaps.get(lang)}
-function region(code){if(!code)return '';try{if(regionLocale!==locale()){regionNames=new Intl.DisplayNames([locale()],{type:'region'});regionLocale=locale()}return regionNames.of(code)||code}catch(e){return code}}
-function splitName(name,country){const parts=String(name).split(' — ');if(country&&parts.length>1){try{if(window.rowCountry(['',parts[0]])===country||new Intl.DisplayNames(['en'],{type:'region'}).of(country)===parts[0])return [region(country)+' — ',parts.slice(1).join(' — ')]}catch(e){}}return ['',String(name)]}
-function findName(name,country){
- const [prefix,raw]=splitName(name,country),key=norm(raw), lang=locale();
+function machine(lang=locale()){if(!machineMaps.has(lang))machineMaps.set(lang,new Map());return machineMaps.get(lang)}
+function region(code,lang=locale()){if(!code)return '';try{if(regionLocale!==lang){regionNames=new Intl.DisplayNames([lang],{type:'region'});regionLocale=lang}return regionNames.of(code)||code}catch(e){return code}}
+function splitName(name,country,lang=locale()){const parts=String(name).split(' — ');if(country&&parts.length>1){try{if(window.rowCountry(['',parts[0]])===country||new Intl.DisplayNames(['en'],{type:'region'}).of(country)===parts[0])return [region(country,lang)+' — ',parts.slice(1).join(' — ')]}catch(e){}}return ['',String(name)]}
+function findName(name,country,lang=locale()){
+ const [prefix,raw]=splitName(name,country,lang),key=norm(raw);
  if(lang==='en')return {text:String(name),raw,key,known:true};
  const alias=key==='new year'||key==='new year day'?"new year's day":key==='christmas'?'christmas day':key==='labour day'||key==="workers' day"||key==="worker's day"?'labor day':key==='easter'?'easter sunday':key;
  const idx=originalKeys.findIndex(v=>norm(v)===alias);
- const m=sourceMaps.get(lang),hit=(key==='human rights day'?window.SL_HOLIDAY_COPY_I18N?.[lang]?.[4]:null)||(idx>=0?L(42+idx):null)||m?.rows.get((country||'')+'|'+key)||m?.common.get(key)||machine().get(key);
+ const m=sourceMaps.get(lang),hit=(key==='human rights day'?window.SL_HOLIDAY_COPY_I18N?.[lang]?.[4]:key==='international animal rights day'?window.SL_HOLIDAY_LANGUAGE_EXTRA?.[lang]?.[1]:null)||(idx>=0?(ui[lang]||ui.en)[42+idx]:null)||m?.rows.get((country||'')+'|'+key)||m?.common.get(key)||machine(lang).get(key);
  return {text:prefix+(hit||raw),prefix,raw,key,known:!!hit};
 }
-function getName(name,country){return findName(name,country).text}
+function getName(name,country,lang=locale()){return findName(name,country,lang).text}
+async function getNameFor(name,country,lang){let info=findName(name,country,lang);if(info.known)return info.text;if(!sourceMaps.has(lang)&&typeof Worker==='function'){await new Promise(resolve=>{let w;let done=false;const finish=()=>{if(done)return;done=true;clearTimeout(timer);w?.terminate();resolve()};const timer=setTimeout(finish,6000);try{w=new Worker('./holiday-name-worker.js?v=1');w.onmessage=e=>{const d=e.data;if(d.lang===lang&&!d.error)sourceMaps.set(lang,{rows:new Map(d.rows||[]),common:new Map(d.common||[])});finish()};w.onerror=finish;w.postMessage({lang})}catch(e){finish()}})}info=findName(name,country,lang);return info.text}
 function addName(parent,name,country){const span=document.createElement('span');span.className='sl-holiday-name';span.dir='auto';span.title=name;span.dataset.original=name;span.dataset.country=country||'';const info=findName(name,country);span.textContent=info.text;parent.append(span);if(!info.known){span.dataset.untranslated='1';observer?.observe(span)}return span}
 function refreshNames(){for(const span of document.querySelectorAll('.sl-holiday-name')){const info=findName(span.dataset.original,span.dataset.country);span.textContent=info.text;if(info.known){delete span.dataset.untranslated;observer?.unobserve(span)}else{span.dataset.untranslated='1';observer?.observe(span)}}}
 function drain(){
@@ -70,6 +71,6 @@ function apply(){
  storeLang();
 }
 select.addEventListener('change',()=>{apply();startNames(true);const url=new URL(location.href);url.searchParams.set('lang',locale());history.replaceState(null,'',url)});
-window.SLH={L,locale,getName,addName,startNames,apply,region,match:(name,country,q)=>!q||norm(name).includes(q)||norm(getName(name,country)).includes(q)};
+window.SLH={L,locale,getName,getNameFor,addName,startNames,apply,region,match:(name,country,q)=>!q||norm(name).includes(q)||norm(getName(name,country)).includes(q)};
 apply();
 })();
