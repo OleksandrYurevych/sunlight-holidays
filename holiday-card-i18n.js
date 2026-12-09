@@ -8,7 +8,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Download PDF",
     "Could not create the file. Try again.",
     "Congratulations",
-    "With respect"
+    "With respect",
+    "Enter the sender’s name"
   ],
   "uk": [
     "Створити листівку",
@@ -19,7 +20,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Завантажити PDF",
     "Не вдалося створити файл. Спробуйте ще раз.",
     "Вітаємо",
-    "З повагою"
+    "З повагою",
+    "Введіть ім’я відправника листівки"
   ],
   "ru": [
     "Создать открытку",
@@ -30,7 +32,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Скачать PDF",
     "Не удалось создать файл. Попробуйте ещё раз.",
     "Поздравляем",
-    "С уважением"
+    "С уважением",
+    "Введите имя отправителя открытки"
   ],
   "pl": [
     "Utwórz kartkę",
@@ -41,7 +44,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Pobierz PDF",
     "Nie udało się utworzyć pliku. Spróbuj ponownie.",
     "Gratulujemy",
-    "Z wyrazami szacunku"
+    "Z wyrazami szacunku",
+    "Wpisz imię nadawcy kartki"
   ],
   "de": [
     "Grußkarte erstellen",
@@ -52,7 +56,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "PDF herunterladen",
     "Datei konnte nicht erstellt werden. Erneut versuchen.",
     "Herzlichen Glückwunsch",
-    "Mit freundlichen Grüßen"
+    "Mit freundlichen Grüßen",
+    "Namen des Absenders eingeben"
   ],
   "ar": [
     "إنشاء بطاقة تهنئة",
@@ -63,7 +68,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "تنزيل PDF",
     "تعذر إنشاء الملف. حاول مرة أخرى.",
     "نهنئكم",
-    "مع خالص الاحترام"
+    "مع خالص الاحترام",
+    "أدخل اسم مُرسل البطاقة"
   ],
   "fr": [
     "Créer une carte",
@@ -74,7 +80,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Télécharger PDF",
     "Impossible de créer le fichier. Réessayez.",
     "Félicitations",
-    "Avec tout notre respect"
+    "Avec tout notre respect",
+    "Saisissez le nom de l’expéditeur"
   ],
   "es": [
     "Crear tarjeta",
@@ -85,7 +92,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Descargar PDF",
     "No se pudo crear el archivo. Inténtalo de nuevo.",
     "¡Felicidades!",
-    "Con todo nuestro respeto"
+    "Con todo nuestro respeto",
+    "Introduce el nombre del remitente"
   ],
   "it": [
     "Crea biglietto",
@@ -96,7 +104,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Scarica PDF",
     "Impossibile creare il file. Riprova.",
     "Congratulazioni",
-    "Con stima"
+    "Con stima",
+    "Inserisci il nome del mittente"
   ],
   "pt": [
     "Criar cartão",
@@ -107,7 +116,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Descarregar PDF",
     "Não foi possível criar o ficheiro. Tenta novamente.",
     "Parabéns",
-    "Com estima"
+    "Com estima",
+    "Introduza o nome do remetente"
   ],
   "ro": [
     "Creează o felicitare",
@@ -118,7 +128,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Descarcă PDF",
     "Fișierul nu a putut fi creat. Încearcă din nou.",
     "Felicitări",
-    "Cu respect"
+    "Cu respect",
+    "Introduceți numele expeditorului"
   ],
   "hy": [
     "Ստեղծել բացիկ",
@@ -129,7 +140,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Ներբեռնել PDF",
     "Չհաջողվեց ստեղծել ֆայլը։ Փորձեք կրկին։",
     "Շնորհավորում ենք",
-    "Հարգանքով"
+    "Հարգանքով",
+    "Մուտքագրեք բացիկն ուղարկողի անունը"
   ],
   "ka": [
     "მისალოცი ბარათის შექმნა",
@@ -140,7 +152,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "PDF ჩამოტვირთვა",
     "ფაილის შექმნა ვერ მოხერხდა. სცადეთ ხელახლა.",
     "გილოცავთ",
-    "პატივისცემით"
+    "პატივისცემით",
+    "შეიყვანეთ ბარათის გამომგზავნის სახელი"
   ],
   "tr": [
     "Tebrik kartı oluştur",
@@ -151,7 +164,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "PDF indir",
     "Dosya oluşturulamadı. Tekrar deneyin.",
     "Tebrik ederiz",
-    "Saygılarımızla"
+    "Saygılarımızla",
+    "Kartı gönderen kişinin adını girin"
   ],
   "el": [
     "Δημιουργία ευχετήριας κάρτας",
@@ -162,7 +176,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Λήψη PDF",
     "Δεν ήταν δυνατή η δημιουργία αρχείου. Δοκιμάστε ξανά.",
     "Συγχαρητήρια",
-    "Με εκτίμηση"
+    "Με εκτίμηση",
+    "Εισαγάγετε το όνομα του αποστολέα"
   ],
   "nl": [
     "Wenskaart maken",
@@ -173,7 +188,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "PDF downloaden",
     "Bestand kon niet worden gemaakt. Probeer opnieuw.",
     "Gefeliciteerd",
-    "Met vriendelijke groet"
+    "Met vriendelijke groet",
+    "Vul de naam van de afzender in"
   ],
   "cs": [
     "Vytvořit přání",
@@ -184,7 +200,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Stáhnout PDF",
     "Soubor nelze vytvořit. Zkuste to znovu.",
     "Blahopřejeme",
-    "S úctou"
+    "S úctou",
+    "Zadejte jméno odesílatele přání"
   ],
   "sk": [
     "Vytvoriť blahoželanie",
@@ -195,7 +212,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Stiahnuť PDF",
     "Súbor sa nepodarilo vytvoriť. Skúste znova.",
     "Blahoželáme",
-    "S úctou"
+    "S úctou",
+    "Zadajte meno odosielateľa pohľadnice"
   ],
   "hu": [
     "Üdvözlőkártya készítése",
@@ -206,7 +224,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "PDF letöltése",
     "A fájl létrehozása sikertelen. Próbáld újra.",
     "Gratulálunk",
-    "Tisztelettel"
+    "Tisztelettel",
+    "Adja meg a feladó nevét"
   ],
   "sv": [
     "Skapa gratulationskort",
@@ -217,7 +236,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Ladda ner PDF",
     "Filen kunde inte skapas. Försök igen.",
     "Gratulerar",
-    "Med vänliga hälsningar"
+    "Med vänliga hälsningar",
+    "Ange avsändarens namn"
   ],
   "bg": [
     "Създай картичка",
@@ -228,7 +248,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Изтегли PDF",
     "Файлът не можа да бъде създаден. Опитайте отново.",
     "Поздравяваме",
-    "С уважение"
+    "С уважение",
+    "Въведете името на подателя на картичката"
   ],
   "az": [
     "Təbrik kartı yarat",
@@ -239,7 +260,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "PDF yüklə",
     "Fayl yaradıla bilmədi. Yenidən cəhd edin.",
     "Təbrik edirik",
-    "Hörmətlə"
+    "Hörmətlə",
+    "Kartı göndərənin adını daxil edin"
   ],
   "zh-Hans": [
     "制作贺卡",
@@ -250,7 +272,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "下载 PDF",
     "无法生成文件，请重试。",
     "诚挚祝贺",
-    "谨致敬意"
+    "谨致敬意",
+    "请输入贺卡发送者的姓名"
   ],
   "ja": [
     "グリーティングカード作成",
@@ -261,7 +284,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "PDFをダウンロード",
     "ファイルを作成できませんでした。再試行してください。",
     "お祝い申し上げます",
-    "敬意を込めて"
+    "敬意を込めて",
+    "カードの差出人の名前を入力してください"
   ],
   "ko": [
     "축하 카드 만들기",
@@ -272,7 +296,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "PDF 다운로드",
     "파일을 만들 수 없습니다. 다시 시도하세요.",
     "축하합니다",
-    "존경을 담아"
+    "존경을 담아",
+    "카드를 보내는 사람의 이름을 입력하세요"
   ],
   "he": [
     "יצירת כרטיס ברכה",
@@ -283,7 +308,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "הורדת PDF",
     "לא ניתן ליצור את הקובץ. נסו שוב.",
     "ברכות",
-    "בכבוד רב"
+    "בכבוד רב",
+    "הזינו את שם שולח הכרטיס"
   ],
   "hi": [
     "शुभकामना कार्ड बनाएँ",
@@ -294,7 +320,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "PDF डाउनलोड करें",
     "फ़ाइल नहीं बन सकी। फिर प्रयास करें।",
     "हार्दिक बधाई",
-    "सादर"
+    "सादर",
+    "कार्ड भेजने वाले का नाम दर्ज करें"
   ],
   "id": [
     "Buat kartu ucapan",
@@ -305,7 +332,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Unduh PDF",
     "File gagal dibuat. Coba lagi.",
     "Selamat",
-    "Hormat kami"
+    "Hormat kami",
+    "Masukkan nama pengirim kartu"
   ],
   "vi": [
     "Tạo thiệp chúc mừng",
@@ -316,7 +344,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Tải PDF",
     "Không thể tạo tệp. Hãy thử lại.",
     "Xin chúc mừng",
-    "Trân trọng"
+    "Trân trọng",
+    "Nhập tên người gửi thiệp"
   ],
   "sw": [
     "Tengeneza kadi ya salamu",
@@ -327,7 +356,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Pakua PDF",
     "Faili halikuundwa. Jaribu tena.",
     "Hongera",
-    "Kwa heshima"
+    "Kwa heshima",
+    "Weka jina la mtumaji wa kadi"
   ],
   "fa": [
     "ساخت کارت تبریک",
@@ -338,7 +368,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "دانلود PDF",
     "فایل ساخته نشد. دوباره تلاش کنید.",
     "تبریک می‌گوییم",
-    "با احترام"
+    "با احترام",
+    "نام فرستنده کارت را وارد کنید"
   ],
   "ur": [
     "مبارک باد کا کارڈ بنائیں",
@@ -349,7 +380,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "PDF ڈاؤن لوڈ کریں",
     "فائل نہیں بن سکی۔ دوبارہ کوشش کریں۔",
     "مبارک باد",
-    "با احترام"
+    "با احترام",
+    "کارڈ بھیجنے والے کا نام درج کریں"
   ],
   "bn": [
     "শুভেচ্ছা কার্ড তৈরি করুন",
@@ -360,7 +392,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "PDF ডাউনলোড",
     "ফাইল তৈরি করা যায়নি। আবার চেষ্টা করুন।",
     "আন্তরিক অভিনন্দন",
-    "সশ্রদ্ধ শুভেচ্ছা"
+    "সশ্রদ্ধ শুভেচ্ছা",
+    "কার্ড প্রেরকের নাম লিখুন"
   ],
   "th": [
     "สร้างการ์ดอวยพร",
@@ -371,7 +404,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "ดาวน์โหลด PDF",
     "ไม่สามารถสร้างไฟล์ได้ โปรดลองอีกครั้ง",
     "ขอแสดงความยินดี",
-    "ด้วยความเคารพ"
+    "ด้วยความเคารพ",
+    "กรอกชื่อผู้ส่งการ์ด"
   ],
   "ms": [
     "Cipta kad ucapan",
@@ -382,7 +416,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Muat turun PDF",
     "Fail tidak dapat dicipta. Cuba lagi.",
     "Tahniah",
-    "Dengan hormat"
+    "Dengan hormat",
+    "Masukkan nama pengirim kad"
   ],
   "fil": [
     "Gumawa ng greeting card",
@@ -393,7 +428,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "I-download ang PDF",
     "Hindi magawa ang file. Subukan muli.",
     "Maligayang pagbati",
-    "Nang may paggalang"
+    "Nang may paggalang",
+    "Ilagay ang pangalan ng nagpadala ng card"
   ],
   "nb": [
     "Lag gratulasjonskort",
@@ -404,7 +440,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Last ned PDF",
     "Filen kunne ikke opprettes. Prøv igjen.",
     "Gratulerer",
-    "Med vennlig hilsen"
+    "Med vennlig hilsen",
+    "Skriv inn avsenderens navn"
   ],
   "da": [
     "Opret lykønskningskort",
@@ -415,7 +452,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Download PDF",
     "Filen kunne ikke oprettes. Prøv igen.",
     "Tillykke",
-    "Med venlig hilsen"
+    "Med venlig hilsen",
+    "Indtast afsenderens navn"
   ],
   "fi": [
     "Luo onnittelukortti",
@@ -426,7 +464,8 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Lataa PDF",
     "Tiedostoa ei voitu luoda. Yritä uudelleen.",
     "Onnittelut",
-    "Kunnioittavasti"
+    "Kunnioittavasti",
+    "Kirjoita kortin lähettäjän nimi"
   ],
   "sr": [
     "Направи честитку",
@@ -437,6 +476,7 @@ window.SL_HOLIDAY_CARD_I18N = {
     "Преузми PDF",
     "Датотека није направљена. Покушајте поново.",
     "Честитамо",
-    "С поштовањем"
+    "С поштовањем",
+    "Унесите име пошиљаоца честитке"
   ]
 };
