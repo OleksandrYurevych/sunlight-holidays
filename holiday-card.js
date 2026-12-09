@@ -19,7 +19,7 @@ const actions=el('div','sl-card-actions');actions.hidden=true;const png=el('butt
 const status=el('p','sl-card-status');status.setAttribute('role','status');status.setAttribute('aria-live','polite');
 dialog.append(head,form,canvas,actions,status);document.body.append(dialog);
 const logo=new Image();logo.src='./gift.svg';let active=null;
-function labels(){const a=dict();title.textContent='💌 '+a[0];rtext.textContent=a[1];stext.textContent=a[2];generate.textContent=a[3];png.textContent=a[4];pdf.textContent=a[5];close.setAttribute('aria-label',greetings()[6]);canvas.setAttribute('aria-label',a[0]);dialog.dir=rtl()?'rtl':'ltr'}
+function labels(){const a=dict();title.textContent='💌 '+a[0];rtext.textContent=a[1];stext.textContent=a[8]+' ('+(a[9]||a[2])+')';generate.textContent=a[3];png.textContent=a[4];pdf.textContent=a[5];close.setAttribute('aria-label',greetings()[6]);canvas.setAttribute('aria-label',a[0]);dialog.dir=rtl()?'rtl':'ltr'}
 function nameOf(item){const n=item.article?.querySelector('.sl-holiday-name');return n?.dataset.original===item.name?n.textContent:SLH.getName(item.name,item.country)}
 function textParts(value){try{return [...new Intl.Segmenter(lang(),{granularity:'word'}).segment(value)].map(v=>v.segment)}catch(e){return value.split(/(\s+)/)}}
 function chars(value){try{return [...new Intl.Segmenter(lang(),{granularity:'grapheme'}).segment(value)].map(v=>v.segment)}catch(e){return Array.from(value)}}
