@@ -13,8 +13,9 @@ const close=document.createElement('button');close.type='button';close.textConte
 head.append(heading,close);
 const preview=document.createElement('textarea');preview.readOnly=true;preview.rows=6;preview.dir='auto';
 const copy=document.createElement('button');copy.type='button';copy.className='sl-holiday-copy-action';
+const cardBtn=document.createElement('button');cardBtn.type='button';cardBtn.className='sl-holiday-copy-card';
 const status=document.createElement('p');status.className='sl-holiday-copy-status';status.setAttribute('role','status');status.setAttribute('aria-live','polite');
-dialog.setAttribute('aria-labelledby',heading.id);dialog.append(head,preview,copy,status);document.body.append(dialog);
+dialog.setAttribute('aria-labelledby',heading.id);dialog.append(head,preview,copy,status,cardBtn);document.body.append(dialog);
 function holidayName(item){const current=item.article?.querySelector('.sl-holiday-name');return current?.dataset.original===item.name?current.textContent:SLH.getName(item.name,item.country)}
 function makeMessage(item){
  const row=words(), name=holidayName(item), now=new Date();
@@ -26,7 +27,7 @@ function makeMessage(item){
  const solemn=/holocaust|genocide|victims?|mourning|remembrance|commemoration|memorial day|martyrs?|disaster|tragedy/i.test(item.name);
  return sentence+'\n'+(solemn?row[5]:row[2]+'\n'+ui()[7]);
 }
-function redraw(){if(!active)return;heading.textContent=words()[3];close.setAttribute('aria-label',ui()[6]);copy.textContent='📑 '+ui()[3];preview.setAttribute('aria-label',heading.textContent);preview.value=makeMessage(active);status.textContent=''}
+function redraw(){if(!active)return;heading.textContent=words()[3];close.setAttribute('aria-label',ui()[6]);copy.textContent='📑 '+ui()[3];const cardWords=window.SL_HOLIDAY_CARD_I18N?.[lang()]||window.SL_HOLIDAY_CARD_I18N?.en;cardBtn.textContent='💌 '+(cardWords?.[3]||'Generate card');cardBtn.hidden=typeof window.SLHolidayCard?.open!=='function';preview.setAttribute('aria-label',heading.textContent);preview.value=makeMessage(active);status.textContent=''}
 function open(item){active=item;revision++;redraw();if(!dialog.open){if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','')}}
 function dismiss(){revision++;active=null;if(typeof dialog.close==='function')dialog.close();else dialog.removeAttribute('open')}
 close.onclick=dismiss;
@@ -42,6 +43,7 @@ async function copyText(){
  if(ok){status.textContent='✓ '+ui()[5];copy.textContent='✓ '+ui()[5]}else{preview.focus();preview.select()}
 }
 copy.onclick=copyText;
+cardBtn.onclick=()=>{if(!active||typeof window.SLHolidayCard?.open!=='function')return;const item=active;dismiss();window.SLHolidayCard.open(item)};
 document.getElementById('lang').addEventListener('change',()=>{if(active){revision++;redraw()}});
 function button(article,date,name,country,year){
  if(!/^\d{2}-\d{2}$/.test(date||'')||!Number.isInteger(year))return null;
