@@ -55,7 +55,7 @@ function startNames(gesture=false){
  if(lang==='en')return;
  if(!sourceMaps.has(lang)&&typeof Worker==='function'){
   try{const w=new Worker('./holiday-name-worker.js?v=1');worker=w;
-   w.onmessage=e=>{if(ep!==generation)return;const d=e.data;if(d.lang===lang&&!d.error){sourceMaps.set(lang,{rows:new Map(d.rows||[]),common:new Map(d.common||[])});refreshNames()}w.terminate();if(worker===w)worker=null};
+   w.onmessage=e=>{if(ep!==generation)return;const d=e.data;if(d.lang===lang&&!d.error){sourceMaps.set(lang,{rows:new Map(d.rows||[]),common:new Map(d.common||[])});if(document.getElementById('holidaySearch')?.value.trim()&&typeof window.renderHolidays==='function'){window.renderHolidays()}else{refreshNames()}}w.terminate();if(worker===w)worker=null};
    w.onerror=()=>{w.terminate();if(worker===w)worker=null};
   }catch(e){}
  }
