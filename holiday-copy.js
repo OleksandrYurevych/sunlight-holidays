@@ -25,7 +25,7 @@ function makeMessage(item,target=lang(),translatedName){
  const sentence=row[today?0:1].replace(/\{(date|name)\}/g,(_,k)=>k==='date'?dateText:name);
  // Condolence and remembrance days need respectful wording, not congratulations.
  const solemn=/holocaust|genocide|victims?|mourning|remembrance|commemoration|memorial day|martyrs?|disaster|tragedy/i.test(item.name);
- return sentence+'\n'+(solemn?row[5]:row[2]+'\n'+(window.SL_GREETING_DATA[target]||window.SL_GREETING_DATA.en)[7]);
+ return sentence+'\n'+(solemn?row[5]:row[2]+'\n'+(row[6]||(window.SL_GREETING_DATA[target]||window.SL_GREETING_DATA.en)[7]));
 }
 function redraw(){if(!active)return;heading.textContent=words()[3];close.setAttribute('aria-label',ui()[6]);copy.textContent='📑 '+ui()[3];const cardWords=window.SL_HOLIDAY_CARD_I18N?.[lang()]||window.SL_HOLIDAY_CARD_I18N?.en;cardBtn.textContent='💌 '+(cardWords?.[3]||'Generate card');cardBtn.hidden=typeof window.SLHolidayCard?.open!=='function';preview.setAttribute('aria-label',heading.textContent);preview.value=makeMessage(active);status.textContent=''}
 function open(item){active=item;revision++;redraw();if(!dialog.open){if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','')}}
