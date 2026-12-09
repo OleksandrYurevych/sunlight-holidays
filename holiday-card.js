@@ -29,15 +29,33 @@ function frame(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,
 function sun(ctx,x,y,r){ctx.save();ctx.strokeStyle='#ffcc68';ctx.lineWidth=4;ctx.shadowColor='#ffc24f';ctx.shadowBlur=18;for(let i=0;i<16;i++){const a=i*Math.PI/8;ctx.beginPath();ctx.moveTo(x+Math.cos(a)*(r+10),y+Math.sin(a)*(r+10));ctx.lineTo(x+Math.cos(a)*(r+25),y+Math.sin(a)*(r+25));ctx.stroke()}const g=ctx.createRadialGradient(x-r*.25,y-r*.3,3,x,y,r);g.addColorStop(0,'#fff8d4');g.addColorStop(.6,'#ffd475');g.addColorStop(1,'#d78926');ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();ctx.restore()}
 function rule(ctx,y){const g=ctx.createLinearGradient(160,y,1040,y);g.addColorStop(0,'#d8a64600');g.addColorStop(.5,'#ffe5a0');g.addColorStop(1,'#d8a64600');ctx.strokeStyle=g;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(160,y);ctx.lineTo(1040,y);ctx.stroke()}
 function drawQR(ctx,x,y){const unit=5;ctx.fillStyle='#fff';ctx.fillRect(x,y,QR.length*unit,QR.length*unit);ctx.fillStyle='#000';QR.forEach((row,j)=>[...row].forEach((bit,i)=>{if(bit==='1')ctx.fillRect(x+i*unit,y+j*unit,unit,unit)}))}
+function botanical(ctx,x,y,angle,scale){
+ ctx.save();ctx.translate(x,y);ctx.rotate(angle);ctx.scale(scale,scale);
+ ctx.lineCap='round';ctx.lineJoin='round';
+ const stem=ctx.createLinearGradient(0,0,130,205);stem.addColorStop(0,'#e8c887');stem.addColorStop(1,'#548b76');
+ ctx.strokeStyle=stem;ctx.lineWidth=2.8;ctx.beginPath();ctx.moveTo(0,0);ctx.bezierCurveTo(12,65,68,116,126,200);ctx.stroke();
+ function leaf(x,y,a,len){ctx.save();ctx.translate(x,y);ctx.rotate(a);const g=ctx.createLinearGradient(0,-10,len,10);g.addColorStop(0,'#b0c3a0');g.addColorStop(1,'#467c70');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(len*.42,-len*.29,len,0);ctx.quadraticCurveTo(len*.48,len*.27,0,0);ctx.fill();ctx.strokeStyle='#d9cb8caa';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(len*.85,0);ctx.stroke();ctx.restore()}
+ function flower(x,y,r,petals,tint){ctx.save();ctx.translate(x,y);for(let j=0;j<petals;j++){ctx.rotate(Math.PI*2/petals);const g=ctx.createLinearGradient(0,0,0,-r);g.addColorStop(0,'#d9a45b');g.addColorStop(.48,tint);g.addColorStop(1,'#fff5d4');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(0,0);ctx.bezierCurveTo(-r*.7,-r*.4,-r*.45,-r,0,-r);ctx.bezierCurveTo(r*.45,-r,r*.7,-r*.4,0,0);ctx.fill()}ctx.fillStyle='#d9a24b';ctx.beginPath();ctx.arc(0,0,r*.19,0,Math.PI*2);ctx.fill();ctx.fillStyle='#fff0ad';for(let j=0;j<8;j++){ctx.beginPath();ctx.arc(Math.cos(j*Math.PI/4)*r*.12,Math.sin(j*Math.PI/4)*r*.12,1.8,0,Math.PI*2);ctx.fill()}ctx.restore()}
+ leaf(13,42,-.65,59);leaf(31,75,2.85,53);leaf(56,110,-.62,70);leaf(77,140,2.95,57);leaf(101,170,-.45,53);
+ flower(1,3,31,8,'#ecd39a');flower(48,77,24,7,'#c9d9cb');flower(117,191,20,7,'#f1d79c');
+ ctx.restore()
+}
+function signatureBackdrop(ctx){
+ const bg=ctx.createLinearGradient(0,0,W,H);bg.addColorStop(0,'#102d39');bg.addColorStop(.48,'#182337');bg.addColorStop(1,'#132c31');ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+ const glow=ctx.createRadialGradient(600,175,12,600,175,850);glow.addColorStop(0,'#f7d48c29');glow.addColorStop(.48,'#52958a12');glow.addColorStop(1,'#10223000');ctx.fillStyle=glow;ctx.fillRect(0,0,W,H);
+ // Flowing light strands remain outside the text area.
+ ctx.save();ctx.globalAlpha=.34;for(let i=0;i<7;i++){ctx.lineWidth=1.6;ctx.strokeStyle=i%2?'#77b5a7':'#d4bb77';ctx.beginPath();ctx.moveTo(0,270+i*21);ctx.bezierCurveTo(76,570+i*30,-32,1090+i*22,0,1390+i*20);ctx.stroke();ctx.beginPath();ctx.moveTo(W,270+i*21);ctx.bezierCurveTo(W-76,570+i*30,W+32,1090+i*22,W,1390+i*20);ctx.stroke()}ctx.restore();
+ botanical(ctx,94,95,-.28,.85);botanical(ctx,W-94,95,Math.PI/2+.28,.85);
+ botanical(ctx,94,H-95,-Math.PI/2-.28,.85);botanical(ctx,W-94,H-95,Math.PI+.28,.85);
+ for(let i=0;i<72;i++){const x=76+(i*197%1048),y=80+(i*331%1520);if(x>165&&x<1035&&y>315&&y<1440)continue;ctx.fillStyle=i%3===0?'#ffe8a9aa':'#c3e3d43c';ctx.beginPath();ctx.arc(x,y,i%3+1,0,Math.PI*2);ctx.fill()}
+}
 function draw(){
  if(!active)return;const ctx=canvas.getContext('2d');if(!ctx)throw Error('Canvas unavailable');
  const labels=dict(), name=nameOf(active), parts=SLHolidayCopy.makeMessage(active).split('\n'), body=parts.slice(1).join('\n');
  const [month,day]=active.date.split('-').map(Number),date=new Date(active.year,month-1,day,12);
  const dateText=new Intl.DateTimeFormat(lang(),{day:'numeric',month:'long',year:'numeric',calendar:'gregory'}).format(date);
- const background=ctx.createLinearGradient(0,0,W,H);background.addColorStop(0,'#100e21');background.addColorStop(.5,'#3b1737');background.addColorStop(1,'#101729');ctx.fillStyle=background;ctx.fillRect(0,0,W,H);
- const halo=ctx.createRadialGradient(600,210,20,600,210,700);halo.addColorStop(0,'#ffc16830');halo.addColorStop(1,'#ffc16800');ctx.fillStyle=halo;ctx.fillRect(0,0,W,H);
- for(let i=0;i<80;i++){const x=80+(i*197%1040),y=85+(i*331%1510);if(x>170&&x<1030&&y>300&&y<1430)continue;ctx.fillStyle=i%3===0?'#ffe8a9aa':'#f8ce683c';ctx.beginPath();ctx.arc(x,y,i%4+1,0,Math.PI*2);ctx.fill()}
- const edge=ctx.createLinearGradient(0,0,W,H);edge.addColorStop(0,'#fff1a8');edge.addColorStop(.35,'#ee9d4d');edge.addColorStop(.65,'#e97dce');edge.addColorStop(1,'#ffe6a3');ctx.save();ctx.strokeStyle=edge;ctx.lineWidth=5;ctx.shadowColor='#ffcc6a';ctx.shadowBlur=25;frame(ctx,38,38,W-76,H-76,46);ctx.stroke();ctx.shadowBlur=0;ctx.lineWidth=1.5;ctx.strokeStyle='#e6bb6a88';frame(ctx,58,58,W-116,H-116,35);ctx.stroke();ctx.restore();
+ signatureBackdrop(ctx);
+ const edge=ctx.createLinearGradient(0,0,W,H);edge.addColorStop(0,'#fff1a8');edge.addColorStop(.35,'#ee9d4d');edge.addColorStop(.65,'#92c5b1');edge.addColorStop(1,'#ffe6a3');ctx.save();ctx.strokeStyle=edge;ctx.lineWidth=5;ctx.shadowColor='#ffcc6a';ctx.shadowBlur=25;frame(ctx,38,38,W-76,H-76,46);ctx.stroke();ctx.shadowBlur=0;ctx.lineWidth=1.5;ctx.strokeStyle='#e6bb6a88';frame(ctx,58,58,W-116,H-116,35);ctx.stroke();ctx.restore();
  sun(ctx,600,145,42);
  if(logo.complete&&logo.naturalWidth){ctx.save();ctx.shadowColor='#e7bb64';ctx.shadowBlur=14;ctx.drawImage(logo,555,101,90,90);ctx.restore()}
  drawText(ctx,'LIGHT OF THE SUN',219,54,1020,42,27,'700','#ffe3a1');
