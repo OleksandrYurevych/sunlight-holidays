@@ -25,7 +25,7 @@ function nameOf(item){const n=item.article?.querySelector('.sl-holiday-name');re
 function textParts(value){try{return [...new Intl.Segmenter(lang(),{granularity:'word'}).segment(value)].map(v=>v.segment)}catch(e){return value.split(/(\s+)/)}}
 function chars(value){try{return [...new Intl.Segmenter(lang(),{granularity:'grapheme'}).segment(value)].map(v=>v.segment)}catch(e){return Array.from(value)}}
 function wrap(ctx,text,max){const lines=[];for(const p of String(text).split('\n')){let line='';for(const part of textParts(p)){if(ctx.measureText(line+part).width<=max){line+=part;continue}if(line.trim()){lines.push(line.trim());line=''}if(ctx.measureText(part).width<=max){line=part.trimStart();continue}for(const c of chars(part)){if(line&&ctx.measureText(line+c).width>max){lines.push(line);line=''}line+=c}}lines.push(line.trim())}return lines}
-function drawText(ctx,text,top,height,maxWidth,size,min,weight,color,opts={}){ctx.save();let lines,leading;for(let n=size;n>=min;n--){ctx.font=weight+' '+n+'px '+(opts.serif?'Georgia, Times New Roman, serif, system-ui':'system-ui, sans-serif');leading=n*1.34;lines=wrap(ctx,text,maxWidth);if(lines.length*leading<=height)break}if(lines.length*leading>height)throw Error('Text exceeds available space');ctx.fillStyle=color;ctx.textAlign='center';ctx.textBaseline='middle';ctx.direction=rtl()?'rtl':'ltr';const y=top+(height-lines.length*leading)/2+leading/2;ctx.shadowColor=opts.glow||'#000';ctx.shadowBlur=opts.glow?18:5;lines.forEach((line,i)=>ctx.fillText(line,opts.x||W/2,y+i*leading,maxWidth));ctx.restore()}
+function drawText(ctx,text,top,height,maxWidth,size,min,weight,color,opts={}){ctx.save();let lines,leading;for(let n=size;n>=min;n--){ctx.font=weight+' '+n+'px '+(opts.serif?'Georgia, Times New Roman, serif, system-ui':'system-ui, sans-serif');leading=n*1.34;lines=wrap(ctx,text,maxWidth);if(lines.length*leading<=height)break}if(lines.length*leading>height)throw Error('Text exceeds available space');ctx.fillStyle=color;ctx.textAlign='center';ctx.textBaseline='middle';ctx.direction=rtl()?'rtl':'ltr';const y=top+(height-lines.length*leading)/2+leading/2;ctx.shadowColor=opts.glow||'#000';ctx.shadowBlur=opts.glow?18:5;lines.forEach((line,i)=>{if(opts.outline){ctx.save();ctx.shadowBlur=0;ctx.lineJoin='round';ctx.lineWidth=3;ctx.strokeStyle='rgba(15,8,25,.85)';ctx.strokeText(line,opts.x||W/2,y+i*leading,maxWidth);ctx.restore()}ctx.fillText(line,opts.x||W/2,y+i*leading,maxWidth)});ctx.restore()}
 function frame(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()}
 function sun(ctx,x,y,r){ctx.save();ctx.strokeStyle='#ffcc68';ctx.lineWidth=4;ctx.shadowColor='#ffc24f';ctx.shadowBlur=18;for(let i=0;i<16;i++){const a=i*Math.PI/8;ctx.beginPath();ctx.moveTo(x+Math.cos(a)*(r+10),y+Math.sin(a)*(r+10));ctx.lineTo(x+Math.cos(a)*(r+25),y+Math.sin(a)*(r+25));ctx.stroke()}const g=ctx.createRadialGradient(x-r*.25,y-r*.3,3,x,y,r);g.addColorStop(0,'#fff8d4');g.addColorStop(.6,'#ffd475');g.addColorStop(1,'#d78926');ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();ctx.restore()}
 function rule(ctx,y){const g=ctx.createLinearGradient(160,y,1040,y);g.addColorStop(0,'#d8a64600');g.addColorStop(.5,'#ffe5a0');g.addColorStop(1,'#d8a64600');ctx.strokeStyle=g;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(160,y);ctx.lineTo(1040,y);ctx.stroke()}
@@ -59,20 +59,21 @@ function draw(translatedName){
  ctx.drawImage(signatureArt,0,0,W,H);
  const gold={serif:true,glow:'#e8a239'},violet={serif:true,glow:'#e62dff'};
  function panel(x,y,w,h,alpha){ctx.save();frame(ctx,x,y,w,h,24);ctx.fillStyle='rgba(13,9,30,'+alpha+')';ctx.fill();ctx.restore()}
- panel(170,303,860,400,.68);
+ // Leave the mountain landscape visible; use a small translucent veil only behind the date.
+ panel(390,378,420,102,.16);
  drawText(ctx,'LIGHT OF THE SUN',312,64,820,46,27,'700','#ffe3a1',gold);
  drawText(ctx,(window.SL_HOLIDAY_UI[lang()]||window.SL_HOLIDAY_UI.en)[0],380,42,820,30,18,'500','#ffdc88',gold);
  drawText(ctx,dateText,426,51,800,30,18,'500','#fff3d2',gold);
  drawText(ctx,name,488,205,810,67,20,'700','#fff0bc',gold);
- const rx=390,rw=650,cx=715;
- panel(rx,716,rw,328,.8);
+ const rx=410,rw=610,cx=715;
+ panel(rx,724,rw,312,.24);
  if(recipient.value.trim()){
- drawText(ctx,labels[7]||labels[1],726,40,620,26,16,'500','#ffdf9e',{x:cx,serif:true});
+ drawText(ctx,labels[7]||labels[1],726,40,570,26,16,'500','#ffdf9e',{x:cx,serif:true});
  ctx.save();ctx.strokeStyle='#fa5aff';ctx.lineWidth=2;ctx.shadowColor='#ed1cff';ctx.shadowBlur=19;frame(ctx,rx+12,773,rw-24,111,18);ctx.stroke();ctx.restore();
- drawText(ctx,recipient.value.trim(),779,98,610,57,18,'700','#fff0fc',{x:cx,...violet});
+ drawText(ctx,recipient.value.trim(),779,98,565,57,18,'700','#fff0fc',{x:cx,...violet});
  }
- drawText(ctx,body,892,142,610,35,15,'500','#fff3df',{x:cx,serif:true});
- if(sender.value.trim()){panel(280,1475,600,145,.84);drawText(ctx,labels[8]||labels[2],1480,38,560,26,16,'500','#ffdf9e',{x:580,serif:true});drawText(ctx,sender.value.trim(),1521,86,560,38,15,'700','#fff0cb',{x:580,...gold})}
+ drawText(ctx,body,892,142,565,35,15,'500','#fff3df',{x:cx,serif:true,outline:true});
+ if(sender.value.trim()){drawText(ctx,labels[8]||labels[2],1480,38,500,26,16,'500','#ffdf9e',{x:580,serif:true,outline:true});drawText(ctx,sender.value.trim(),1521,86,500,38,15,'700','#fff0cb',{x:580,...gold,outline:true})}
  ctx.save();ctx.shadowColor='#ffcc65';ctx.shadowBlur=18;ctx.fillStyle='#e7ba65';frame(ctx,910,1430,225,225,15);ctx.fill();ctx.restore();
  drawQR(ctx,920,1440);
  drawText(ctx,'Light of the Sun Holidays',1630,28,630,20,15,'500','#ffdf91',{x:580,serif:true});
