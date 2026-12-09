@@ -95,5 +95,5 @@ close.onclick=closeCard;dialog.addEventListener('close',()=>{active=null;recipie
 document.getElementById('lang').addEventListener('change',()=>{if(active){labels();canvas.hidden=actions.hidden=true}});
 function open(item){active=item;labels();recipient.value=sender.value='';canvas.hidden=actions.hidden=true;status.textContent='';if(!dialog.open){if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','')}}
 function button(article,date,name,country,year){if(!/^\d{2}-\d{2}$/.test(date||'')||!Number.isInteger(year))return null;const b=el('button','holiday-card-button');b.type='button';b.textContent='💌';b.title=dict()[0];b.setAttribute('aria-label',dict()[0]);b.onclick=()=>open({article,date,name,country,year});return b}
-window.SLHolidayCard={button,makePdf,qr:QR,url:URL_HOLIDAYS};
+window.SLHolidayCard={button,open,makePdf,qr:QR,url:URL_HOLIDAYS};
 })();
