@@ -48,7 +48,7 @@ function button(article,date,name,country,year){
  const b=document.createElement('button');b.type='button';b.className='holiday-copy';b.textContent='📑';b.title=words()[3];b.setAttribute('aria-label',words()[3]);b.onclick=()=>{open({article,date,name,country,year});void copyText()};return b
 }
 function attach(article,star,date,name,country,year){
- const tools=document.createElement('span');tools.className='sl-holiday-row-tools';tools.append(star);const b=button(article,date,name,country,year);if(b)tools.append(b);article.prepend(tools);
+ const tools=document.createElement('span');tools.className='sl-holiday-row-tools';tools.append(star);const b=button(article,date,name,country,year);if(b)tools.append(b);const card=window.SLHolidayCard?.button(article,date,name,country,year);if(card)tools.append(card);article.prepend(tools);
 }
 window.SLHolidayCopy={attach,makeMessage};
 })();
