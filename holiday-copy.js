@@ -17,15 +17,15 @@ const cardBtn=document.createElement('button');cardBtn.type='button';cardBtn.cla
 const status=document.createElement('p');status.className='sl-holiday-copy-status';status.setAttribute('role','status');status.setAttribute('aria-live','polite');
 dialog.setAttribute('aria-labelledby',heading.id);dialog.append(head,preview,copy,status,cardBtn);document.body.append(dialog);
 function holidayName(item){const current=item.article?.querySelector('.sl-holiday-name');return current?.dataset.original===item.name?current.textContent:SLH.getName(item.name,item.country)}
-function makeMessage(item){
- const row=words(), name=holidayName(item), now=new Date();
+function makeMessage(item,target=lang(),translatedName){
+ const row=window.SL_HOLIDAY_COPY_I18N[target]||window.SL_HOLIDAY_COPY_I18N.en, name=translatedName||(target===lang()?holidayName(item):SLH.getName(item.name,item.country,target)), now=new Date();
  const [month,day]=item.date.split('-').map(Number);const date=new Date(item.year,month-1,day,12);
  const today=key(now)===key(date);
- let dateText;try{dateText=new Intl.DateTimeFormat(lang(),{day:'numeric',month:'long',year:'numeric',calendar:'gregory'}).format(date)}catch(e){dateText=pad(day)+'.'+pad(month)+'.'+item.year}
+ let dateText;try{dateText=new Intl.DateTimeFormat(target,{day:'numeric',month:'long',year:'numeric',calendar:'gregory'}).format(date)}catch(e){dateText=pad(day)+'.'+pad(month)+'.'+item.year}
  const sentence=row[today?0:1].replace(/\{(date|name)\}/g,(_,k)=>k==='date'?dateText:name);
  // Condolence and remembrance days need respectful wording, not congratulations.
  const solemn=/holocaust|genocide|victims?|mourning|remembrance|commemoration|memorial day|martyrs?|disaster|tragedy/i.test(item.name);
- return sentence+'\n'+(solemn?row[5]:row[2]+'\n'+ui()[7]);
+ return sentence+'\n'+(solemn?row[5]:row[2]+'\n'+(window.SL_GREETING_DATA[target]||window.SL_GREETING_DATA.en)[7]);
 }
 function redraw(){if(!active)return;heading.textContent=words()[3];close.setAttribute('aria-label',ui()[6]);copy.textContent='📑 '+ui()[3];const cardWords=window.SL_HOLIDAY_CARD_I18N?.[lang()]||window.SL_HOLIDAY_CARD_I18N?.en;cardBtn.textContent='💌 '+(cardWords?.[3]||'Generate card');cardBtn.hidden=typeof window.SLHolidayCard?.open!=='function';preview.setAttribute('aria-label',heading.textContent);preview.value=makeMessage(active);status.textContent=''}
 function open(item){active=item;revision++;redraw();if(!dialog.open){if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','')}}
