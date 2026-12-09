@@ -22,7 +22,7 @@ function findName(name,country){
  if(lang==='en')return {text:String(name),raw,key,known:true};
  const alias=key==='new year'||key==='new year day'?"new year's day":key==='christmas'?'christmas day':key==='labour day'||key==="workers' day"||key==="worker's day"?'labor day':key==='easter'?'easter sunday':key;
  const idx=originalKeys.findIndex(v=>norm(v)===alias);
- const m=sourceMaps.get(lang),hit=(idx>=0?L(42+idx):null)||m?.rows.get((country||'')+'|'+key)||m?.common.get(key)||machine().get(key);
+ const m=sourceMaps.get(lang),hit=(key==='human rights day'?window.SL_HOLIDAY_COPY_I18N?.[lang]?.[4]:null)||(idx>=0?L(42+idx):null)||m?.rows.get((country||'')+'|'+key)||m?.common.get(key)||machine().get(key);
  return {text:prefix+(hit||raw),prefix,raw,key,known:!!hit};
 }
 function getName(name,country){return findName(name,country).text}
