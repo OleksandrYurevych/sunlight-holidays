@@ -45,7 +45,7 @@ copy.onclick=copyText;
 document.getElementById('lang').addEventListener('change',()=>{if(active){revision++;redraw()}});
 function button(article,date,name,country,year){
  if(!/^\d{2}-\d{2}$/.test(date||'')||!Number.isInteger(year))return null;
- const b=document.createElement('button');b.type='button';b.className='holiday-copy';b.textContent='📑';b.title=words()[3];b.setAttribute('aria-label',words()[3]);b.onclick=()=>open({article,date,name,country,year});return b
+ const b=document.createElement('button');b.type='button';b.className='holiday-copy';b.textContent='📑';b.title=words()[3];b.setAttribute('aria-label',words()[3]);b.onclick=()=>{open({article,date,name,country,year});void copyText()};return b
 }
 function attach(article,star,date,name,country,year){
  const tools=document.createElement('span');tools.className='sl-holiday-row-tools';tools.append(star);const b=button(article,date,name,country,year);if(b)tools.append(b);article.prepend(tools);
