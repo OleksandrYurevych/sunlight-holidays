@@ -2,7 +2,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "en": [
     "Today, {date}, this occasion is observed: {name}.",
     "On {date}, this occasion is observed: {name}.",
-    "Congratulations on this occasion, my friend!",
+    "Warmest congratulations on this occasion!",
     "Holiday greeting",
     "Human Rights Day",
     "On this day, may we remember its significance with respect."
@@ -10,7 +10,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "uk": [
     "Сьогодні, {date}, відзначають: {name}.",
     "{date} відзначають: {name}.",
-    "Вітаю тебе з цим святом, друже!",
+    "Щиро вітаю з цим святом!",
     "Привітання зі святом",
     "День прав людини",
     "У цей день з повагою згадаймо його значення."
@@ -18,7 +18,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "ru": [
     "Сегодня, {date}, отмечают: {name}.",
     "{date} отмечают: {name}.",
-    "Поздравляю тебя с этим праздником, друг мой!",
+    "Искренне поздравляю с этим праздником!",
     "Поздравление с праздником",
     "День прав человека",
     "Пусть в этот день мы с уважением вспомним его значение."
@@ -26,7 +26,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "pl": [
     "Dzisiaj, {date}, obchodzimy: {name}.",
     "W dniu {date} obchodzone jest: {name}.",
-    "Wszystkiego najlepszego z tej okazji, mój przyjacielu!",
+    "Najserdeczniejsze życzenia z tej okazji!",
     "Życzenia świąteczne",
     "Dzień Praw Człowieka",
     "Pamiętajmy z szacunkiem o znaczeniu tego dnia."
@@ -34,7 +34,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "de": [
     "Heute, am {date}, wird dieser Anlass begangen: {name}.",
     "Am {date} wird dieser Anlass begangen: {name}.",
-    "Alles Gute zu diesem Anlass, mein Freund!",
+    "Herzliche Glückwünsche zu diesem Anlass!",
     "Glückwunsch zum Feiertag",
     "Tag der Menschenrechte",
     "Denken wir an diesem Tag respektvoll an seine Bedeutung."
@@ -42,7 +42,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "ar": [
     "اليوم، {date}، تُحيى هذه المناسبة: {name}.",
     "في {date} تُحيى هذه المناسبة: {name}.",
-    "أهنئك بهذه المناسبة يا صديقي!",
+    "أطيب التهاني بهذه المناسبة!",
     "تهنئة بالمناسبة",
     "يوم حقوق الإنسان",
     "لنتذكر أهمية هذا اليوم بكل احترام."
@@ -50,7 +50,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "fr": [
     "Aujourd’hui, le {date}, on célèbre : {name}.",
     "Le {date}, on célèbre : {name}.",
-    "Tous mes vœux à cette occasion, mon ami !",
+    "Mes vœux les plus sincères à cette occasion !",
     "Vœux pour la fête",
     "Journée des droits de l’homme",
     "Souvenons-nous avec respect de la signification de cette journée."
@@ -58,7 +58,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "es": [
     "Hoy, {date}, se conmemora esta fecha: {name}.",
     "El {date} se celebra esta ocasión: {name}.",
-    "¡Muchas felicidades en esta ocasión, amigo mío!",
+    "¡Mis más sinceras felicitaciones en esta ocasión!",
     "Felicitación para la festividad",
     "Día de los Derechos Humanos",
     "Recordemos con respeto el significado de este día."
@@ -66,7 +66,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "it": [
     "Oggi, {date}, ricorre questa occasione: {name}.",
     "Il {date} ricorre questa occasione: {name}.",
-    "Tanti auguri per questa ricorrenza, amico mio!",
+    "I più sinceri auguri per questa ricorrenza!",
     "Auguri per la festività",
     "Giornata dei diritti umani",
     "Ricordiamo con rispetto il significato di questa giornata."
@@ -74,7 +74,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "pt": [
     "Hoje, {date}, assinala-se esta ocasião: {name}.",
     "Em {date}, assinala-se esta ocasião: {name}.",
-    "Muitas felicidades nesta ocasião, meu amigo!",
+    "Os meus sinceros votos de felicidades nesta ocasião!",
     "Felicitações pela data",
     "Dia dos Direitos Humanos",
     "Recordemos com respeito o significado deste dia."
@@ -82,7 +82,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "ro": [
     "Astăzi, {date}, este marcată această sărbătoare: {name}.",
     "La data de {date} este marcată această sărbătoare: {name}.",
-    "Te felicit cu această ocazie, prietene!",
+    "Cele mai sincere felicitări cu această ocazie!",
     "Felicitare de sărbătoare",
     "Ziua Drepturilor Omului",
     "Să ne amintim cu respect de semnificația acestei zile."
@@ -90,7 +90,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "hy": [
     "Այսօր՝ {date}, նշվում է հետևյալ օրը՝ {name}։",
     "{date}-ին նշվում է հետևյալ օրը՝ {name}։",
-    "Շնորհավորում եմ քեզ այս տոնի առթիվ, իմ ընկեր։",
+    "Սրտանց շնորհավորում եմ այս տոնի առթիվ։",
     "Տոնական շնորհավորանք",
     "Մարդու իրավունքների օր",
     "Այս օրը հարգանքով հիշենք դրա նշանակությունը։"
@@ -98,7 +98,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "ka": [
     "დღეს, {date}, აღინიშნება: {name}.",
     "{date} აღინიშნება: {name}.",
-    "გილოცავ ამ დღესასწაულს, ჩემო მეგობარო!",
+    "გულითადად გილოცავთ ამ დღესასწაულს!",
     "სადღესასწაულო მილოცვა",
     "ადამიანის უფლებათა დღე",
     "ამ დღეს პატივისცემით გავიხსენოთ მისი მნიშვნელობა."
@@ -106,7 +106,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "tr": [
     "Bugün, {date}, şu gün kutlanıyor: {name}.",
     "{date} tarihinde şu gün kutlanıyor: {name}.",
-    "Bu özel günün kutlu olsun, dostum!",
+    "Bu özel günü en içten dileklerimle kutlarım!",
     "Bayram tebriği",
     "İnsan Hakları Günü",
     "Bugünün anlamını saygıyla hatırlayalım."
@@ -114,7 +114,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "el": [
     "Σήμερα, {date}, τιμάται η εξής ημέρα: {name}.",
     "Στις {date} τιμάται η εξής ημέρα: {name}.",
-    "Χρόνια πολλά για αυτή την περίσταση, φίλε μου!",
+    "Θερμές ευχές για αυτή την ξεχωριστή ημέρα!",
     "Ευχές για τη γιορτή",
     "Ημέρα Ανθρωπίνων Δικαιωμάτων",
     "Ας θυμηθούμε με σεβασμό τη σημασία αυτής της ημέρας."
@@ -122,7 +122,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "nl": [
     "Vandaag, {date}, wordt deze dag gevierd of herdacht: {name}.",
     "Op {date} wordt deze dag gevierd of herdacht: {name}.",
-    "Van harte gefeliciteerd met deze gelegenheid, mijn vriend!",
+    "Hartelijke gelukwensen bij deze gelegenheid!",
     "Feestdaggroet",
     "Dag van de Mensenrechten",
     "Laten we met respect stilstaan bij de betekenis van deze dag."
@@ -130,7 +130,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "cs": [
     "Dnes, {date}, se slaví nebo připomíná: {name}.",
     "Dne {date} se slaví nebo připomíná: {name}.",
-    "Všechno nejlepší k této příležitosti, příteli!",
+    "Srdečné blahopřání k této příležitosti!",
     "Přání ke svátku",
     "Den lidských práv",
     "Připomeňme si s úctou význam tohoto dne."
@@ -138,7 +138,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "sk": [
     "Dnes, {date}, sa slávi alebo pripomína: {name}.",
     "Dňa {date} sa slávi alebo pripomína: {name}.",
-    "Všetko najlepšie pri tejto príležitosti, priateľ môj!",
+    "Srdečné blahoželanie k tejto príležitosti!",
     "Blahoželanie k sviatku",
     "Deň ľudských práv",
     "Pripomeňme si s úctou význam tohto dňa."
@@ -146,7 +146,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "hu": [
     "Ma, {date}, ezt a napot tartják: {name}.",
     "Ezen a napon, {date}, ezt a napot tartják: {name}.",
-    "Minden jót kívánok ebből az alkalomból, barátom!",
+    "Szívből gratulálok ebből az alkalomból!",
     "Ünnepi jókívánság",
     "Az emberi jogok napja",
     "Emlékezzünk tisztelettel e nap jelentőségére."
@@ -154,7 +154,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "sv": [
     "I dag, {date}, uppmärksammas: {name}.",
     "Den {date} uppmärksammas: {name}.",
-    "Varma lyckönskningar på denna dag, min vän!",
+    "Varma lyckönskningar på denna högtidsdag!",
     "Högtidshälsning",
     "Mänskliga rättigheternas dag",
     "Låt oss med respekt minnas dagens betydelse."
@@ -162,7 +162,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "bg": [
     "Днес, {date}, се отбелязва: {name}.",
     "На {date} се отбелязва: {name}.",
-    "Честит празник, приятелю мой!",
+    "Сърдечни поздравления по случай този празник!",
     "Поздравление за празника",
     "Ден на правата на човека",
     "Нека си припомним с уважение значението на този ден."
@@ -170,7 +170,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "az": [
     "Bu gün, {date}, qeyd olunur: {name}.",
     "{date} tarixində qeyd olunur: {name}.",
-    "Bu əlamətdar gün münasibətilə səni təbrik edirəm, dostum!",
+    "Bu əlamətdar gün münasibətilə səmimi təbriklərimi çatdırıram!",
     "Bayram təbriki",
     "İnsan Hüquqları Günü",
     "Bu günün mənasını hörmətlə xatırlayaq."
@@ -178,7 +178,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "zh-Hans": [
     "今天（{date}）迎来这一纪念日或节日：{name}。",
     "{date} 是这一纪念日或节日：{name}。",
-    "朋友，祝你节日快乐！",
+    "值此佳节，谨致诚挚的祝贺！",
     "节日祝福",
     "世界人权日",
     "让我们怀着敬意铭记这一天的意义。"
@@ -186,7 +186,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "ja": [
     "今日（{date}）は次の記念日・祝日です：{name}。",
     "{date}は次の記念日・祝日です：{name}。",
-    "友よ、この特別な日に心からお祝い申し上げます！",
+    "この特別な日に心よりお祝い申し上げます。",
     "お祝いメッセージ",
     "世界人権デー",
     "この日の意味を敬意をもって心に留めましょう。"
@@ -194,7 +194,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "ko": [
     "오늘({date})은 다음 기념일 또는 공휴일입니다: {name}.",
     "{date}은 다음 기념일 또는 공휴일입니다: {name}.",
-    "친구야, 이 특별한 날을 축하해!",
+    "이 특별한 날을 진심으로 축하드립니다!",
     "기념일 축하 메시지",
     "세계 인권의 날",
     "이날의 의미를 존중하며 기억합시다."
@@ -202,7 +202,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "he": [
     "היום, {date}, מציינים: {name}.",
     "בתאריך {date} מציינים: {name}.",
-    "ברכות לרגל היום המיוחד הזה, חבר יקר!",
+    "ברכות מכל הלב לרגל היום המיוחד הזה!",
     "ברכה לחג",
     "יום זכויות האדם",
     "נזכור בכבוד את משמעותו של יום זה."
@@ -210,7 +210,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "hi": [
     "आज, {date}, यह अवसर मनाया जाता है: {name}।",
     "{date} को यह अवसर मनाया जाता है: {name}।",
-    "मेरे मित्र, इस अवसर की हार्दिक शुभकामनाएँ!",
+    "इस विशेष अवसर पर हार्दिक शुभकामनाएँ!",
     "त्योहार की शुभकामनाएँ",
     "मानव अधिकार दिवस",
     "आइए इस दिन के महत्व को सम्मानपूर्वक याद करें।"
@@ -218,7 +218,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "id": [
     "Hari ini, {date}, diperingati: {name}.",
     "Pada {date}, diperingati: {name}.",
-    "Selamat merayakan hari istimewa ini, sahabatku!",
+    "Selamat atas hari istimewa ini!",
     "Ucapan hari raya",
     "Hari Hak Asasi Manusia",
     "Mari kita mengenang makna hari ini dengan penuh hormat."
@@ -226,7 +226,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "vi": [
     "Hôm nay, {date}, là dịp kỷ niệm: {name}.",
     "Vào ngày {date}, có dịp kỷ niệm: {name}.",
-    "Chúc mừng bạn nhân dịp đặc biệt này, bạn thân mến!",
+    "Xin gửi lời chúc mừng chân thành nhân dịp đặc biệt này!",
     "Lời chúc ngày lễ",
     "Ngày Nhân quyền",
     "Hãy trân trọng ghi nhớ ý nghĩa của ngày này."
@@ -234,7 +234,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "sw": [
     "Leo, {date}, inaadhimishwa: {name}.",
     "Tarehe {date}, inaadhimishwa: {name}.",
-    "Heri ya siku hii maalum, rafiki yangu!",
+    "Hongera za dhati kwa siku hii maalum!",
     "Salamu za sikukuu",
     "Siku ya Haki za Binadamu",
     "Tukumbuke kwa heshima umuhimu wa siku hii."
@@ -242,7 +242,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "fa": [
     "امروز، {date}، این مناسبت گرامی داشته می‌شود: {name}.",
     "در {date} این مناسبت گرامی داشته می‌شود: {name}.",
-    "دوست من، این مناسبت را به تو تبریک می‌گویم!",
+    "صمیمانه این مناسبت را تبریک می‌گویم!",
     "تبریک مناسبت",
     "روز حقوق بشر",
     "بیایید با احترام معنای این روز را به یاد آوریم."
@@ -250,7 +250,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "ur": [
     "آج، {date}، یہ موقع منایا جا رہا ہے: {name}۔",
     "{date} کو یہ موقع منایا جاتا ہے: {name}۔",
-    "میرے دوست، یہ موقع آپ کو مبارک ہو!",
+    "اس خاص موقع پر دلی مبارک باد!",
     "تہوار کی مبارک باد",
     "انسانی حقوق کا دن",
     "آئیے اس دن کی اہمیت کو احترام سے یاد کریں۔"
@@ -258,7 +258,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "bn": [
     "আজ, {date}, পালিত হচ্ছে: {name}।",
     "{date} তারিখে পালিত হয়: {name}।",
-    "বন্ধু, এই বিশেষ উপলক্ষে তোমাকে আন্তরিক শুভেচ্ছা!",
+    "এই বিশেষ উপলক্ষে আন্তরিক শুভেচ্ছা!",
     "উৎসবের শুভেচ্ছা",
     "মানবাধিকার দিবস",
     "আসুন, এই দিনের তাৎপর্য শ্রদ্ধার সঙ্গে স্মরণ করি।"
@@ -266,7 +266,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "th": [
     "วันนี้ {date} เป็นวันสำคัญที่มีการเฉลิมฉลองหรือรำลึกถึง: {name}",
     "วันที่ {date} เป็นวันสำคัญที่มีการเฉลิมฉลองหรือรำลึกถึง: {name}",
-    "เพื่อนรัก ขอส่งคำอวยพรในโอกาสพิเศษนี้!",
+    "ขอแสดงความยินดีอย่างจริงใจในโอกาสพิเศษนี้",
     "คำอวยพรวันสำคัญ",
     "วันสิทธิมนุษยชน",
     "ขอให้เราระลึกถึงความหมายของวันนี้ด้วยความเคารพ"
@@ -274,7 +274,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "ms": [
     "Hari ini, {date}, disambut atau diperingati: {name}.",
     "Pada {date}, disambut atau diperingati: {name}.",
-    "Selamat menyambut hari istimewa ini, sahabatku!",
+    "Ucapan tahniah yang tulus sempena hari istimewa ini!",
     "Ucapan perayaan",
     "Hari Hak Asasi Manusia",
     "Marilah kita mengenang makna hari ini dengan penuh hormat."
@@ -282,7 +282,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "fil": [
     "Ngayong {date}, ginugunita o ipinagdiriwang ang: {name}.",
     "Sa {date}, ginugunita o ipinagdiriwang ang: {name}.",
-    "Maligayang pagbati sa espesyal na araw na ito, kaibigan ko!",
+    "Taos-pusong pagbati sa espesyal na araw na ito!",
     "Pagbati sa pagdiriwang",
     "Araw ng mga Karapatang Pantao",
     "Alalahanin natin nang may paggalang ang kahulugan ng araw na ito."
@@ -290,7 +290,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "nb": [
     "I dag, {date}, markeres: {name}.",
     "Den {date} markeres: {name}.",
-    "Varme gratulasjoner på denne dagen, min venn!",
+    "Hjertelige gratulasjoner på denne spesielle dagen!",
     "Høytidshilsen",
     "Menneskerettighetsdagen",
     "La oss minnes betydningen av denne dagen med respekt."
@@ -298,7 +298,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "da": [
     "I dag, {date}, markeres: {name}.",
     "Den {date} markeres: {name}.",
-    "De bedste ønsker på denne særlige dag, min ven!",
+    "Hjertelige lykønskninger på denne særlige dag!",
     "Højtids­hilsen",
     "Menneskerettighedsdagen",
     "Lad os med respekt huske betydningen af denne dag."
@@ -306,7 +306,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "fi": [
     "Tänään, {date}, vietetään tai muistetaan: {name}.",
     "Päivänä {date} vietetään tai muistetaan: {name}.",
-    "Lämpimät onnittelut tämän päivän johdosta, ystäväni!",
+    "Sydämelliset onnittelut tämän juhlapäivän johdosta!",
     "Juhlapäivätervehdys",
     "Ihmisoikeuksien päivä",
     "Muistakaamme tämän päivän merkitys kunnioittavasti."
@@ -314,7 +314,7 @@ window.SL_HOLIDAY_COPY_I18N = {
   "sr": [
     "Данас, {date}, обележава се: {name}.",
     "На дан {date} обележава се: {name}.",
-    "Честитам ти овај празник, пријатељу мој!",
+    "Срдачне честитке поводом овог празника!",
     "Честитка за празник",
     "Дан људских права",
     "Сетимо се с поштовањем значаја овог дана."
