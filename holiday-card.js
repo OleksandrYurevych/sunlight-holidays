@@ -5,7 +5,7 @@ const QR=[
 '00000000000000000000000000000000000000000','00000000000000000000000000000000000000000','00000000000000000000000000000000000000000','00000000000000000000000000000000000000000',
 '00001111111001101111000101110011111110000','00001000001001101111100011011010000010000','00001011101000000100010010001010111010000','00001011101001010111100110110010111010000','00001011101001011010001000011010111010000','00001000001011011111111101000010000010000','00001111111010101010101010101011111110000','00000000000000111001110001011000000000000','00001001011010110110000101010101000000000','00000111110001101110101010001111000110000','00000111101101011110110110000001101010000','00001001110011010101001011010100110100000','00000000011001011011101001010110010100000','00000110100011000011000110101010111110000','00000011001111110011111011011111101100000','00000111000100111110111101010010000100000','00001111011100010101010101111010100100000','00000101010001000010110000011101010100000','00001000111110001000010001000100001010000','00000110110011101110000011011001000010000','00001100101000001000010001011101000000000','00000010110101111011010011001110001110000','00001100111000110100111110100001110010000','00000110110001000111001101011001000100000','00001011101111110100110001001111100110000','00000000000010010110010110011000110010000','00001111111001011110111010001010111100000','00001000001010011100111101001000100000000','00001011101001001111001011101111110010000','00001011101010110001111001000010111000000','00001011101001001011101001110000110010000','00001000001000101000010001111010000000000','00001111111010100101101111001100100100000',
 '00000000000000000000000000000000000000000','00000000000000000000000000000000000000000','00000000000000000000000000000000000000000','00000000000000000000000000000000000000000'];
-const lang=()=>SLH.locale(),dict=()=>window.SL_HOLIDAY_CARD_I18N[lang()]||window.SL_HOLIDAY_CARD_I18N.en, greetings=()=>window.SL_GREETING_DATA[lang()]||window.SL_GREETING_DATA.en;
+const siteLang=()=>SLH.locale(),lang=()=>cardLanguage.value||siteLang(),dict=(code=siteLang())=>window.SL_HOLIDAY_CARD_I18N[code]||window.SL_HOLIDAY_CARD_I18N.en, greetings=()=>window.SL_GREETING_DATA[siteLang()]||window.SL_GREETING_DATA.en;
 const rtl=()=>['ar','he','fa','ur'].includes(lang());
 const el=(tag,cls)=>{const n=document.createElement(tag);if(cls)n.className=cls;return n};
 const dialog=el('dialog');dialog.id='sl-card-dialog';dialog.setAttribute('aria-labelledby','sl-card-title');
@@ -13,15 +13,15 @@ const head=el('div','sl-card-head'),title=el('h3');title.id='sl-card-title';cons
 const form=el('form','sl-card-form'),recipient=el('input'),sender=el('input'),rlabel=el('label'),slabel=el('label'),rtext=el('span'),stext=el('span');
 for(const i of [recipient,sender]){i.type='text';i.maxLength=100;i.dir='auto';i.autocomplete='off'}
 rlabel.append(rtext,recipient);slabel.append(stext,sender);
-const generate=el('button');generate.type='submit';generate.className='sl-card-generate';const rewardLabel=el('label'),rewardText=el('span');rewardLabel.append(rewardText);rewardLabel.hidden=true;form.append(rlabel,slabel,rewardLabel,generate);
+const generate=el('button');generate.type='submit';generate.className='sl-card-generate';const rewardLabel=el('label'),rewardText=el('span');rewardLabel.append(rewardText);rewardLabel.hidden=true;const languageLabel=el('label'),languageText=el('span'),cardLanguage=el('select');languageLabel.append(languageText,cardLanguage);for(const [code,row] of Object.entries(window.SL_GREETING_DATA))cardLanguage.add(new Option(row[1]+' '+row[0],code));form.append(languageLabel,rlabel,slabel,rewardLabel,generate);
 const canvas=el('canvas','sl-card-preview');canvas.width=W;canvas.height=H;canvas.hidden=true;
 const actions=el('div','sl-card-actions');actions.hidden=true;const png=el('button'),pdf=el('button');png.type=pdf.type='button';actions.append(png,pdf);
 const status=el('p','sl-card-status');status.setAttribute('role','status');status.setAttribute('aria-live','polite');
 const rewardStatus=el('p','sl-card-reward-status');rewardStatus.setAttribute('role','status');rewardStatus.setAttribute('aria-live','polite');dialog.append(head,form,canvas,actions,status,rewardStatus);document.body.append(dialog);
 const logo=new Image();logo.src='./gift.svg';let active=null,dialogEpoch=0,pendingReward=null,awarding=false;
 function rewardLabels(){rewardLabel.hidden=!SLCardReward.available();rewardText.textContent='☀ +5 SP → Holidays';}window.addEventListener(SLCardReward.event,()=>{pendingReward=null;rewardStatus.textContent='';rewardLabels()});
-function labels(){rewardLabels();const a=dict();title.textContent='💌 '+a[0];rtext.textContent=a[1];stext.textContent=a[8]+' ('+(a[9]||a[2])+')';generate.textContent=a[3];png.textContent=a[4];pdf.textContent=a[5];close.setAttribute('aria-label',greetings()[6]);canvas.setAttribute('aria-label',a[0]);dialog.dir=rtl()?'rtl':'ltr'}
-function nameOf(item){const n=item.article?.querySelector('.sl-holiday-name');return n?.dataset.original===item.name?n.textContent:SLH.getName(item.name,item.country)}
+function labels(){rewardLabels();languageText.textContent=(window.SL_HOLIDAY_LANGUAGE_EXTRA[siteLang()]||window.SL_HOLIDAY_LANGUAGE_EXTRA.en)[0];const a=dict();title.textContent='💌 '+a[0];rtext.textContent=a[1];stext.textContent=a[8]+' ('+(a[9]||a[2])+')';generate.textContent=a[3];png.textContent=a[4];pdf.textContent=a[5];close.setAttribute('aria-label',greetings()[6]);canvas.setAttribute('aria-label',a[0]);dialog.dir=['ar','he','fa','ur'].includes(siteLang())?'rtl':'ltr'}
+function nameOf(item){const n=item.article?.querySelector('.sl-holiday-name');return lang()===siteLang()&&n?.dataset.original===item.name?n.textContent:SLH.getName(item.name,item.country,lang())}
 function textParts(value){try{return [...new Intl.Segmenter(lang(),{granularity:'word'}).segment(value)].map(v=>v.segment)}catch(e){return value.split(/(\s+)/)}}
 function chars(value){try{return [...new Intl.Segmenter(lang(),{granularity:'grapheme'}).segment(value)].map(v=>v.segment)}catch(e){return Array.from(value)}}
 function wrap(ctx,text,max){const lines=[];for(const p of String(text).split('\n')){let line='';for(const part of textParts(p)){if(ctx.measureText(line+part).width<=max){line+=part;continue}if(line.trim()){lines.push(line.trim());line=''}if(ctx.measureText(part).width<=max){line=part.trimStart();continue}for(const c of chars(part)){if(line&&ctx.measureText(line+c).width>max){lines.push(line);line=''}line+=c}}lines.push(line.trim())}return lines}
@@ -50,9 +50,9 @@ function signatureBackdrop(ctx){
  botanical(ctx,94,H-95,-Math.PI/2-.28,.85);botanical(ctx,W-94,H-95,Math.PI+.28,.85);
  for(let i=0;i<72;i++){const x=76+(i*197%1048),y=80+(i*331%1520);if(x>165&&x<1035&&y>315&&y<1440)continue;ctx.fillStyle=i%3===0?'#ffe8a9aa':'#c3e3d43c';ctx.beginPath();ctx.arc(x,y,i%3+1,0,Math.PI*2);ctx.fill()}
 }
-function draw(){
+function draw(translatedName){
  if(!active)return;const ctx=canvas.getContext('2d');if(!ctx)throw Error('Canvas unavailable');
- const labels=dict(), name=nameOf(active), parts=SLHolidayCopy.makeMessage(active).split('\n'), body=parts.slice(1).join('\n');
+ const labels=dict(lang()), name=translatedName||nameOf(active), parts=SLHolidayCopy.makeMessage(active,lang(),name).split('\n'), body=parts.slice(1).join('\n');
  const [month,day]=active.date.split('-').map(Number),date=new Date(active.year,month-1,day,12);
  const dateText=new Intl.DateTimeFormat(lang(),{day:'numeric',month:'long',year:'numeric',calendar:'gregory'}).format(date);
  signatureBackdrop(ctx);
@@ -60,7 +60,7 @@ function draw(){
  sun(ctx,600,145,42);
  if(logo.complete&&logo.naturalWidth){ctx.save();ctx.shadowColor='#e7bb64';ctx.shadowBlur=14;ctx.drawImage(logo,555,101,90,90);ctx.restore()}
  drawText(ctx,'LIGHT OF THE SUN',219,54,1020,42,27,'700','#ffe3a1');
- drawText(ctx,SLH.L(0),276,44,1000,29,18,'500','#e5bf82');rule(ctx,338);
+ drawText(ctx,(window.SL_HOLIDAY_UI[lang()]||window.SL_HOLIDAY_UI.en)[0],276,44,1000,29,18,'500','#e5bf82');rule(ctx,338);
  drawText(ctx,dateText,355,60,1000,34,21,'500','#f6d58d');
  drawText(ctx,name,424,244,1000,74,24,'800','#fff0ce');
  rule(ctx,684);
@@ -86,15 +86,16 @@ function makePdf(jpg,w,h){
  return new Blob(parts,{type:'application/pdf'})
 }
 function save(href,ext,revoke=false){const a=el('a');a.href=href;a.download='Light-of-the-Sun-Holiday-'+active.year+'-'+active.date+'.'+ext;document.body.append(a);a.click();a.remove();if(revoke)setTimeout(()=>URL.revokeObjectURL(href),30000)}
-function renderSafe(){try{if(!active)return false;draw();return true}catch(e){canvas.hidden=actions.hidden=true;status.textContent=dict()[6];return false}}
-form.addEventListener('submit',async e=>{e.preventDefault();if(awarding||!renderSafe())return;if(!SLCardReward.available())return;const ep=dialogEpoch,owner=SLCardReward.owner(),project='sunlight-holidays';if(!pendingReward||pendingReward.owner!==owner)pendingReward={id:SLCardReward.token(),project,owner};const request=pendingReward;awarding=true;generate.disabled=true;rewardStatus.textContent='☀ +5 SP …';try{const result=await SLCardReward.award(request.id,request.project);if(ep!==dialogEpoch||SLCardReward.owner()!==owner)return;if(['ok','owned'].includes(result.status)){pendingReward=null;rewardStatus.textContent='✓ +5 SP · '+SLCardReward.projectName(result.project_id)+(result.balance!=null?' · '+Number(result.balance).toLocaleString(lang())+' SP':'')}else{rewardStatus.textContent='⚠ +5 SP · '+dict()[6]}}finally{awarding=false;generate.disabled=false}});
+function renderSafe(name){try{if(!active)return false;draw(name);return true}catch(e){canvas.hidden=actions.hidden=true;status.textContent=dict()[6];return false}}
+form.addEventListener('submit',async e=>{e.preventDefault();if(awarding||!active)return;const renderEpoch=dialogEpoch,item=active,target=lang();awarding=true;generate.disabled=true;cardLanguage.disabled=true;let translated;try{translated=target===siteLang()?nameOf(item):await SLH.getNameFor(item.name,item.country,target)}catch(e){translated=SLH.getName(item.name,item.country,target)}finally{awarding=false;generate.disabled=false;cardLanguage.disabled=false}if(renderEpoch!==dialogEpoch||active!==item||lang()!==target||!renderSafe(translated))return;if(!SLCardReward.available())return;const ep=dialogEpoch,owner=SLCardReward.owner(),project='sunlight-holidays';if(!pendingReward||pendingReward.owner!==owner)pendingReward={id:SLCardReward.token(),project,owner};const request=pendingReward;awarding=true;generate.disabled=true;rewardStatus.textContent='☀ +5 SP …';try{const result=await SLCardReward.award(request.id,request.project);if(ep!==dialogEpoch||SLCardReward.owner()!==owner)return;if(['ok','owned'].includes(result.status)){pendingReward=null;rewardStatus.textContent='✓ +5 SP · '+SLCardReward.projectName(result.project_id)+(result.balance!=null?' · '+Number(result.balance).toLocaleString(lang())+' SP':'')}else{rewardStatus.textContent='⚠ +5 SP · '+dict()[6]}}finally{awarding=false;generate.disabled=false}});
+cardLanguage.addEventListener('change',()=>{canvas.hidden=actions.hidden=true;status.textContent='';});
 for(const input of [recipient,sender])input.addEventListener('input',()=>{canvas.hidden=actions.hidden=true;status.textContent=''});
 png.onclick=()=>{try{save(canvas.toDataURL('image/png'),'png')}catch(e){status.textContent=dict()[6]}};
 pdf.onclick=()=>{try{const encoded=canvas.toDataURL('image/jpeg',.96).split(',')[1],jpg=Uint8Array.from(atob(encoded),c=>c.charCodeAt(0));save(URL.createObjectURL(makePdf(jpg,W,H)),'pdf',true)}catch(e){status.textContent=dict()[6]}};
 function closeCard(){dialogEpoch++;if(typeof dialog.close==='function')dialog.close();else dialog.removeAttribute('open');active=null;recipient.value=sender.value='';canvas.hidden=actions.hidden=true}
 close.onclick=closeCard;dialog.addEventListener('close',()=>{dialogEpoch++;active=null;recipient.value=sender.value='';canvas.hidden=actions.hidden=true});
 document.getElementById('lang').addEventListener('change',()=>{if(active){labels();canvas.hidden=actions.hidden=true}});
-function open(item){dialogEpoch++;active=item;pendingReward=null;rewardStatus.textContent='';labels();recipient.value=sender.value='';canvas.hidden=actions.hidden=true;status.textContent='';if(!dialog.open){if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','')}}
+function open(item){dialogEpoch++;active=item;pendingReward=null;rewardStatus.textContent='';cardLanguage.value=siteLang();labels();recipient.value=sender.value='';canvas.hidden=actions.hidden=true;status.textContent='';if(!dialog.open){if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','')}}
 function button(article,date,name,country,year){if(!/^\d{2}-\d{2}$/.test(date||'')||!Number.isInteger(year))return null;const b=el('button','holiday-card-button');b.type='button';b.textContent='💌';b.title=dict()[0];b.setAttribute('aria-label',dict()[0]);b.onclick=()=>open({article,date,name,country,year});return b}
 window.SLHolidayCard={button,open,makePdf,qr:QR,url:URL_HOLIDAYS};
 })();
