@@ -47,7 +47,8 @@ window.SL_HOLIDAY_UI = {
     "Independence Day",
     "Labor Day",
     "Easter Sunday",
-    "Good Friday"
+    "Good Friday",
+    "Tomorrow"
   ],
   "uk": [
     "Свята",
@@ -97,7 +98,8 @@ window.SL_HOLIDAY_UI = {
     "День незалежності",
     "День праці",
     "Великдень",
-    "Страсна п’ятниця"
+    "Страсна п’ятниця",
+    "Завтра"
   ],
   "ru": [
     "Праздники",
@@ -147,7 +149,8 @@ window.SL_HOLIDAY_UI = {
     "День независимости",
     "День труда",
     "Пасха",
-    "Страстная пятница"
+    "Страстная пятница",
+    "Завтра"
   ],
   "pl": [
     "Święta",
@@ -197,7 +200,8 @@ window.SL_HOLIDAY_UI = {
     "Dzień Niepodległości",
     "Święto Pracy",
     "Wielkanoc",
-    "Wielki Piątek"
+    "Wielki Piątek",
+    "Jutro"
   ],
   "de": [
     "Feiertage",
@@ -247,7 +251,8 @@ window.SL_HOLIDAY_UI = {
     "Unabhängigkeitstag",
     "Tag der Arbeit",
     "Ostersonntag",
-    "Karfreitag"
+    "Karfreitag",
+    "Morgen"
   ],
   "ar": [
     "الأعياد",
@@ -297,7 +302,8 @@ window.SL_HOLIDAY_UI = {
     "عيد الاستقلال",
     "عيد العمال",
     "أحد الفصح",
-    "الجمعة العظيمة"
+    "الجمعة العظيمة",
+    "غدًا"
   ],
   "fr": [
     "Fêtes",
@@ -347,7 +353,8 @@ window.SL_HOLIDAY_UI = {
     "Jour de l’indépendance",
     "Fête du Travail",
     "Dimanche de Pâques",
-    "Vendredi saint"
+    "Vendredi saint",
+    "Demain"
   ],
   "es": [
     "Festividades",
@@ -397,7 +404,8 @@ window.SL_HOLIDAY_UI = {
     "Día de la Independencia",
     "Día del Trabajo",
     "Domingo de Pascua",
-    "Viernes Santo"
+    "Viernes Santo",
+    "Mañana"
   ],
   "it": [
     "Festività",
@@ -447,7 +455,8 @@ window.SL_HOLIDAY_UI = {
     "Giorno dell’indipendenza",
     "Festa del lavoro",
     "Domenica di Pasqua",
-    "Venerdì santo"
+    "Venerdì santo",
+    "Domani"
   ],
   "pt": [
     "Feriados",
@@ -497,7 +506,8 @@ window.SL_HOLIDAY_UI = {
     "Dia da Independência",
     "Dia do Trabalhador",
     "Domingo de Páscoa",
-    "Sexta-feira Santa"
+    "Sexta-feira Santa",
+    "Amanhã"
   ],
   "ro": [
     "Sărbători",
@@ -547,7 +557,8 @@ window.SL_HOLIDAY_UI = {
     "Ziua Independenței",
     "Ziua Muncii",
     "Duminica Paștelui",
-    "Vinerea Mare"
+    "Vinerea Mare",
+    "Mâine"
   ],
   "hy": [
     "Տոներ",
@@ -597,7 +608,8 @@ window.SL_HOLIDAY_UI = {
     "Անկախության օր",
     "Աշխատանքի օր",
     "Զատիկ",
-    "Ավագ ուրբաթ"
+    "Ավագ ուրբաթ",
+    "Վաղը"
   ],
   "ka": [
     "დღესასწაულები",
@@ -647,7 +659,8 @@ window.SL_HOLIDAY_UI = {
     "დამოუკიდებლობის დღე",
     "შრომის დღე",
     "აღდგომა",
-    "დიდი პარასკევი"
+    "დიდი პარასკევი",
+    "ხვალ"
   ],
   "tr": [
     "Bayramlar",
@@ -697,7 +710,8 @@ window.SL_HOLIDAY_UI = {
     "Bağımsızlık Günü",
     "İşçi Bayramı",
     "Paskalya Pazarı",
-    "Kutsal Cuma"
+    "Kutsal Cuma",
+    "Yarın"
   ],
   "el": [
     "Γιορτές",
@@ -747,7 +761,8 @@ window.SL_HOLIDAY_UI = {
     "Ημέρα Ανεξαρτησίας",
     "Εργατική Πρωτομαγιά",
     "Κυριακή του Πάσχα",
-    "Μεγάλη Παρασκευή"
+    "Μεγάλη Παρασκευή",
+    "Αύριο"
   ],
   "nl": [
     "Feestdagen",
@@ -797,7 +812,8 @@ window.SL_HOLIDAY_UI = {
     "Onafhankelijkheidsdag",
     "Dag van de Arbeid",
     "Eerste paasdag",
-    "Goede Vrijdag"
+    "Goede Vrijdag",
+    "Morgen"
   ],
   "cs": [
     "Svátky",
@@ -847,7 +863,8 @@ window.SL_HOLIDAY_UI = {
     "Den nezávislosti",
     "Svátek práce",
     "Velikonoční neděle",
-    "Velký pátek"
+    "Velký pátek",
+    "Zítra"
   ],
   "sk": [
     "Sviatky",
@@ -897,7 +914,8 @@ window.SL_HOLIDAY_UI = {
     "Deň nezávislosti",
     "Sviatok práce",
     "Veľkonočná nedeľa",
-    "Veľký piatok"
+    "Veľký piatok",
+    "Zajtra"
   ],
   "hu": [
     "Ünnepek",
@@ -947,7 +965,8 @@ window.SL_HOLIDAY_UI = {
     "Függetlenség napja",
     "A munka ünnepe",
     "Húsvétvasárnap",
-    "Nagypéntek"
+    "Nagypéntek",
+    "Holnap"
   ],
   "sv": [
     "Högtider",
@@ -997,7 +1016,8 @@ window.SL_HOLIDAY_UI = {
     "Självständighetsdagen",
     "Arbetarrörelsens dag",
     "Påskdagen",
-    "Långfredagen"
+    "Långfredagen",
+    "I morgon"
   ],
   "bg": [
     "Празници",
@@ -1047,7 +1067,8 @@ window.SL_HOLIDAY_UI = {
     "Ден на независимостта",
     "Ден на труда",
     "Великден",
-    "Разпети петък"
+    "Разпети петък",
+    "Утре"
   ],
   "az": [
     "Bayramlar",
@@ -1097,7 +1118,8 @@ window.SL_HOLIDAY_UI = {
     "Müstəqillik Günü",
     "Əmək Günü",
     "Pasxa bazarı",
-    "Müqəddəs cümə"
+    "Müqəddəs cümə",
+    "Sabah"
   ],
   "zh-Hans": [
     "节日",
@@ -1147,7 +1169,8 @@ window.SL_HOLIDAY_UI = {
     "独立日",
     "劳动节",
     "复活节",
-    "耶稣受难日"
+    "耶稣受难日",
+    "明天"
   ],
   "ja": [
     "祝日・記念日",
@@ -1197,7 +1220,8 @@ window.SL_HOLIDAY_UI = {
     "独立記念日",
     "労働者の日",
     "復活祭の日曜日",
-    "聖金曜日"
+    "聖金曜日",
+    "明日"
   ],
   "ko": [
     "공휴일·기념일",
@@ -1247,7 +1271,8 @@ window.SL_HOLIDAY_UI = {
     "독립기념일",
     "노동절",
     "부활절 일요일",
-    "성금요일"
+    "성금요일",
+    "내일"
   ],
   "he": [
     "חגים",
@@ -1297,7 +1322,8 @@ window.SL_HOLIDAY_UI = {
     "יום העצמאות",
     "יום העבודה",
     "יום ראשון של פסחא",
-    "יום שישי הטוב"
+    "יום שישי הטוב",
+    "מחר"
   ],
   "hi": [
     "त्योहार",
@@ -1347,7 +1373,8 @@ window.SL_HOLIDAY_UI = {
     "स्वतंत्रता दिवस",
     "श्रम दिवस",
     "ईस्टर रविवार",
-    "गुड फ्राइडे"
+    "गुड फ्राइडे",
+    "कल"
   ],
   "id": [
     "Hari raya",
@@ -1397,7 +1424,8 @@ window.SL_HOLIDAY_UI = {
     "Hari Kemerdekaan",
     "Hari Buruh",
     "Minggu Paskah",
-    "Jumat Agung"
+    "Jumat Agung",
+    "Besok"
   ],
   "vi": [
     "Ngày lễ",
@@ -1447,7 +1475,8 @@ window.SL_HOLIDAY_UI = {
     "Ngày Độc lập",
     "Ngày Quốc tế Lao động",
     "Chủ nhật Phục sinh",
-    "Thứ Sáu Tuần Thánh"
+    "Thứ Sáu Tuần Thánh",
+    "Ngày mai"
   ],
   "sw": [
     "Sikukuu",
@@ -1497,7 +1526,8 @@ window.SL_HOLIDAY_UI = {
     "Siku ya Uhuru",
     "Siku ya Wafanyakazi",
     "Jumapili ya Pasaka",
-    "Ijumaa Kuu"
+    "Ijumaa Kuu",
+    "Kesho"
   ],
   "fa": [
     "تعطیلات و مناسبت‌ها",
@@ -1547,7 +1577,8 @@ window.SL_HOLIDAY_UI = {
     "روز استقلال",
     "روز کارگر",
     "یکشنبه عید پاک",
-    "جمعه نیک"
+    "جمعه نیک",
+    "فردا"
   ],
   "ur": [
     "تہوار",
@@ -1597,7 +1628,8 @@ window.SL_HOLIDAY_UI = {
     "یوم آزادی",
     "یوم مزدور",
     "ایسٹر اتوار",
-    "گڈ فرائیڈے"
+    "گڈ فرائیڈے",
+    "کل"
   ],
   "bn": [
     "উৎসব",
@@ -1647,7 +1679,8 @@ window.SL_HOLIDAY_UI = {
     "স্বাধীনতা দিবস",
     "শ্রমিক দিবস",
     "ইস্টার রবিবার",
-    "গুড ফ্রাইডে"
+    "গুড ফ্রাইডে",
+    "আগামীকাল"
   ],
   "th": [
     "วันสำคัญ",
@@ -1697,7 +1730,8 @@ window.SL_HOLIDAY_UI = {
     "วันเอกราช",
     "วันแรงงาน",
     "วันอีสเตอร์",
-    "วันศุกร์ประเสริฐ"
+    "วันศุกร์ประเสริฐ",
+    "พรุ่งนี้"
   ],
   "ms": [
     "Hari perayaan",
@@ -1747,7 +1781,8 @@ window.SL_HOLIDAY_UI = {
     "Hari Kemerdekaan",
     "Hari Pekerja",
     "Ahad Easter",
-    "Jumaat Agung"
+    "Jumaat Agung",
+    "Esok"
   ],
   "fil": [
     "Mga pista at pagdiriwang",
@@ -1797,7 +1832,8 @@ window.SL_HOLIDAY_UI = {
     "Araw ng Kalayaan",
     "Araw ng Paggawa",
     "Linggo ng Pagkabuhay",
-    "Biyernes Santo"
+    "Biyernes Santo",
+    "Bukas"
   ],
   "nb": [
     "Høytider",
@@ -1847,7 +1883,8 @@ window.SL_HOLIDAY_UI = {
     "Uavhengighetsdagen",
     "Arbeidernes dag",
     "Første påskedag",
-    "Langfredag"
+    "Langfredag",
+    "I morgen"
   ],
   "da": [
     "Helligdage og mærkedage",
@@ -1897,7 +1934,8 @@ window.SL_HOLIDAY_UI = {
     "Uafhængighedsdagen",
     "Arbejdernes kampdag",
     "Påskedag",
-    "Langfredag"
+    "Langfredag",
+    "I morgen"
   ],
   "fi": [
     "Juhlapäivät",
@@ -1947,7 +1985,8 @@ window.SL_HOLIDAY_UI = {
     "Itsenäisyyspäivä",
     "Työn juhla",
     "Pääsiäissunnuntai",
-    "Pitkäperjantai"
+    "Pitkäperjantai",
+    "Huomenna"
   ],
   "sr": [
     "Празници",
@@ -1997,6 +2036,7 @@ window.SL_HOLIDAY_UI = {
     "Дан независности",
     "Празник рада",
     "Ускрс",
-    "Велики петак"
+    "Велики петак",
+    "Сутра"
   ]
 };
