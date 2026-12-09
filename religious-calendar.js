@@ -43,5 +43,22 @@ window.slReligiousCalendar=function(year){
  const already=new Set(rows.map(r=>r[1].normalize('NFC').toLowerCase()));
  for(const [d,n] of extended[year]||[]){if(!already.has(n.normalize('NFC').toLowerCase())){push(d,n);already.add(n.normalize('NFC').toLowerCase())}}
 
+
+// Additional annual observances from Meiji Jingu's published rites and Sikh Association of the Triad Nanakshahi calendar.
+// Sikh dates below follow the fixed Nanakshahi tradition; other Sikh communities may observe different dates.
+// Bahá’í dates: bahai.org/action/devotional-life/calendar and bahaicanada.bahai.ca/en/significant-baha-i-dates.
+ const annual=[
+ ["01-01","Gantan Sai — Shinto"],["02-11","Kigen-sai — Shinto (Meiji Jingu)"],["02-17","Kinen-sai — Shinto (Meiji Jingu)"],["04-11","Empress Shōken memorial rite — Shinto (Meiji Jingu)"],["05-03","Spring Grand Festival — Shinto (Meiji Jingu)"],["06-30","Ōharae summer purification — Shinto"],["07-30","Emperor Meiji memorial rite — Shinto (Meiji Jingu)"],["11-01","Enshrinement anniversary — Shinto (Meiji Jingu)"],["11-03","Reitaisai — Shinto (Meiji Jingu)"],["11-15","Shichi-Go-San — Shinto"],["11-23","Niiname-sai harvest thanksgiving — Shinto"],["12-31","Ōharae winter purification — Shinto"],["12-31","Joya-sai year-end rite — Shinto (Meiji Jingu)"],
+ ["01-14","Maghi — Sikh"],["03-14","Nanakshahi New Year — Sikh"],["04-14","Vaisakhi — Sikh"],["06-16","Martyrdom of Guru Arjan — Sikh"],["10-20","Installation of Guru Granth Sahib — Sikh"],["11-24","Martyrdom of Guru Tegh Bahadur — Sikh"],["12-26","Martyrdom of the younger Sahibzade — Sikh"],
+ ["02-02","Imbolc — Pagan / Wiccan"],["05-01","Beltane — Pagan / Wiccan"],["08-01","Lammas — Pagan / Wiccan"],["10-31","Samhain — Pagan / Wiccan"],["02-15","Parinirvana Day — Buddhist"],["08-13","Obon begins — Japanese Buddhist (August tradition)"],["03-26","Birth of Zarathustra — Zoroastrian (Fasli tradition)"]
+ ];
+ const bahai={
+ 2026:[["02-25","Ayyám-i-Há begins — Bahá’í"],["03-02","Bahá’í Fast begins"]],
+ 2027:[["05-24","Declaration of the Báb — Bahá’í"],["05-29","Ascension of Bahá’u’lláh — Bahá’í"],["07-10","Martyrdom of the Báb — Bahá’í"]],
+ 2028:[["02-26","Ayyám-i-Há begins — Bahá’í"],["03-01","Bahá’í Fast begins"],["04-20","Ridván begins — Bahá’í"],["04-28","Ninth Day of Ridván — Bahá’í"],["05-01","Twelfth Day of Ridván — Bahá’í"]]
+ };
+ if(year===2027){for(const [d,n] of bahai[2027]){const row=rows.find(r=>r[1]===n);if(row)row[0]=d;}}
+ const existingNames=new Set(rows.map(r=>r[1].normalize("NFC").toLowerCase()));
+ for(const [d,n] of [...annual,...(bahai[year]||[])]){const k=n.normalize("NFC").toLowerCase();if(!existingNames.has(k)){push(d,n);existingNames.add(k)}}
  return [...new Map(rows.map(r=>[r.join('|'),r])).values()].sort((a,b)=>a[0].localeCompare(b[0])||a[1].localeCompare(b[1]));
 };
