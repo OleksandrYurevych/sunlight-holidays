@@ -18,14 +18,14 @@ const canvas=el('canvas','sl-card-preview');canvas.width=W;canvas.height=H;canva
 const actions=el('div','sl-card-actions');actions.hidden=true;const png=el('button'),pdf=el('button');png.type=pdf.type='button';actions.append(png,pdf);
 const status=el('p','sl-card-status');status.setAttribute('role','status');status.setAttribute('aria-live','polite');
 const rewardStatus=el('p','sl-card-reward-status');rewardStatus.setAttribute('role','status');rewardStatus.setAttribute('aria-live','polite');dialog.append(head,form,canvas,actions,status,rewardStatus);document.body.append(dialog);
-const logo=new Image();logo.src='./gift.svg';let active=null,dialogEpoch=0,pendingReward=null,awarding=false;
+const logo=new Image();logo.src='./gift.svg';const signatureArt=new Image();const signatureReady=new Promise(resolve=>{signatureArt.onload=()=>resolve(true);signatureArt.onerror=()=>resolve(false)});signatureArt.src='./holiday-signature-background.jpg?v=1';let active=null,dialogEpoch=0,pendingReward=null,awarding=false;
 function rewardLabels(){rewardLabel.hidden=!SLCardReward.available();rewardText.textContent='☀ +5 SP → Holidays';}window.addEventListener(SLCardReward.event,()=>{pendingReward=null;rewardStatus.textContent='';rewardLabels()});
 function labels(){rewardLabels();languageText.textContent=(window.SL_HOLIDAY_LANGUAGE_EXTRA[siteLang()]||window.SL_HOLIDAY_LANGUAGE_EXTRA.en)[0];const a=dict();title.textContent='💌 '+a[0];rtext.textContent=a[1];stext.textContent=a[8]+' ('+(a[9]||a[2])+')';generate.textContent=a[3];png.textContent=a[4];pdf.textContent=a[5];close.setAttribute('aria-label',greetings()[6]);canvas.setAttribute('aria-label',a[0]);dialog.dir=['ar','he','fa','ur'].includes(siteLang())?'rtl':'ltr'}
 function nameOf(item){const n=item.article?.querySelector('.sl-holiday-name');return lang()===siteLang()&&n?.dataset.original===item.name?n.textContent:SLH.getName(item.name,item.country,lang())}
 function textParts(value){try{return [...new Intl.Segmenter(lang(),{granularity:'word'}).segment(value)].map(v=>v.segment)}catch(e){return value.split(/(\s+)/)}}
 function chars(value){try{return [...new Intl.Segmenter(lang(),{granularity:'grapheme'}).segment(value)].map(v=>v.segment)}catch(e){return Array.from(value)}}
 function wrap(ctx,text,max){const lines=[];for(const p of String(text).split('\n')){let line='';for(const part of textParts(p)){if(ctx.measureText(line+part).width<=max){line+=part;continue}if(line.trim()){lines.push(line.trim());line=''}if(ctx.measureText(part).width<=max){line=part.trimStart();continue}for(const c of chars(part)){if(line&&ctx.measureText(line+c).width>max){lines.push(line);line=''}line+=c}}lines.push(line.trim())}return lines}
-function drawText(ctx,text,top,height,maxWidth,size,min,weight,color){let lines,leading;for(let n=size;n>=min;n--){ctx.font=weight+' '+n+'px system-ui, sans-serif';leading=n*1.34;lines=wrap(ctx,text,maxWidth);if(lines.length*leading<=height)break}if(lines.length*leading>height)throw Error('Text exceeds available space');ctx.fillStyle=color;ctx.textAlign='center';ctx.textBaseline='middle';ctx.direction=rtl()?'rtl':'ltr';const y=top+(height-lines.length*leading)/2+leading/2;lines.forEach((line,i)=>ctx.fillText(line,W/2,y+i*leading,maxWidth))}
+function drawText(ctx,text,top,height,maxWidth,size,min,weight,color,opts={}){ctx.save();let lines,leading;for(let n=size;n>=min;n--){ctx.font=weight+' '+n+'px '+(opts.serif?'Georgia, Times New Roman, serif, system-ui':'system-ui, sans-serif');leading=n*1.34;lines=wrap(ctx,text,maxWidth);if(lines.length*leading<=height)break}if(lines.length*leading>height)throw Error('Text exceeds available space');ctx.fillStyle=color;ctx.textAlign='center';ctx.textBaseline='middle';ctx.direction=rtl()?'rtl':'ltr';const y=top+(height-lines.length*leading)/2+leading/2;ctx.shadowColor=opts.glow||'#000';ctx.shadowBlur=opts.glow?18:5;lines.forEach((line,i)=>ctx.fillText(line,opts.x||W/2,y+i*leading,maxWidth));ctx.restore()}
 function frame(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()}
 function sun(ctx,x,y,r){ctx.save();ctx.strokeStyle='#ffcc68';ctx.lineWidth=4;ctx.shadowColor='#ffc24f';ctx.shadowBlur=18;for(let i=0;i<16;i++){const a=i*Math.PI/8;ctx.beginPath();ctx.moveTo(x+Math.cos(a)*(r+10),y+Math.sin(a)*(r+10));ctx.lineTo(x+Math.cos(a)*(r+25),y+Math.sin(a)*(r+25));ctx.stroke()}const g=ctx.createRadialGradient(x-r*.25,y-r*.3,3,x,y,r);g.addColorStop(0,'#fff8d4');g.addColorStop(.6,'#ffd475');g.addColorStop(1,'#d78926');ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();ctx.restore()}
 function rule(ctx,y){const g=ctx.createLinearGradient(160,y,1040,y);g.addColorStop(0,'#d8a64600');g.addColorStop(.5,'#ffe5a0');g.addColorStop(1,'#d8a64600');ctx.strokeStyle=g;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(160,y);ctx.lineTo(1040,y);ctx.stroke()}
@@ -55,8 +55,30 @@ function draw(translatedName){
  const labels=dict(lang()), name=translatedName||nameOf(active), parts=SLHolidayCopy.makeMessage(active,lang(),name).split('\n'), body=parts.slice(1).join('\n');
  const [month,day]=active.date.split('-').map(Number),date=new Date(active.year,month-1,day,12);
  const dateText=new Intl.DateTimeFormat(lang(),{day:'numeric',month:'long',year:'numeric',calendar:'gregory'}).format(date);
+ if(signatureArt.complete&&signatureArt.naturalWidth){
+ ctx.drawImage(signatureArt,0,0,W,H);
+ const gold={serif:true,glow:'#e8a239'},violet={serif:true,glow:'#e62dff'};
+ function panel(x,y,w,h,alpha){ctx.save();frame(ctx,x,y,w,h,24);ctx.fillStyle='rgba(13,9,30,'+alpha+')';ctx.fill();ctx.restore()}
+ panel(170,303,860,400,.68);
+ drawText(ctx,'LIGHT OF THE SUN',312,64,820,46,27,'700','#ffe3a1',gold);
+ drawText(ctx,(window.SL_HOLIDAY_UI[lang()]||window.SL_HOLIDAY_UI.en)[0],380,42,820,30,18,'500','#ffdc88',gold);
+ drawText(ctx,dateText,426,51,800,30,18,'500','#fff3d2',gold);
+ drawText(ctx,name,488,205,810,67,20,'700','#fff0bc',gold);
+ const rx=390,rw=650,cx=715;
+ panel(rx,716,rw,328,.8);
+ if(recipient.value.trim()){
+ drawText(ctx,labels[7]||labels[1],726,40,620,26,16,'500','#ffdf9e',{x:cx,serif:true});
+ ctx.save();ctx.strokeStyle='#fa5aff';ctx.lineWidth=2;ctx.shadowColor='#ed1cff';ctx.shadowBlur=19;frame(ctx,rx+12,773,rw-24,111,18);ctx.stroke();ctx.restore();
+ drawText(ctx,recipient.value.trim(),779,98,610,57,18,'700','#fff0fc',{x:cx,...violet});
+ }
+ drawText(ctx,body,892,142,610,35,15,'500','#fff3df',{x:cx,serif:true});
+ if(sender.value.trim()){panel(280,1475,600,145,.84);drawText(ctx,labels[8]||labels[2],1480,38,560,26,16,'500','#ffdf9e',{x:580,serif:true});drawText(ctx,sender.value.trim(),1521,86,560,38,15,'700','#fff0cb',{x:580,...gold})}
+ ctx.save();ctx.shadowColor='#ffcc65';ctx.shadowBlur=18;ctx.fillStyle='#e7ba65';frame(ctx,910,1430,225,225,15);ctx.fill();ctx.restore();
+ drawQR(ctx,920,1440);
+ drawText(ctx,'Light of the Sun Holidays',1630,28,630,20,15,'500','#ffdf91',{x:580,serif:true});
+ }else{
  signatureBackdrop(ctx);
- const edge=ctx.createLinearGradient(0,0,W,H);edge.addColorStop(0,'#fff1a8');edge.addColorStop(.35,'#ee9d4d');edge.addColorStop(.65,'#92c5b1');edge.addColorStop(1,'#ffe6a3');ctx.save();ctx.strokeStyle=edge;ctx.lineWidth=5;ctx.shadowColor='#ffcc6a';ctx.shadowBlur=25;frame(ctx,38,38,W-76,H-76,46);ctx.stroke();ctx.shadowBlur=0;ctx.lineWidth=1.5;ctx.strokeStyle='#e6bb6a88';frame(ctx,58,58,W-116,H-116,35);ctx.stroke();ctx.restore();
+ const edge=ctx.createLinearGradient(0,0,W,H);edge.addColorStop(0,'#fff1a8');edge.addColorStop(.35,'#ee9d4d');edge.addColorStop(.65,'#ed47ff');edge.addColorStop(1,'#ffe6a3');ctx.save();ctx.strokeStyle=edge;ctx.lineWidth=5;ctx.shadowColor='#ffcc6a';ctx.shadowBlur=25;frame(ctx,38,38,W-76,H-76,46);ctx.stroke();ctx.shadowBlur=0;ctx.lineWidth=1.5;ctx.strokeStyle='#e6bb6a88';frame(ctx,58,58,W-116,H-116,35);ctx.stroke();ctx.restore();
  sun(ctx,600,145,42);
  if(logo.complete&&logo.naturalWidth){ctx.save();ctx.shadowColor='#e7bb64';ctx.shadowBlur=14;ctx.drawImage(logo,555,101,90,90);ctx.restore()}
  drawText(ctx,'LIGHT OF THE SUN',219,54,1020,42,27,'700','#ffe3a1');
@@ -64,11 +86,13 @@ function draw(translatedName){
  drawText(ctx,dateText,355,60,1000,34,21,'500','#f6d58d');
  drawText(ctx,name,424,244,1000,74,24,'800','#fff0ce');
  rule(ctx,684);
- if(recipient.value.trim()){drawText(ctx,labels[7]||labels[1],702,40,970,26,18,'500','#deb879');drawText(ctx,recipient.value.trim(),744,125,970,60,22,'700','#fff2d7')}
+ if(recipient.value.trim()){drawText(ctx,labels[7]||labels[1],702,40,970,26,18,'500','#deb879');drawText(ctx,recipient.value.trim(),744,125,970,60,22,'700','#fff2d7',{serif:true,glow:'#dc38ff'})}
  drawText(ctx,body,891,300,960,42,20,'500','#fff3df');
  rule(ctx,1205);
  if(sender.value.trim()){drawText(ctx,labels[8]||labels[2],1220,35,990,26,17,'500','#d9b77f');drawText(ctx,sender.value.trim(),1257,110,990,43,19,'700','#fff0cb')}
- drawQR(ctx,498,1390);drawText(ctx,'Light of the Sun Holidays',1600,38,1020,24,17,'500','#f3d18e');
+ drawQR(ctx,920,1390);drawText(ctx,'Light of the Sun Holidays',1600,38,1020,24,17,'500','#f3d18e');
+
+ }
  canvas.hidden=false;actions.hidden=false;status.textContent=''
 }
 // PDF embeds the already rendered card, preserving complex-script glyphs and exact design.
@@ -87,7 +111,7 @@ function makePdf(jpg,w,h){
 }
 function save(href,ext,revoke=false){const a=el('a');a.href=href;a.download='Light-of-the-Sun-Holiday-'+active.year+'-'+active.date+'.'+ext;document.body.append(a);a.click();a.remove();if(revoke)setTimeout(()=>URL.revokeObjectURL(href),30000)}
 function renderSafe(name){try{if(!active)return false;draw(name);return true}catch(e){canvas.hidden=actions.hidden=true;status.textContent=dict()[6];return false}}
-form.addEventListener('submit',async e=>{e.preventDefault();if(awarding||!active)return;const renderEpoch=dialogEpoch,item=active,target=lang();awarding=true;generate.disabled=true;cardLanguage.disabled=true;let translated;try{translated=target===siteLang()?nameOf(item):await SLH.getNameFor(item.name,item.country,target)}catch(e){translated=SLH.getName(item.name,item.country,target)}finally{awarding=false;generate.disabled=false;cardLanguage.disabled=false}if(renderEpoch!==dialogEpoch||active!==item||lang()!==target||!renderSafe(translated))return;if(!SLCardReward.available())return;const ep=dialogEpoch,owner=SLCardReward.owner(),project='sunlight-holidays';if(!pendingReward||pendingReward.owner!==owner)pendingReward={id:SLCardReward.token(),project,owner};const request=pendingReward;awarding=true;generate.disabled=true;rewardStatus.textContent='☀ +5 SP …';try{const result=await SLCardReward.award(request.id,request.project);if(ep!==dialogEpoch||SLCardReward.owner()!==owner)return;if(['ok','owned'].includes(result.status)){pendingReward=null;rewardStatus.textContent='✓ +5 SP · '+SLCardReward.projectName(result.project_id)+(result.balance!=null?' · '+Number(result.balance).toLocaleString(lang())+' SP':'')}else{rewardStatus.textContent='⚠ +5 SP · '+dict()[6]}}finally{awarding=false;generate.disabled=false}});
+form.addEventListener('submit',async e=>{e.preventDefault();if(awarding||!active)return;const renderEpoch=dialogEpoch,item=active,target=lang();awarding=true;generate.disabled=true;cardLanguage.disabled=true;let translated;try{await Promise.race([signatureReady,new Promise(resolve=>setTimeout(resolve,4000))]);translated=target===siteLang()?nameOf(item):await SLH.getNameFor(item.name,item.country,target)}catch(e){translated=SLH.getName(item.name,item.country,target)}finally{awarding=false;generate.disabled=false;cardLanguage.disabled=false}if(renderEpoch!==dialogEpoch||active!==item||lang()!==target||!renderSafe(translated))return;if(!SLCardReward.available())return;const ep=dialogEpoch,owner=SLCardReward.owner(),project='sunlight-holidays';if(!pendingReward||pendingReward.owner!==owner)pendingReward={id:SLCardReward.token(),project,owner};const request=pendingReward;awarding=true;generate.disabled=true;rewardStatus.textContent='☀ +5 SP …';try{const result=await SLCardReward.award(request.id,request.project);if(ep!==dialogEpoch||SLCardReward.owner()!==owner)return;if(['ok','owned'].includes(result.status)){pendingReward=null;rewardStatus.textContent='✓ +5 SP · '+SLCardReward.projectName(result.project_id)+(result.balance!=null?' · '+Number(result.balance).toLocaleString(lang())+' SP':'')}else{rewardStatus.textContent='⚠ +5 SP · '+dict()[6]}}finally{awarding=false;generate.disabled=false}});
 cardLanguage.addEventListener('change',()=>{canvas.hidden=actions.hidden=true;status.textContent='';});
 for(const input of [recipient,sender])input.addEventListener('input',()=>{canvas.hidden=actions.hidden=true;status.textContent=''});
 png.onclick=()=>{try{save(canvas.toDataURL('image/png'),'png')}catch(e){status.textContent=dict()[6]}};
