@@ -203,6 +203,48 @@ window.SL_WISDOM_DATA = {
       "lang": "en",
       "kind": "reflection",
       "source": "Robert Greene · The 48 Laws of Power"
+    },
+    {
+      "id": 33,
+      "lang": "la",
+      "original": "Non exiguum temporis habemus, sed multum perdidimus.",
+      "kind": "quote",
+      "author": "Seneca · De brevitate vitae 1.3"
+    },
+    {
+      "id": 34,
+      "lang": "la",
+      "original": "Dum differtur, vita transcurrit.",
+      "kind": "quote",
+      "author": "Seneca · Epistulae morales 1.3"
+    },
+    {
+      "id": 35,
+      "lang": "la",
+      "original": "Nusquam est qui ubique est.",
+      "kind": "quote",
+      "author": "Seneca · Epistulae morales 2.2"
+    },
+    {
+      "id": 36,
+      "lang": "la",
+      "original": "Non qui parum habet, sed qui plus cupit, pauper est.",
+      "kind": "quote",
+      "author": "Seneca · Epistulae morales 2.6"
+    },
+    {
+      "id": 37,
+      "lang": "la",
+      "original": "Homines, dum docent, discunt.",
+      "kind": "quote",
+      "author": "Seneca · Epistulae morales 7.8"
+    },
+    {
+      "id": 38,
+      "lang": "la",
+      "original": "Saepius opinione quam re laboramus.",
+      "kind": "quote",
+      "author": "Seneca · Epistulae morales 13.4"
     }
   ],
   "translations": {
@@ -238,7 +280,13 @@ window.SL_WISDOM_DATA = {
       "Dotrzymuj słowa, nawet gdy nikt nie patrzy.",
       "Reputację budują czyny, nie obietnice.",
       "Wybierz właściwy moment, nie tylko najszybszy.",
-      "Wiedz, kiedy zatrzymać się po sukcesie."
+      "Wiedz, kiedy zatrzymać się po sukcesie.",
+      "Nie chodzi o to, że mamy mało czasu, lecz o to, że wiele go marnujemy.",
+      "Gdy odkładamy życie, ono przemija.",
+      "Kto jest wszędzie, jest nigdzie.",
+      "Ubogo żyje nie ten, kto ma mało, lecz ten, kto pragnie więcej.",
+      "Ucząc innych, ludzie sami się uczą.",
+      "Częściej cierpimy w wyobraźni niż w rzeczywistości."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -272,7 +320,13 @@ window.SL_WISDOM_DATA = {
       "Halte dein Wort, auch wenn niemand zusieht.",
       "Ansehen wächst durch Taten, nicht durch Versprechen.",
       "Wähle den richtigen Moment, nicht bloß den schnellsten.",
-      "Wisse, wann du nach einem Erfolg aufhören solltest."
+      "Wisse, wann du nach einem Erfolg aufhören solltest.",
+      "Nicht dass wir wenig Zeit haben, sondern dass wir viel davon vergeuden.",
+      "Während wir das Leben aufschieben, vergeht es.",
+      "Wer überall ist, ist nirgends.",
+      "Arm ist nicht, wer wenig hat, sondern wer mehr begehrt.",
+      "Menschen lernen, während sie lehren.",
+      "Wir leiden häufiger in der Vorstellung als in der Wirklichkeit."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -306,7 +360,13 @@ window.SL_WISDOM_DATA = {
       "أوفِ بوعدك حتى إن لم يرك أحد.",
       "السمعة تُبنى بالأفعال لا بالوعود.",
       "اختر اللحظة المناسبة لا الأسرع فحسب.",
-      "اعرف متى تتوقف بعد النجاح."
+      "اعرف متى تتوقف بعد النجاح.",
+      "ليس وقتنا قليلًا، بل نحن نهدر الكثير منه.",
+      "بينما نؤجل الحياة، تمضي الحياة.",
+      "من كان في كل مكان لم يكن في أي مكان.",
+      "الفقير ليس من يملك القليل، بل من يرغب في المزيد.",
+      "يتعلم الناس وهم يعلّمون غيرهم.",
+      "نعاني في الخيال أكثر مما نعاني في الواقع."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -340,7 +400,13 @@ window.SL_WISDOM_DATA = {
       "Tiens parole même quand personne ne te regarde.",
       "La réputation se construit par les actes, non les promesses.",
       "Choisis le bon moment, pas seulement le plus rapide.",
-      "Sache t’arrêter après un succès."
+      "Sache t’arrêter après un succès.",
+      "Ce n’est pas que nous ayons peu de temps, mais nous en gaspillons beaucoup.",
+      "Tandis que nous remettons la vie à plus tard, elle s’écoule.",
+      "Qui est partout n’est nulle part.",
+      "Est pauvre non celui qui possède peu, mais celui qui désire davantage.",
+      "Les hommes apprennent en enseignant.",
+      "Nous souffrons plus souvent en imagination que dans la réalité."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -374,7 +440,13 @@ window.SL_WISDOM_DATA = {
       "Cumple tu palabra incluso cuando nadie te vea.",
       "La reputación se construye con hechos, no promesas.",
       "Elige el momento oportuno, no solo el más rápido.",
-      "Aprende cuándo detenerte después del éxito."
+      "Aprende cuándo detenerte después del éxito.",
+      "No es que tengamos poco tiempo, sino que desperdiciamos mucho.",
+      "Mientras aplazamos la vida, esta transcurre.",
+      "Quien está en todas partes no está en ninguna.",
+      "No es pobre quien tiene poco, sino quien desea más.",
+      "Las personas aprenden al enseñar.",
+      "Sufrimos más a menudo en la imaginación que en la realidad."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -408,7 +480,13 @@ window.SL_WISDOM_DATA = {
       "Mantieni la parola anche quando nessuno ti vede.",
       "La reputazione si costruisce con i fatti, non con le promesse.",
       "Scegli il momento giusto, non solo il più rapido.",
-      "Sappi quando fermarti dopo un successo."
+      "Sappi quando fermarti dopo un successo.",
+      "Non è che abbiamo poco tempo, ma ne sprechiamo molto.",
+      "Mentre rimandiamo la vita, essa scorre via.",
+      "Chi è dappertutto non è in nessun luogo.",
+      "Non è povero chi ha poco, ma chi desidera di più.",
+      "Le persone imparano mentre insegnano.",
+      "Soffriamo più spesso nell’immaginazione che nella realtà."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -442,7 +520,13 @@ window.SL_WISDOM_DATA = {
       "Cumpre a tua palavra mesmo quando ninguém vê.",
       "A reputação constrói-se com atos, não promessas.",
       "Escolhe o momento certo, não apenas o mais rápido.",
-      "Sabe quando parar depois do sucesso."
+      "Sabe quando parar depois do sucesso.",
+      "Não é que tenhamos pouco tempo, mas desperdiçamos muito dele.",
+      "Enquanto adiamos a vida, ela passa.",
+      "Quem está em toda parte não está em lugar algum.",
+      "Pobre não é quem tem pouco, mas quem deseja mais.",
+      "As pessoas aprendem enquanto ensinam.",
+      "Sofremos mais vezes na imaginação do que na realidade."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -476,7 +560,13 @@ window.SL_WISDOM_DATA = {
       "Ține-ți cuvântul chiar când nimeni nu te vede.",
       "Reputația se clădește prin fapte, nu promisiuni.",
       "Alege momentul potrivit, nu doar pe cel mai rapid.",
-      "Știi când să te oprești după succes."
+      "Știi când să te oprești după succes.",
+      "Nu avem puțin timp, ci risipim mult din el.",
+      "În timp ce amânăm viața, ea trece.",
+      "Cine este pretutindeni nu este nicăieri.",
+      "Sărac nu este cel care are puțin, ci cel care dorește mai mult.",
+      "Oamenii învață în timp ce îi învață pe alții.",
+      "Suferim mai adesea în imaginație decât în realitate."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -510,7 +600,13 @@ window.SL_WISDOM_DATA = {
       "Պահիր խոսքդ, նույնիսկ երբ ոչ ոք չի տեսնում։",
       "Համբավը կառուցվում է գործերով, ոչ թե խոստումներով։",
       "Ընտրիր ճիշտ պահը, ոչ միայն ամենաարագը։",
-      "Իմացիր, թե երբ կանգ առնել հաջողությունից հետո։"
+      "Իմացիր, թե երբ կանգ առնել հաջողությունից հետո։",
+      "Ոչ թե քիչ ժամանակ ունենք, այլ շատ ժամանակ ենք վատնում։",
+      "Մինչ կյանքը հետաձգում ենք, այն անցնում է։",
+      "Ով ամենուր է, նա ոչ մի տեղ չէ։",
+      "Աղքատ է ոչ թե նա, ով քիչ ունի, այլ նա, ով ավելին է ցանկանում։",
+      "Ուրիշներին սովորեցնելով՝ մարդիկ իրենք են սովորում։",
+      "Մենք ավելի հաճախ տառապում ենք երևակայության մեջ, քան իրականում։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -544,7 +640,13 @@ window.SL_WISDOM_DATA = {
       "შეასრულე სიტყვა მაშინაც, როცა არავინ გიყურებს.",
       "რეპუტაცია საქმით იქმნება და არა დაპირებებით.",
       "აირჩიე შესაფერისი მომენტი და არა მხოლოდ ყველაზე სწრაფი.",
-      "იცოდე, როდის გაჩერდე წარმატების შემდეგ."
+      "იცოდე, როდის გაჩერდე წარმატების შემდეგ.",
+      "დრო ცოტა კი არ გვაქვს, არამედ მის დიდ ნაწილს ვფლანგავთ.",
+      "სანამ ცხოვრებას გადავდებთ, ის გადის.",
+      "ვინც ყველგანაა, ის არსადაა.",
+      "ღარიბი ის კი არ არის, ვისაც ცოტა აქვს, არამედ ის, ვისაც მეტი სურს.",
+      "ადამიანები სწავლობენ, როცა სხვებს ასწავლიან.",
+      "უფრო ხშირად წარმოსახვაში ვიტანჯებით, ვიდრე სინამდვილეში."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -578,7 +680,13 @@ window.SL_WISDOM_DATA = {
       "Kimse görmese bile sözünü tut.",
       "İtibar vaatlerle değil, eylemlerle oluşur.",
       "Sadece en hızlı anı değil, doğru anı seç.",
-      "Başarıdan sonra ne zaman duracağını bil."
+      "Başarıdan sonra ne zaman duracağını bil.",
+      "Az zamanımız yok; zamanımızın çoğunu boşa harcıyoruz.",
+      "Yaşamayı ertelerken hayat geçip gider.",
+      "Her yerde olan hiçbir yerde değildir.",
+      "Yoksul olan, az şeye sahip olan değil, daha fazlasını arzulayandır.",
+      "İnsanlar öğretirken öğrenirler.",
+      "Gerçeklikten çok, hayalimizde acı çekeriz."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -612,7 +720,13 @@ window.SL_WISDOM_DATA = {
       "Κράτα τον λόγο σου ακόμα κι αν δεν σε βλέπει κανείς.",
       "Η φήμη χτίζεται με πράξεις, όχι με υποσχέσεις.",
       "Διάλεξε τη σωστή στιγμή, όχι απλώς την ταχύτερη.",
-      "Μάθε πότε να σταματάς μετά την επιτυχία."
+      "Μάθε πότε να σταματάς μετά την επιτυχία.",
+      "Δεν έχουμε λίγο χρόνο, αλλά σπαταλάμε πολύ από αυτόν.",
+      "Ενώ αναβάλλουμε τη ζωή, αυτή περνά.",
+      "Όποιος είναι παντού δεν είναι πουθενά.",
+      "Φτωχός δεν είναι όποιος έχει λίγα, αλλά όποιος επιθυμεί περισσότερα.",
+      "Οι άνθρωποι μαθαίνουν όταν διδάσκουν.",
+      "Υποφέρουμε συχνότερα στη φαντασία μας παρά στην πραγματικότητα."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -646,7 +760,13 @@ window.SL_WISDOM_DATA = {
       "Houd je woord, ook als niemand kijkt.",
       "Reputatie groeit door daden, niet door beloften.",
       "Kies het juiste moment, niet alleen het snelste.",
-      "Weet wanneer je na succes moet stoppen."
+      "Weet wanneer je na succes moet stoppen.",
+      "Niet dat we weinig tijd hebben, maar we verspillen er veel van.",
+      "Terwijl we het leven uitstellen, gaat het voorbij.",
+      "Wie overal is, is nergens.",
+      "Arm is niet wie weinig heeft, maar wie meer verlangt.",
+      "Mensen leren terwijl ze lesgeven.",
+      "We lijden vaker in onze verbeelding dan in de werkelijkheid."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -680,7 +800,13 @@ window.SL_WISDOM_DATA = {
       "Dodrž slovo, i když se nikdo nedívá.",
       "Pověst se buduje činy, ne sliby.",
       "Vyber správný okamžik, ne jen nejrychlejší.",
-      "Věz, kdy se po úspěchu zastavit."
+      "Věz, kdy se po úspěchu zastavit.",
+      "Nemáme málo času, ale mnoho ho promarníme.",
+      "Zatímco život odkládáme, on plyne.",
+      "Kdo je všude, není nikde.",
+      "Chudý není ten, kdo má málo, ale ten, kdo touží po více.",
+      "Lidé se učí, když učí druhé.",
+      "Častěji trpíme v představách než ve skutečnosti."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -714,7 +840,13 @@ window.SL_WISDOM_DATA = {
       "Dodrž slovo, aj keď sa nikto nepozerá.",
       "Povesť sa buduje skutkami, nie sľubmi.",
       "Vyber správny okamih, nielen najrýchlejší.",
-      "Vedz, kedy sa po úspechu zastaviť."
+      "Vedz, kedy sa po úspechu zastaviť.",
+      "Nemáme málo času, ale veľa ho premárnime.",
+      "Kým život odkladáme, on plynie.",
+      "Kto je všade, nie je nikde.",
+      "Chudobný nie je ten, kto má málo, ale ten, kto túži po viac.",
+      "Ľudia sa učia, keď učia iných.",
+      "Častejšie trpíme v predstavách než v skutočnosti."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -748,7 +880,13 @@ window.SL_WISDOM_DATA = {
       "Tartsd a szavad akkor is, ha senki sem lát.",
       "A jó hírnév tettekből épül, nem ígéretekből.",
       "A megfelelő pillanatot válaszd, ne csak a leggyorsabbat.",
-      "Tudd, mikor kell megállni a siker után."
+      "Tudd, mikor kell megállni a siker után.",
+      "Nem kevés időnk van, hanem sokat elpazarolunk belőle.",
+      "Miközben halogatjuk az életet, az elmúlik.",
+      "Aki mindenütt van, sehol sincs.",
+      "Nem az szegény, akinek kevese van, hanem aki többre vágyik.",
+      "Az emberek tanítás közben tanulnak.",
+      "Gyakrabban szenvedünk képzeletünkben, mint a valóságban."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -782,7 +920,13 @@ window.SL_WISDOM_DATA = {
       "Håll ditt ord även när ingen ser.",
       "Anseende byggs av handlingar, inte löften.",
       "Välj rätt ögonblick, inte bara det snabbaste.",
-      "Vet när du ska sluta efter en framgång."
+      "Vet när du ska sluta efter en framgång.",
+      "Det är inte så att vi har ont om tid, utan att vi slösar bort mycket av den.",
+      "Medan vi skjuter upp livet går det förbi.",
+      "Den som är överallt är ingenstans.",
+      "Fattig är inte den som har lite, utan den som vill ha mer.",
+      "Människor lär sig medan de undervisar.",
+      "Vi lider oftare i fantasin än i verkligheten."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -816,7 +960,13 @@ window.SL_WISDOM_DATA = {
       "Дръж на думата си, дори никой да не те вижда.",
       "Репутацията се гради с дела, не с обещания.",
       "Избери точния момент, не просто най-бързия.",
-      "Знай кога да спреш след успех."
+      "Знай кога да спреш след успех.",
+      "Не че имаме малко време, а прахосваме голяма част от него.",
+      "Докато отлагаме живота, той отминава.",
+      "Който е навсякъде, не е никъде.",
+      "Беден е не този, който има малко, а този, който желае повече.",
+      "Хората се учат, докато учат другите.",
+      "Страдаме по-често във въображението си, отколкото в действителността."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -850,7 +1000,13 @@ window.SL_WISDOM_DATA = {
       "Heç kim görməsə belə, sözünə əməl et.",
       "Nüfuz vədlərlə deyil, əməllərlə yaranır.",
       "Sadəcə ən sürətli deyil, doğru anı seç.",
-      "Uğurdan sonra nə vaxt dayanacağını bil."
+      "Uğurdan sonra nə vaxt dayanacağını bil.",
+      "Vaxtımız az deyil, onun çoxunu boş yerə sərf edirik.",
+      "Yaşamağı təxirə salarkən həyat ötüb keçir.",
+      "Hər yerdə olan heç bir yerdə deyil.",
+      "Kasıb az şeyi olan deyil, daha çoxunu arzulayandır.",
+      "İnsanlar öyrədərkən özləri də öyrənirlər.",
+      "Biz gerçəklikdən daha çox xəyalımızda əzab çəkirik."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -884,7 +1040,13 @@ window.SL_WISDOM_DATA = {
       "即使无人看见，也要信守诺言。",
       "声誉来自行动，而非承诺。",
       "选择恰当的时机，而不只是最快的时机。",
-      "成功之后也要知道何时停下。"
+      "成功之后也要知道何时停下。",
+      "并不是我们拥有的时间太少，而是浪费的时间太多。",
+      "当我们推迟生活时，生命已悄然流逝。",
+      "无处不在的人，其实无处立足。",
+      "贫穷的不是拥有得少的人，而是渴望更多的人。",
+      "人在教导他人时也在学习。",
+      "我们在想象中遭受痛苦的次数，比在现实中更多。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -918,7 +1080,13 @@ window.SL_WISDOM_DATA = {
       "誰も見ていなくても約束を守れ。",
       "評判は約束ではなく行動で築かれる。",
       "速さだけでなく、適切な時機を選べ。",
-      "成功した後も、いつ止めるべきかを知れ。"
+      "成功した後も、いつ止めるべきかを知れ。",
+      "時間が少ないのではなく、その多くを浪費しているのだ。",
+      "生きることを先延ばしにしている間に、人生は過ぎ去る。",
+      "どこにでもいる者は、どこにもいない。",
+      "貧しいのは持ち物が少ない者ではなく、さらに多くを欲する者だ。",
+      "人は教えることで学ぶ。",
+      "私たちは現実よりも想像の中で苦しむことのほうが多い。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -952,7 +1120,13 @@ window.SL_WISDOM_DATA = {
       "아무도 보지 않아도 약속을 지켜라.",
       "평판은 약속이 아니라 행동으로 쌓인다.",
       "가장 빠른 때가 아니라 적절한 때를 선택하라.",
-      "성공한 뒤 언제 멈출지 알아라."
+      "성공한 뒤 언제 멈출지 알아라.",
+      "우리에게 시간이 적은 것이 아니라 많은 시간을 낭비하는 것이다.",
+      "삶을 미루는 동안 인생은 흘러간다.",
+      "어디에나 있는 사람은 어디에도 없다.",
+      "가난한 사람은 가진 것이 적은 사람이 아니라 더 많이 원하는 사람이다.",
+      "사람은 가르치면서 배운다.",
+      "우리는 현실보다 상상 속에서 더 자주 고통받는다."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -986,7 +1160,13 @@ window.SL_WISDOM_DATA = {
       "עמוד במילתך גם כשאיש אינו רואה.",
       "מוניטין נבנה במעשים, לא בהבטחות.",
       "בחר את הרגע המתאים, לא רק את המהיר ביותר.",
-      "דע מתי לעצור אחרי הצלחה."
+      "דע מתי לעצור אחרי הצלחה.",
+      "לא מעט זמן יש לנו, אלא חלק גדול ממנו אנו מבזבזים.",
+      "בעודנו דוחים את החיים, הם חולפים.",
+      "מי שנמצא בכל מקום אינו נמצא בשום מקום.",
+      "עני אינו מי שיש לו מעט, אלא מי שרוצה יותר.",
+      "אנשים לומדים בשעה שהם מלמדים.",
+      "אנו סובלים בדמיון לעיתים קרובות יותר מאשר במציאות."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -1020,7 +1200,13 @@ window.SL_WISDOM_DATA = {
       "कोई न देखे तब भी अपना वचन निभाओ।",
       "प्रतिष्ठा कर्मों से बनती है, वादों से नहीं।",
       "सिर्फ सबसे तेज़ नहीं, सही समय चुनो।",
-      "सफलता के बाद कब रुकना है, यह जानो।"
+      "सफलता के बाद कब रुकना है, यह जानो।",
+      "हमारे पास समय कम नहीं है, बल्कि हम उसका बहुत हिस्सा बर्बाद करते हैं।",
+      "जब हम जीना टालते रहते हैं, जीवन बीत जाता है।",
+      "जो हर जगह है, वह कहीं नहीं है।",
+      "गरीब वह नहीं जिसके पास कम है, बल्कि वह है जो और अधिक चाहता है।",
+      "लोग सिखाते हुए सीखते हैं।",
+      "हम वास्तविकता से अधिक बार कल्पना में कष्ट पाते हैं।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -1054,7 +1240,13 @@ window.SL_WISDOM_DATA = {
       "Tepati janjimu meski tak seorang pun melihat.",
       "Reputasi dibangun oleh tindakan, bukan janji.",
       "Pilih saat yang tepat, bukan sekadar yang tercepat.",
-      "Ketahui kapan harus berhenti setelah berhasil."
+      "Ketahui kapan harus berhenti setelah berhasil.",
+      "Bukan waktu kita yang sedikit, melainkan banyak waktu yang kita sia-siakan.",
+      "Saat kita menunda hidup, kehidupan berlalu.",
+      "Orang yang berada di mana-mana tidak berada di mana pun.",
+      "Orang miskin bukanlah yang memiliki sedikit, melainkan yang menginginkan lebih banyak.",
+      "Orang belajar ketika mengajar.",
+      "Kita lebih sering menderita dalam bayangan daripada dalam kenyataan."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -1088,7 +1280,13 @@ window.SL_WISDOM_DATA = {
       "Giữ lời ngay cả khi không ai nhìn thấy.",
       "Danh tiếng được xây bằng hành động, không phải lời hứa.",
       "Chọn thời điểm thích hợp, không chỉ thời điểm nhanh nhất.",
-      "Hãy biết khi nào nên dừng lại sau thành công."
+      "Hãy biết khi nào nên dừng lại sau thành công.",
+      "Không phải ta có ít thời gian, mà ta lãng phí quá nhiều thời gian.",
+      "Trong khi ta trì hoãn việc sống, cuộc đời trôi qua.",
+      "Người ở khắp nơi thì chẳng ở nơi nào.",
+      "Người nghèo không phải là người có ít, mà là người muốn nhiều hơn.",
+      "Con người học hỏi khi dạy người khác.",
+      "Ta đau khổ trong tưởng tượng thường xuyên hơn trong thực tế."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -1122,7 +1320,13 @@ window.SL_WISDOM_DATA = {
       "Timiza ahadi yako hata kama hakuna anayekuona.",
       "Sifa hujengwa kwa matendo, si ahadi.",
       "Chagua wakati unaofaa, si ule wa haraka tu.",
-      "Jua wakati wa kusimama baada ya mafanikio."
+      "Jua wakati wa kusimama baada ya mafanikio.",
+      "Si kwamba tuna muda mchache, bali tunapoteza muda mwingi.",
+      "Tunapoahirisha kuishi, maisha yanapita.",
+      "Aliye kila mahali hayupo popote.",
+      "Maskini si mwenye vitu vichache, bali anayetaka zaidi.",
+      "Watu hujifunza wanapofundisha.",
+      "Tunateseka mara nyingi zaidi katika mawazo kuliko katika uhalisia."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -1156,7 +1360,13 @@ window.SL_WISDOM_DATA = {
       "حتی اگر کسی نمی‌بیند به قولت وفا کن.",
       "اعتبار با کردار ساخته می‌شود، نه وعده.",
       "زمان مناسب را انتخاب کن، نه فقط سریع‌ترین زمان را.",
-      "پس از موفقیت بدان چه هنگام باید ایستاد."
+      "پس از موفقیت بدان چه هنگام باید ایستاد.",
+      "نه اینکه وقت کمی داریم، بلکه بخش زیادی از آن را هدر می‌دهیم.",
+      "در حالی که زندگی را به تعویق می‌اندازیم، زندگی می‌گذرد.",
+      "کسی که همه‌جا هست، هیچ‌جا نیست.",
+      "فقیر کسی نیست که اندک دارد، بلکه کسی است که بیشتر می‌خواهد.",
+      "انسان‌ها هنگام آموزش دادن یاد می‌گیرند.",
+      "ما بیشتر در خیال رنج می‌بریم تا در واقعیت."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -1190,7 +1400,13 @@ window.SL_WISDOM_DATA = {
       "کوئی نہ دیکھے تب بھی اپنا وعدہ نبھاؤ۔",
       "نیک نامی عمل سے بنتی ہے، وعدوں سے نہیں۔",
       "صرف تیز ترین نہیں، مناسب وقت چنو۔",
-      "کامیابی کے بعد جان لو کہ کب رکنا ہے۔"
+      "کامیابی کے بعد جان لو کہ کب رکنا ہے۔",
+      "ہمارے پاس وقت کم نہیں بلکہ ہم اس کا بڑا حصہ ضائع کرتے ہیں۔",
+      "جب ہم جینا ملتوی کرتے رہتے ہیں تو زندگی گزر جاتی ہے۔",
+      "جو ہر جگہ ہے وہ کہیں نہیں ہے۔",
+      "غریب وہ نہیں جس کے پاس کم ہے بلکہ وہ ہے جو زیادہ چاہتا ہے۔",
+      "لوگ سکھاتے ہوئے خود بھی سیکھتے ہیں۔",
+      "ہم حقیقت کی نسبت تصور میں زیادہ بار تکلیف اٹھاتے ہیں۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -1224,7 +1440,13 @@ window.SL_WISDOM_DATA = {
       "কেউ না দেখলেও কথা রাখো।",
       "সুনাম গড়ে ওঠে কাজে, প্রতিশ্রুতিতে নয়।",
       "শুধু দ্রুততম নয়, সঠিক মুহূর্তটি বেছে নাও।",
-      "সাফল্যের পর কখন থামতে হয় তা জানো।"
+      "সাফল্যের পর কখন থামতে হয় তা জানো।",
+      "আমাদের সময় কম নয়, বরং আমরা তার অনেকটাই অপচয় করি।",
+      "আমরা বেঁচে থাকাকে পিছিয়ে দিতে দিতে জীবন পেরিয়ে যায়।",
+      "যে সর্বত্র থাকে সে কোথাও থাকে না।",
+      "গরিব সে নয় যার অল্প আছে, বরং সে যে আরও বেশি চায়।",
+      "শেখাতে শেখাতে মানুষ নিজেও শেখে।",
+      "বাস্তবের চেয়ে কল্পনায় আমরা বেশি বার কষ্ট পাই।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -1258,7 +1480,13 @@ window.SL_WISDOM_DATA = {
       "รักษาคำพูดแม้ไม่มีใครเห็น",
       "ชื่อเสียงสร้างจากการกระทำ ไม่ใช่คำสัญญา",
       "เลือกเวลาที่เหมาะสม ไม่ใช่แค่เวลาที่เร็วที่สุด",
-      "จงรู้ว่าเมื่อใดควรหยุดหลังความสำเร็จ"
+      "จงรู้ว่าเมื่อใดควรหยุดหลังความสำเร็จ",
+      "ไม่ใช่ว่าเรามีเวลาน้อย แต่เราใช้เวลามากมายไปอย่างสูญเปล่า",
+      "ขณะที่เราผัดผ่อนการใช้ชีวิต ชีวิตก็ผ่านไป",
+      "ผู้ที่อยู่ทุกหนแห่งย่อมไม่อยู่ที่ใดเลย",
+      "คนจนไม่ใช่คนที่มีน้อย แต่คือคนที่อยากได้มากขึ้น",
+      "คนเราเรียนรู้ขณะสอนผู้อื่น",
+      "เราทุกข์ในจินตนาการบ่อยกว่าในความเป็นจริง"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -1292,7 +1520,13 @@ window.SL_WISDOM_DATA = {
       "Tepati janjimu walaupun tiada siapa melihat.",
       "Reputasi dibina melalui tindakan, bukan janji.",
       "Pilih saat yang tepat, bukan sekadar yang terpantas.",
-      "Ketahui bila perlu berhenti selepas kejayaan."
+      "Ketahui bila perlu berhenti selepas kejayaan.",
+      "Bukan masa kita yang sedikit, tetapi banyak masa yang kita sia-siakan.",
+      "Ketika kita menangguhkan kehidupan, ia terus berlalu.",
+      "Orang yang berada di mana-mana tidak berada di mana pun.",
+      "Orang miskin bukan yang memiliki sedikit, tetapi yang menginginkan lebih banyak.",
+      "Manusia belajar ketika mengajar.",
+      "Kita lebih kerap menderita dalam bayangan daripada dalam kenyataan."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -1326,7 +1560,13 @@ window.SL_WISDOM_DATA = {
       "Tuparin ang salita mo kahit walang nakakakita.",
       "Ang reputasyon ay binubuo ng gawa, hindi pangako.",
       "Piliin ang tamang sandali, hindi lamang ang pinakamabilis.",
-      "Alamin kung kailan titigil matapos magtagumpay."
+      "Alamin kung kailan titigil matapos magtagumpay.",
+      "Hindi sa kakaunti ang ating oras, kundi marami tayong sinasayang nito.",
+      "Habang ipinagpapaliban natin ang pamumuhay, lumilipas ang buhay.",
+      "Ang nasa lahat ng lugar ay wala sa anumang lugar.",
+      "Hindi mahirap ang may kakaunti, kundi ang naghahangad ng higit pa.",
+      "Natututo ang mga tao habang nagtuturo.",
+      "Mas madalas tayong nagdurusa sa imahinasyon kaysa sa realidad."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -1360,7 +1600,13 @@ window.SL_WISDOM_DATA = {
       "Hold ord selv når ingen ser.",
       "Omdømme bygges av handlinger, ikke løfter.",
       "Velg rett øyeblikk, ikke bare det raskeste.",
-      "Vit når du bør stoppe etter suksess."
+      "Vit når du bør stoppe etter suksess.",
+      "Det er ikke slik at vi har lite tid, men at vi sløser bort mye av den.",
+      "Mens vi utsetter livet, går det forbi.",
+      "Den som er overalt, er ingen steder.",
+      "Fattig er ikke den som har lite, men den som ønsker mer.",
+      "Mennesker lærer mens de underviser.",
+      "Vi lider oftere i fantasien enn i virkeligheten."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -1394,7 +1640,13 @@ window.SL_WISDOM_DATA = {
       "Hold dit ord, selv når ingen ser det.",
       "Omdømme bygges gennem handlinger, ikke løfter.",
       "Vælg det rette øjeblik, ikke blot det hurtigste.",
-      "Vid, hvornår du skal stoppe efter succes."
+      "Vid, hvornår du skal stoppe efter succes.",
+      "Det er ikke, fordi vi har lidt tid, men fordi vi spilder meget af den.",
+      "Mens vi udsætter livet, går det forbi.",
+      "Den, der er overalt, er ingen steder.",
+      "Fattig er ikke den, der har lidt, men den, der ønsker mere.",
+      "Mennesker lærer, mens de underviser.",
+      "Vi lider oftere i fantasien end i virkeligheden."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -1428,7 +1680,13 @@ window.SL_WISDOM_DATA = {
       "Pidä sanasi, vaikka kukaan ei näe.",
       "Maine rakentuu teoista, ei lupauksista.",
       "Valitse oikea hetki, älä vain nopeinta.",
-      "Tiedä, milloin lopettaa menestyksen jälkeen."
+      "Tiedä, milloin lopettaa menestyksen jälkeen.",
+      "Meillä ei ole liian vähän aikaa, vaan tuhlaamme sitä paljon.",
+      "Kun lykkäämme elämistä, elämä kulkee ohi.",
+      "Joka on kaikkialla, ei ole missään.",
+      "Köyhä ei ole se, jolla on vähän, vaan se, joka haluaa enemmän.",
+      "Ihmiset oppivat opettaessaan.",
+      "Kärsimme useammin mielikuvituksessamme kuin todellisuudessa."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -1462,7 +1720,13 @@ window.SL_WISDOM_DATA = {
       "Држи реч и када те нико не види.",
       "Углед се гради делима, не обећањима.",
       "Изабери прави тренутак, не само најбржи.",
-      "Знај када треба стати после успеха."
+      "Знај када треба стати после успеха.",
+      "Није да имамо мало времена, већ га много расипамо.",
+      "Док одлажемо живот, он пролази.",
+      "Ко је свуда, није нигде.",
+      "Сиромашан није онај ко мало има, већ онај ко жели више.",
+      "Људи уче док подучавају друге.",
+      "Чешће патимо у машти него у стварности."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -1496,7 +1760,13 @@ window.SL_WISDOM_DATA = {
       "Keep your word even when no one is watching.",
       "Reputation grows through deeds, not promises.",
       "Choose the right moment, not merely the quickest one.",
-      "Know when to stop after success."
+      "Know when to stop after success.",
+      "It is not that we have little time, but that we waste much of it.",
+      "While we postpone living, life slips away.",
+      "He who is everywhere is nowhere.",
+      "It is not the man who has little, but the man who desires more, who is poor.",
+      "People learn while they teach.",
+      "We suffer more often in imagination than in reality."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -1530,7 +1800,13 @@ window.SL_WISDOM_DATA = {
       "Дотримуйся слова, навіть коли ніхто не бачить.",
       "Репутацію будують вчинки, а не обіцянки.",
       "Обирай слушну мить, а не просто найшвидшу.",
-      "Умій зупинитися після успіху."
+      "Умій зупинитися після успіху.",
+      "Не те щоб у нас було мало часу, але ми багато його марнуємо.",
+      "Поки ми відкладаємо життя, воно минає.",
+      "Хто скрізь, той ніде.",
+      "Бідний не той, хто мало має, а той, хто прагне більшого.",
+      "Навчаючи інших, люди самі вчаться.",
+      "Ми частіше страждаємо в уяві, ніж у дійсності."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -1564,7 +1840,13 @@ window.SL_WISDOM_DATA = {
       "Держи слово, даже когда никто не видит.",
       "Репутацию создают поступки, а не обещания.",
       "Выбирай подходящий момент, а не просто самый быстрый.",
-      "Умей остановиться после успеха."
+      "Умей остановиться после успеха.",
+      "Не то чтобы у нас было мало времени, но много его мы растрачиваем.",
+      "Пока мы откладываем жизнь, она проходит.",
+      "Кто везде, тот нигде.",
+      "Беден не тот, кто мало имеет, а тот, кто желает большего.",
+      "Обучая других, люди учатся сами.",
+      "Мы чаще страдаем в воображении, чем в действительности."
     ]
   }
 };
