@@ -951,6 +951,84 @@ window.SL_WISDOM_DATA = {
       "lang": "en",
       "original": "Let your success benefit others.",
       "kind": "aphorism"
+    },
+    {
+      "id": 137,
+      "lang": "en",
+      "original": "We become just by practicing justice.",
+      "kind": "paraphrase",
+      "source": "Aristotle · Nicomachean Ethics II.1 (1103b)",
+      "sourceUrl": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+      "attributions": {
+        "ru": "По мотивам: Аристотель · Никомахова этика II.1",
+        "uk": "За мотивами: Арістотель · Нікомахова етика II.1",
+        "ar": "مستوحى من: أرسطو · الأخلاق النيقوماخية II.1"
+      }
+    },
+    {
+      "id": 138,
+      "lang": "en",
+      "original": "Even with every other good thing, life without friends is undesirable.",
+      "kind": "paraphrase",
+      "source": "Aristotle · Nicomachean Ethics VIII.1 (1155a)",
+      "sourceUrl": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0086.tlg010.perseus-eng2%3A8/",
+      "attributions": {
+        "ru": "По мотивам: Аристотель · Никомахова этика VIII.1",
+        "uk": "За мотивами: Арістотель · Нікомахова етика VIII.1",
+        "ar": "مستوحى من: أرسطو · الأخلاق النيقوماخية VIII.1"
+      }
+    },
+    {
+      "id": 139,
+      "lang": "en",
+      "original": "Before sleeping, reflect on the deeds of your day.",
+      "kind": "paraphrase",
+      "source": "Pythagorean tradition · Golden Verses 39–44",
+      "sourceUrl": "https://en.wikisource.org/wiki/Pythagoras_Source_Book_and_Library/Part_2/Chapter_2",
+      "attributions": {
+        "ru": "По мотивам: Пифагорейская традиция · Золотые стихи 39–44",
+        "uk": "За мотивами: Піфагорійська традиція · Золоті вірші 39–44",
+        "ar": "مستوحى من: التقليد الفيثاغوري · الأبيات الذهبية 39–44"
+      }
+    },
+    {
+      "id": 140,
+      "lang": "en",
+      "original": "Practice moderation in food, drink, and exercise.",
+      "kind": "paraphrase",
+      "source": "Pythagorean tradition · Golden Verses 32–34",
+      "sourceUrl": "https://en.wikisource.org/wiki/Pythagoras_Source_Book_and_Library/Part_2/Chapter_2",
+      "attributions": {
+        "ru": "По мотивам: Пифагорейская традиция · Золотые стихи 32–34",
+        "uk": "За мотивами: Піфагорійська традиція · Золоті вірші 32–34",
+        "ar": "مستوحى من: التقليد الفيثاغوري · الأبيات الذهبية 32–34"
+      }
+    },
+    {
+      "id": 141,
+      "lang": "en",
+      "original": "Life is like cycling: balance requires movement.",
+      "kind": "paraphrase",
+      "source": "Albert Einstein · Letter to Eduard, 5 Feb 1930",
+      "sourceUrl": "https://en.wikiquote.org/wiki/Albert_Einstein",
+      "attributions": {
+        "ru": "По мотивам: Альберт Эйнштейн · Письмо Эдуарду, 05.02.1930",
+        "uk": "За мотивами: Альберт Ейнштейн · Лист Едуарду, 05.02.1930",
+        "ar": "مستوحى من: ألبرت أينشتاين · رسالة إلى إدوارد، 05.02.1930"
+      }
+    },
+    {
+      "id": 142,
+      "lang": "en",
+      "original": "Never lose the desire to ask questions.",
+      "kind": "paraphrase",
+      "source": "Albert Einstein · William Miller, LIFE, 2 May 1955",
+      "sourceUrl": "https://www.pbs.org/wgbh/nova/einstein/wisd-nf.html",
+      "attributions": {
+        "ru": "По мотивам: Альберт Эйнштейн · LIFE, 02.05.1955",
+        "uk": "За мотивами: Альберт Ейнштейн · LIFE, 02.05.1955",
+        "ar": "مستوحى من: ألبرت أينشتاين · LIFE، 02.05.1955"
+      }
     }
   ],
   "translations": {
@@ -1090,7 +1168,13 @@ window.SL_WISDOM_DATA = {
       "Wysłuchaj, zanim odpowiesz.",
       "Obietnica to odpowiedzialność.",
       "Dbaj o Ziemię jak o własny dom.",
-      "Niech twój sukces służy innym."
+      "Niech twój sukces służy innym.",
+      "Stajemy się sprawiedliwi, postępując sprawiedliwie.",
+      "Nawet mając wszystkie inne dobra, człowiek nie chciałby żyć bez przyjaciół.",
+      "Przed snem zastanów się nad czynami minionego dnia.",
+      "Zachowuj umiar w jedzeniu, piciu i ćwiczeniach fizycznych.",
+      "Życie jest jak jazda na rowerze: równowaga wymaga ruchu.",
+      "Nigdy nie trać chęci zadawania pytań."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -1228,7 +1312,13 @@ window.SL_WISDOM_DATA = {
       "Höre zu, bevor du antwortest.",
       "Ein Versprechen ist eine Verantwortung.",
       "Sorge für die Erde wie für dein Zuhause.",
-      "Lass deinen Erfolg anderen zugutekommen."
+      "Lass deinen Erfolg anderen zugutekommen.",
+      "Wir werden gerecht, indem wir gerecht handeln.",
+      "Selbst mit allen anderen Gütern möchte niemand ohne Freunde leben.",
+      "Denke vor dem Schlafengehen über die Taten des Tages nach.",
+      "Übe Maß beim Essen, Trinken und Sport.",
+      "Das Leben gleicht dem Radfahren: Gleichgewicht erfordert Bewegung.",
+      "Verliere nie den Wunsch, Fragen zu stellen."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -1366,7 +1456,13 @@ window.SL_WISDOM_DATA = {
       "استمع قبل أن تجيب.",
       "الوعد مسؤولية.",
       "اعتنِ بالأرض كما تعتني ببيتك.",
-      "اجعل نجاحك ينفع الآخرين."
+      "اجعل نجاحك ينفع الآخرين.",
+      "نصبح عادلين عندما نتصرف بعدل.",
+      "حتى لو امتلك الإنسان كل الخيرات الأخرى، فلن يرغب في العيش بلا أصدقاء.",
+      "قبل النوم، تأمل أعمال يومك.",
+      "التزم بالاعتدال في الطعام والشراب والتمارين البدنية.",
+      "الحياة مثل ركوب الدراجة: التوازن يتطلب الحركة.",
+      "لا تفقد أبدًا رغبتك في طرح الأسئلة."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -1504,7 +1600,13 @@ window.SL_WISDOM_DATA = {
       "Écoute avant de répondre.",
       "Une promesse est une responsabilité.",
       "Prends soin de la Terre comme de ta maison.",
-      "Que ta réussite profite aux autres."
+      "Que ta réussite profite aux autres.",
+      "Nous devenons justes en agissant avec justice.",
+      "Même en possédant tous les autres biens, personne ne voudrait vivre sans amis.",
+      "Avant de dormir, réfléchis aux actes de ta journée.",
+      "Sois modéré dans la nourriture, la boisson et l’exercice physique.",
+      "La vie ressemble au vélo : l’équilibre exige le mouvement.",
+      "Ne perds jamais l’envie de poser des questions."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -1642,7 +1744,13 @@ window.SL_WISDOM_DATA = {
       "Escucha antes de responder.",
       "Una promesa es una responsabilidad.",
       "Cuida la Tierra como tu hogar.",
-      "Haz que tu éxito beneficie a los demás."
+      "Haz que tu éxito beneficie a los demás.",
+      "Nos volvemos justos actuando con justicia.",
+      "Incluso con todos los demás bienes, nadie querría vivir sin amigos.",
+      "Antes de dormir, reflexiona sobre los actos de tu día.",
+      "Practica la moderación en la comida, la bebida y el ejercicio.",
+      "La vida es como montar en bicicleta: el equilibrio requiere movimiento.",
+      "Nunca pierdas el deseo de hacer preguntas."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -1780,7 +1888,13 @@ window.SL_WISDOM_DATA = {
       "Ascolta prima di rispondere.",
       "Una promessa è una responsabilità.",
       "Prenditi cura della Terra come della tua casa.",
-      "Fa’ che il tuo successo giovi agli altri."
+      "Fa’ che il tuo successo giovi agli altri.",
+      "Diventiamo giusti agendo con giustizia.",
+      "Anche possedendo tutti gli altri beni, nessuno vorrebbe vivere senza amici.",
+      "Prima di dormire, rifletti sulle azioni della giornata.",
+      "Pratica la moderazione nel mangiare, nel bere e nell’esercizio fisico.",
+      "La vita è come andare in bicicletta: l’equilibrio richiede movimento.",
+      "Non perdere mai il desiderio di fare domande."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -1918,7 +2032,13 @@ window.SL_WISDOM_DATA = {
       "Ouve antes de responder.",
       "Uma promessa é uma responsabilidade.",
       "Cuida da Terra como da tua casa.",
-      "Que o teu sucesso beneficie os outros."
+      "Que o teu sucesso beneficie os outros.",
+      "Tornamo-nos justos ao agir com justiça.",
+      "Mesmo possuindo todos os outros bens, ninguém desejaria viver sem amigos.",
+      "Antes de dormir, reflete sobre os atos do teu dia.",
+      "Pratica a moderação na alimentação, na bebida e no exercício físico.",
+      "A vida é como andar de bicicleta: o equilíbrio exige movimento.",
+      "Nunca percas a vontade de fazer perguntas."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -2056,7 +2176,13 @@ window.SL_WISDOM_DATA = {
       "Ascultă înainte de a răspunde.",
       "O promisiune este o responsabilitate.",
       "Ai grijă de Pământ ca de casa ta.",
-      "Fă ca succesul tău să le fie de folos și altora."
+      "Fă ca succesul tău să le fie de folos și altora.",
+      "Devenim drepți prin fapte drepte.",
+      "Chiar având toate celelalte bunuri, nimeni nu ar dori să trăiască fără prieteni.",
+      "Înainte de culcare, reflectează asupra faptelor zilei.",
+      "Păstrează măsura în mâncare, băutură și exerciții fizice.",
+      "Viața seamănă cu mersul pe bicicletă: echilibrul cere mișcare.",
+      "Nu-ți pierde niciodată dorința de a pune întrebări."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -2194,7 +2320,13 @@ window.SL_WISDOM_DATA = {
       "Լսիր նախքան պատասխանելը։",
       "Խոստումը պատասխանատվություն է։",
       "Հոգ տար Երկրի մասին ինչպես քո տան։",
-      "Թող քո հաջողությունն օգտակար լինի ուրիշներին։"
+      "Թող քո հաջողությունն օգտակար լինի ուրիշներին։",
+      "Մենք արդար ենք դառնում՝ արդար վարվելով։",
+      "Նույնիսկ մյուս բոլոր բարիքներն ունենալով՝ ոչ ոք չի ցանկանա ապրել առանց ընկերների։",
+      "Քնելուց առաջ խորհիր օրվա արարքներիդ մասին։",
+      "Չափավոր եղիր սննդի, խմիչքի և ֆիզիկական վարժությունների հարցում։",
+      "Կյանքը նման է հեծանիվ վարելուն. հավասարակշռությունը շարժում է պահանջում։",
+      "Երբեք մի կորցրու հարցեր տալու ցանկությունը։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -2332,7 +2464,13 @@ window.SL_WISDOM_DATA = {
       "მოუსმინე, სანამ უპასუხებ.",
       "დაპირება პასუხისმგებლობაა.",
       "გაუფრთხილდი დედამიწას, როგორც საკუთარ სახლს.",
-      "დაე, შენმა წარმატებამ სხვებსაც მოუტანოს სარგებელი."
+      "დაე, შენმა წარმატებამ სხვებსაც მოუტანოს სარგებელი.",
+      "სამართლიანები ვხდებით, როცა სამართლიანად ვიქცევით.",
+      "ყველა სხვა სიკეთის მიუხედავად, არავის ენდომება მეგობრების გარეშე ცხოვრება.",
+      "ძილის წინ დაფიქრდი დღის განმავლობაში ჩადენილ საქმეებზე.",
+      "ზომიერება დაიცავი ჭამაში, სმაში და ფიზიკურ ვარჯიშში.",
+      "ცხოვრება ველოსიპედით სვლას ჰგავს: წონასწორობას მოძრაობა სჭირდება.",
+      "არასოდეს დაკარგო კითხვების დასმის სურვილი."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -2470,7 +2608,13 @@ window.SL_WISDOM_DATA = {
       "Cevap vermeden önce dinle.",
       "Söz vermek sorumluluk almaktır.",
       "Dünyaya kendi evin gibi özen göster.",
-      "Başarın başkalarına da yarar sağlasın."
+      "Başarın başkalarına da yarar sağlasın.",
+      "Adil davranarak adil oluruz.",
+      "Diğer bütün nimetlere sahip olsa bile kimse arkadaşsız yaşamak istemez.",
+      "Uyumadan önce gün içinde yaptıklarını düşün.",
+      "Yemede, içmede ve egzersizde ölçülü ol.",
+      "Hayat bisiklet sürmeye benzer: denge hareket gerektirir.",
+      "Soru sorma isteğini asla kaybetme."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -2608,7 +2752,13 @@ window.SL_WISDOM_DATA = {
       "Άκου πριν απαντήσεις.",
       "Μια υπόσχεση είναι ευθύνη.",
       "Φρόντιζε τη Γη σαν το σπίτι σου.",
-      "Ας ωφελεί η επιτυχία σου και τους άλλους."
+      "Ας ωφελεί η επιτυχία σου και τους άλλους.",
+      "Γινόμαστε δίκαιοι πράττοντας δίκαια.",
+      "Ακόμη κι αν είχε όλα τα άλλα αγαθά, κανείς δεν θα ήθελε να ζει χωρίς φίλους.",
+      "Πριν κοιμηθείς, σκέψου τις πράξεις της ημέρας σου.",
+      "Να τηρείς το μέτρο στο φαγητό, το ποτό και τη σωματική άσκηση.",
+      "Η ζωή μοιάζει με την ποδηλασία: η ισορροπία απαιτεί κίνηση.",
+      "Μη χάσεις ποτέ την επιθυμία να κάνεις ερωτήσεις."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -2746,7 +2896,13 @@ window.SL_WISDOM_DATA = {
       "Luister voordat je antwoordt.",
       "Een belofte is een verantwoordelijkheid.",
       "Zorg voor de aarde alsof het je thuis is.",
-      "Laat je succes ook anderen ten goede komen."
+      "Laat je succes ook anderen ten goede komen.",
+      "We worden rechtvaardig door rechtvaardig te handelen.",
+      "Zelfs met alle andere goede dingen zou niemand zonder vrienden willen leven.",
+      "Denk voor het slapengaan na over je daden van die dag.",
+      "Wees matig met eten, drinken en lichaamsbeweging.",
+      "Het leven is als fietsen: evenwicht vraagt om beweging.",
+      "Verlies nooit de wens om vragen te stellen."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -2884,7 +3040,13 @@ window.SL_WISDOM_DATA = {
       "Naslouchej, než odpovíš.",
       "Slib je odpovědnost.",
       "Pečuj o Zemi jako o svůj domov.",
-      "Ať tvůj úspěch prospívá i ostatním."
+      "Ať tvůj úspěch prospívá i ostatním.",
+      "Spravedlivými se stáváme spravedlivým jednáním.",
+      "Ani se všemi ostatními statky by nikdo nechtěl žít bez přátel.",
+      "Před spaním se zamysli nad skutky uplynulého dne.",
+      "Zachovávej míru v jídle, pití a tělesném cvičení.",
+      "Život je jako jízda na kole: rovnováha vyžaduje pohyb.",
+      "Nikdy neztrácej chuť klást otázky."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -3022,7 +3184,13 @@ window.SL_WISDOM_DATA = {
       "Počúvaj, skôr než odpovieš.",
       "Sľub je zodpovednosť.",
       "Staraj sa o Zem ako o svoj domov.",
-      "Nech tvoj úspech prospieva aj ostatným."
+      "Nech tvoj úspech prospieva aj ostatným.",
+      "Spravodlivými sa stávame spravodlivým konaním.",
+      "Ani so všetkými ostatnými dobrami by nikto nechcel žiť bez priateľov.",
+      "Pred spaním sa zamysli nad skutkami uplynulého dňa.",
+      "Zachovávaj mieru v jedle, pití a telesnom cvičení.",
+      "Život je ako jazda na bicykli: rovnováha vyžaduje pohyb.",
+      "Nikdy nestrácaj chuť klásť otázky."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -3160,7 +3328,13 @@ window.SL_WISDOM_DATA = {
       "Hallgass meg másokat, mielőtt válaszolsz.",
       "Az ígéret felelősség.",
       "Vigyázz a Földre, mint az otthonodra.",
-      "A sikered mások javát is szolgálja."
+      "A sikered mások javát is szolgálja.",
+      "Igazságossá úgy válunk, hogy igazságosan cselekszünk.",
+      "Még minden más jó birtokában sem akarna senki barátok nélkül élni.",
+      "Elalvás előtt gondold át a nap folyamán tett cselekedeteidet.",
+      "Tarts mértéket az evésben, ivásban és testmozgásban.",
+      "Az élet olyan, mint a kerékpározás: az egyensúlyhoz mozgás kell.",
+      "Soha ne veszítsd el a kérdezés vágyát."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -3298,7 +3472,13 @@ window.SL_WISDOM_DATA = {
       "Lyssna innan du svarar.",
       "Ett löfte är ett ansvar.",
       "Ta hand om jorden som ditt eget hem.",
-      "Låt din framgång komma andra till godo."
+      "Låt din framgång komma andra till godo.",
+      "Vi blir rättvisa genom att handla rättvist.",
+      "Även med allt annat gott skulle ingen vilja leva utan vänner.",
+      "Tänk igenom dagens handlingar innan du somnar.",
+      "Var måttfull i mat, dryck och motion.",
+      "Livet är som att cykla: balans kräver rörelse.",
+      "Förlora aldrig lusten att ställa frågor."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -3436,7 +3616,13 @@ window.SL_WISDOM_DATA = {
       "Изслушай, преди да отговориш.",
       "Обещанието е отговорност.",
       "Пази Земята като свой дом.",
-      "Нека успехът ти носи полза и на другите."
+      "Нека успехът ти носи полза и на другите.",
+      "Ставаме справедливи, като постъпваме справедливо.",
+      "Дори да притежава всички други блага, никой не би искал да живее без приятели.",
+      "Преди сън осмисли постъпките си през деня.",
+      "Спазвай умереност в храненето, пиенето и физическите упражнения.",
+      "Животът е като каране на велосипед: равновесието изисква движение.",
+      "Никога не губи желанието да задаваш въпроси."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -3574,7 +3760,13 @@ window.SL_WISDOM_DATA = {
       "Cavab verməzdən əvvəl dinlə.",
       "Vəd məsuliyyətdir.",
       "Yer kürəsini öz evin kimi qoru.",
-      "Uğurun başqalarına da fayda versin."
+      "Uğurun başqalarına da fayda versin.",
+      "Ədalətli davranaraq ədalətli oluruq.",
+      "Bütün başqa nemətlərə sahib olsa belə, heç kim dostsuz yaşamaq istəməz.",
+      "Yatmazdan əvvəl gün ərzində etdiklərini düşün.",
+      "Yeməkdə, içməkdə və fiziki məşqlərdə ölçülü ol.",
+      "Həyat velosiped sürməyə bənzəyir: tarazlıq hərəkət tələb edir.",
+      "Sual vermək istəyini heç vaxt itirmə."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -3712,7 +3904,13 @@ window.SL_WISDOM_DATA = {
       "先倾听，再回答。",
       "承诺就是责任。",
       "像爱护自己的家一样爱护地球。",
-      "让你的成功惠及他人。"
+      "让你的成功惠及他人。",
+      "我们通过公正的行为成为公正的人。",
+      "即使拥有其他一切美好的事物，也没有人愿意过没有朋友的生活。",
+      "睡前反思当天的所作所为。",
+      "饮食和锻炼都应适度。",
+      "人生如同骑自行车：保持平衡需要运动。",
+      "永远不要失去提问的愿望。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -3850,7 +4048,13 @@ window.SL_WISDOM_DATA = {
       "答える前に耳を傾けよう。",
       "約束には責任が伴う。",
       "地球を自分の家のように大切にしよう。",
-      "自分の成功を他の人のためにも役立てよう。"
+      "自分の成功を他の人のためにも役立てよう。",
+      "公正な行いを重ねることで、私たちは公正な人になる。",
+      "ほかのすべての恵みがあっても、友のいない人生を望む人はいない。",
+      "眠る前に、その日の行いを振り返ろう。",
+      "食事、飲み物、運動はほどほどにしよう。",
+      "人生は自転車に乗るようなものだ。バランスを保つには動きが必要だ。",
+      "問いかける意欲を決して失ってはならない。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -3988,7 +4192,13 @@ window.SL_WISDOM_DATA = {
       "대답하기 전에 귀 기울여라.",
       "약속은 책임이다.",
       "지구를 자신의 집처럼 돌보아라.",
-      "너의 성공이 다른 사람에게도 도움이 되게 하라."
+      "너의 성공이 다른 사람에게도 도움이 되게 하라.",
+      "정의롭게 행동함으로써 우리는 정의로운 사람이 된다.",
+      "다른 모든 좋은 것을 갖추어도 친구 없이 살고 싶은 사람은 없다.",
+      "잠들기 전에 하루 동안의 행동을 돌아보라.",
+      "음식과 음료와 운동에서 절제를 실천하라.",
+      "인생은 자전거 타기와 같다. 균형을 유지하려면 움직여야 한다.",
+      "질문하고 싶은 마음을 결코 잃지 마라."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -4126,7 +4336,13 @@ window.SL_WISDOM_DATA = {
       "הקשב לפני שתענה.",
       "הבטחה היא אחריות.",
       "שמור על כדור הארץ כמו על ביתך.",
-      "יהי רצון שהצלחתך תועיל גם לאחרים."
+      "יהי רצון שהצלחתך תועיל גם לאחרים.",
+      "אנו נעשים צודקים כאשר אנו נוהגים בצדק.",
+      "גם אילו היו לאדם כל שאר הדברים הטובים, הוא לא היה רוצה לחיות בלי חברים.",
+      "לפני השינה חשוב על מעשיך במשך היום.",
+      "נהג במתינות באכילה, בשתייה ובפעילות גופנית.",
+      "החיים דומים לרכיבה על אופניים: שיווי משקל דורש תנועה.",
+      "לעולם אל תאבד את הרצון לשאול שאלות."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -4264,7 +4480,13 @@ window.SL_WISDOM_DATA = {
       "उत्तर देने से पहले सुनो।",
       "वादा एक ज़िम्मेदारी है।",
       "पृथ्वी की देखभाल अपने घर की तरह करो।",
-      "तुम्हारी सफलता दूसरों के भी काम आए।"
+      "तुम्हारी सफलता दूसरों के भी काम आए।",
+      "न्यायपूर्ण आचरण करने से हम न्यायप्रिय बनते हैं।",
+      "अन्य सभी अच्छी चीज़ें होने पर भी कोई मित्रों के बिना जीना नहीं चाहेगा।",
+      "सोने से पहले दिन भर के अपने कार्यों पर विचार करो।",
+      "खाने, पीने और व्यायाम में संयम रखो।",
+      "जीवन साइकिल चलाने जैसा है: संतुलन के लिए गति आवश्यक है।",
+      "प्रश्न पूछने की इच्छा कभी मत खोओ।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -4402,7 +4624,13 @@ window.SL_WISDOM_DATA = {
       "Dengarkan sebelum menjawab.",
       "Janji adalah tanggung jawab.",
       "Rawat bumi seperti rumahmu sendiri.",
-      "Biarkan keberhasilanmu bermanfaat bagi orang lain."
+      "Biarkan keberhasilanmu bermanfaat bagi orang lain.",
+      "Kita menjadi adil dengan bertindak adil.",
+      "Sekalipun memiliki semua hal baik lainnya, tidak seorang pun ingin hidup tanpa teman.",
+      "Sebelum tidur, renungkan perbuatanmu sepanjang hari.",
+      "Bersikaplah secukupnya dalam makan, minum, dan berolahraga.",
+      "Hidup seperti mengendarai sepeda: keseimbangan membutuhkan gerak.",
+      "Jangan pernah kehilangan keinginan untuk bertanya."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -4540,7 +4768,13 @@ window.SL_WISDOM_DATA = {
       "Hãy lắng nghe trước khi trả lời.",
       "Lời hứa là một trách nhiệm.",
       "Hãy chăm sóc Trái Đất như ngôi nhà của mình.",
-      "Hãy để thành công của bạn mang lại lợi ích cho người khác."
+      "Hãy để thành công của bạn mang lại lợi ích cho người khác.",
+      "Chúng ta trở nên công bằng bằng cách hành động công bằng.",
+      "Dù có mọi điều tốt đẹp khác, không ai muốn sống thiếu bạn bè.",
+      "Trước khi ngủ, hãy suy ngẫm về những việc mình đã làm trong ngày.",
+      "Hãy điều độ trong ăn uống và tập luyện thể chất.",
+      "Cuộc sống giống như đi xe đạp: muốn giữ thăng bằng cần chuyển động.",
+      "Đừng bao giờ đánh mất mong muốn đặt câu hỏi."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -4678,7 +4912,13 @@ window.SL_WISDOM_DATA = {
       "Sikiliza kabla ya kujibu.",
       "Ahadi ni wajibu.",
       "Tunza dunia kama nyumba yako.",
-      "Acha mafanikio yako yawanufaishe wengine."
+      "Acha mafanikio yako yawanufaishe wengine.",
+      "Tunakuwa waadilifu kwa kutenda kwa haki.",
+      "Hata akiwa na mambo mengine yote mazuri, hakuna anayetaka kuishi bila marafiki.",
+      "Kabla ya kulala, tafakari matendo yako ya siku hiyo.",
+      "Kuwa na kiasi katika kula, kunywa na kufanya mazoezi.",
+      "Maisha ni kama kuendesha baiskeli: usawa unahitaji mwendo.",
+      "Usipoteze kamwe hamu ya kuuliza maswali."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -4816,7 +5056,13 @@ window.SL_WISDOM_DATA = {
       "پیش از پاسخ دادن گوش کن.",
       "قول یک مسئولیت است.",
       "از زمین مانند خانهٔ خود مراقبت کن.",
-      "بگذار موفقیتت به دیگران هم سود برساند."
+      "بگذار موفقیتت به دیگران هم سود برساند.",
+      "با رفتار عادلانه، عادل می‌شویم.",
+      "حتی با داشتن همهٔ نعمت‌های دیگر، کسی نمی‌خواهد بدون دوستان زندگی کند.",
+      "پیش از خواب، دربارهٔ کارهای روز خود تأمل کن.",
+      "در خوردن، آشامیدن و ورزش اعتدال را رعایت کن.",
+      "زندگی مانند دوچرخه‌سواری است: تعادل به حرکت نیاز دارد.",
+      "هرگز میل به پرسیدن سؤال را از دست نده."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -4954,7 +5200,13 @@ window.SL_WISDOM_DATA = {
       "جواب دینے سے پہلے سنو۔",
       "وعدہ ایک ذمہ داری ہے۔",
       "زمین کی اپنے گھر کی طرح دیکھ بھال کرو۔",
-      "اپنی کامیابی کو دوسروں کے لیے بھی فائدہ مند بناؤ۔"
+      "اپنی کامیابی کو دوسروں کے لیے بھی فائدہ مند بناؤ۔",
+      "ہم انصاف سے کام لے کر منصف بنتے ہیں۔",
+      "دوسری تمام نعمتیں حاصل ہوں تب بھی کوئی دوستوں کے بغیر جینا نہیں چاہے گا۔",
+      "سونے سے پہلے دن بھر کے اپنے اعمال پر غور کرو۔",
+      "کھانے، پینے اور ورزش میں اعتدال اختیار کرو۔",
+      "زندگی سائیکل چلانے جیسی ہے: توازن کے لیے حرکت ضروری ہے۔",
+      "سوال پوچھنے کی خواہش کبھی نہ کھونا۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -5092,7 +5344,13 @@ window.SL_WISDOM_DATA = {
       "উত্তর দেওয়ার আগে শোনো।",
       "প্রতিশ্রুতি একটি দায়িত্ব।",
       "পৃথিবীর যত্ন নাও নিজের বাড়ির মতো।",
-      "তোমার সাফল্য অন্যদেরও উপকার করুক।"
+      "তোমার সাফল্য অন্যদেরও উপকার করুক।",
+      "ন্যায়সংগত কাজ করতে করতে আমরা ন্যায়পরায়ণ হয়ে উঠি।",
+      "অন্য সব ভালো জিনিস থাকলেও কেউ বন্ধুহীন জীবন চাইবে না।",
+      "ঘুমানোর আগে দিনের কাজগুলো নিয়ে ভাবো।",
+      "খাওয়া, পান করা ও শরীরচর্চায় পরিমিতি বজায় রাখো।",
+      "জীবন সাইকেল চালানোর মতো: ভারসাম্যের জন্য গতি প্রয়োজন।",
+      "প্রশ্ন করার ইচ্ছা কখনো হারিয়ো না।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -5230,7 +5488,13 @@ window.SL_WISDOM_DATA = {
       "จงฟังก่อนตอบ",
       "คำสัญญาคือความรับผิดชอบ",
       "จงดูแลโลกเหมือนบ้านของตนเอง",
-      "ให้ความสำเร็จของคุณเป็นประโยชน์ต่อผู้อื่นด้วย"
+      "ให้ความสำเร็จของคุณเป็นประโยชน์ต่อผู้อื่นด้วย",
+      "เรากลายเป็นคนยุติธรรมด้วยการกระทำอย่างยุติธรรม",
+      "แม้มีสิ่งดีอื่นครบทุกอย่าง ก็ไม่มีใครอยากอยู่โดยปราศจากเพื่อน",
+      "ก่อนนอนจงทบทวนการกระทำของตนในวันนั้น",
+      "จงรักษาความพอดีในการกิน ดื่ม และออกกำลังกาย",
+      "ชีวิตเหมือนการขี่จักรยาน การทรงตัวต้องอาศัยการเคลื่อนไหว",
+      "อย่าสูญเสียความอยากตั้งคำถาม"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -5368,7 +5632,13 @@ window.SL_WISDOM_DATA = {
       "Dengar sebelum menjawab.",
       "Janji ialah satu tanggungjawab.",
       "Jagalah bumi seperti rumah sendiri.",
-      "Biarlah kejayaanmu membawa manfaat kepada orang lain."
+      "Biarlah kejayaanmu membawa manfaat kepada orang lain.",
+      "Kita menjadi adil dengan bertindak secara adil.",
+      "Walaupun memiliki segala kebaikan lain, tiada siapa mahu hidup tanpa sahabat.",
+      "Sebelum tidur, renungkan perbuatanmu sepanjang hari.",
+      "Amalkan kesederhanaan dalam makan, minum dan bersenam.",
+      "Hidup seperti menunggang basikal: keseimbangan memerlukan gerakan.",
+      "Jangan sekali-kali hilang keinginan untuk bertanya."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -5506,7 +5776,13 @@ window.SL_WISDOM_DATA = {
       "Makinig bago sumagot.",
       "Ang pangako ay isang pananagutan.",
       "Alagaan ang mundo na parang sarili mong tahanan.",
-      "Hayaan mong makinabang din ang iba sa iyong tagumpay."
+      "Hayaan mong makinabang din ang iba sa iyong tagumpay.",
+      "Nagiging makatarungan tayo sa pamamagitan ng makatarungang pagkilos.",
+      "Kahit nasa isang tao ang lahat ng iba pang mabuting bagay, walang gustong mabuhay nang walang kaibigan.",
+      "Bago matulog, pagnilayan ang iyong mga ginawa sa maghapon.",
+      "Maging katamtaman sa pagkain, pag-inom at ehersisyo.",
+      "Ang buhay ay parang pagbibisikleta: kailangan ang paggalaw upang mapanatili ang balanse.",
+      "Huwag kailanman mawala ang pagnanais na magtanong."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -5644,7 +5920,13 @@ window.SL_WISDOM_DATA = {
       "Lytt før du svarer.",
       "Et løfte er et ansvar.",
       "Ta vare på jorden som ditt eget hjem.",
-      "La din suksess komme andre til gode."
+      "La din suksess komme andre til gode.",
+      "Vi blir rettferdige ved å handle rettferdig.",
+      "Selv med alle andre goder ville ingen ønske å leve uten venner.",
+      "Tenk over dagens handlinger før du sovner.",
+      "Vis måtehold i mat, drikke og mosjon.",
+      "Livet er som å sykle: balanse krever bevegelse.",
+      "Mist aldri lysten til å stille spørsmål."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -5782,7 +6064,13 @@ window.SL_WISDOM_DATA = {
       "Lyt, før du svarer.",
       "Et løfte er et ansvar.",
       "Pas på jorden som dit eget hjem.",
-      "Lad din succes komme andre til gode."
+      "Lad din succes komme andre til gode.",
+      "Vi bliver retfærdige ved at handle retfærdigt.",
+      "Selv med alle andre goder ville ingen ønske at leve uden venner.",
+      "Tænk over dagens handlinger, før du sover.",
+      "Vis mådehold med mad, drikke og motion.",
+      "Livet er som at cykle: balance kræver bevægelse.",
+      "Mist aldrig lysten til at stille spørgsmål."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -5920,7 +6208,13 @@ window.SL_WISDOM_DATA = {
       "Kuuntele ennen kuin vastaat.",
       "Lupaus on vastuu.",
       "Huolehdi maapallosta kuin omasta kodistasi.",
-      "Anna menestyksesi hyödyttää myös muita."
+      "Anna menestyksesi hyödyttää myös muita.",
+      "Meistä tulee oikeudenmukaisia toimimalla oikeudenmukaisesti.",
+      "Vaikka ihmisellä olisi kaikki muu hyvä, kukaan ei haluaisi elää ilman ystäviä.",
+      "Pohdi päivän tekojasi ennen nukkumaanmenoa.",
+      "Noudata kohtuutta syömisessä, juomisessa ja liikunnassa.",
+      "Elämä on kuin pyöräilyä: tasapaino vaatii liikettä.",
+      "Älä koskaan menetä haluasi esittää kysymyksiä."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -6058,7 +6352,13 @@ window.SL_WISDOM_DATA = {
       "Саслушај пре него што одговориш.",
       "Обећање је одговорност.",
       "Чувај Земљу као свој дом.",
-      "Нека твој успех користи и другима."
+      "Нека твој успех користи и другима.",
+      "Постајемо праведни поступајући праведно.",
+      "Чак и уз сва друга добра, нико не би желео да живи без пријатеља.",
+      "Пре спавања размисли о поступцима протеклог дана.",
+      "Буди умерен у јелу, пићу и физичком вежбању.",
+      "Живот је попут вожње бицикла: равнотежа захтева кретање.",
+      "Никада не губи жељу да постављаш питања."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -6196,7 +6496,13 @@ window.SL_WISDOM_DATA = {
       "Listen before you answer.",
       "A promise is a responsibility.",
       "Care for the earth as your home.",
-      "Let your success benefit others."
+      "Let your success benefit others.",
+      "We become just by practicing justice.",
+      "Even with every other good thing, life without friends is undesirable.",
+      "Before sleeping, reflect on the deeds of your day.",
+      "Practice moderation in food, drink, and exercise.",
+      "Life is like cycling: balance requires movement.",
+      "Never lose the desire to ask questions."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -6334,7 +6640,13 @@ window.SL_WISDOM_DATA = {
       "Вислухай, перш ніж відповісти.",
       "Обіцянка — це відповідальність.",
       "Бережи Землю як свій дім.",
-      "Нехай твій успіх приносить користь іншим."
+      "Нехай твій успіх приносить користь іншим.",
+      "Ми стаємо справедливими, чинячи справедливо.",
+      "Навіть маючи всі інші блага, людина не захоче жити без друзів.",
+      "Перед сном осмисли вчинки прожитого дня.",
+      "Дотримуйся помірності в їжі, питті та фізичних вправах.",
+      "Життя подібне до їзди на велосипеді: для рівноваги потрібен рух.",
+      "Ніколи не втрачай бажання ставити запитання."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -6472,7 +6784,13 @@ window.SL_WISDOM_DATA = {
       "Выслушай, прежде чем ответить.",
       "Обещание — это ответственность.",
       "Береги Землю как свой дом.",
-      "Пусть твой успех приносит пользу другим."
+      "Пусть твой успех приносит пользу другим.",
+      "Мы становимся справедливыми, поступая справедливо.",
+      "Даже обладая всеми прочими благами, человек не пожелает жить без друзей.",
+      "Перед сном осмысли поступки прожитого дня.",
+      "Соблюдай умеренность в еде, питье и физических упражнениях.",
+      "Жизнь подобна езде на велосипеде: для равновесия нужно движение.",
+      "Никогда не теряй желания задавать вопросы."
     ]
   }
 };
