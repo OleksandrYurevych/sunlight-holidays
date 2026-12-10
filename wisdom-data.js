@@ -601,6 +601,90 @@ window.SL_WISDOM_DATA = {
       "lang": "en",
       "original": "Look before you leap.",
       "kind": "proverb"
+    },
+    {
+      "id": 94,
+      "lang": "en",
+      "original": "Understand the business behind the stock.",
+      "kind": "paraphrase",
+      "source": "Warren Buffett · Berkshire Hathaway shareholder letter 1996"
+    },
+    {
+      "id": 95,
+      "lang": "en",
+      "original": "Know the limits of your expertise.",
+      "kind": "paraphrase",
+      "source": "Warren Buffett · Berkshire Hathaway shareholder letter 1996"
+    },
+    {
+      "id": 96,
+      "lang": "en",
+      "original": "A great company can still be overpriced.",
+      "kind": "paraphrase",
+      "source": "Warren Buffett · Berkshire Hathaway shareholder letter 1996"
+    },
+    {
+      "id": 97,
+      "lang": "en",
+      "original": "Patience gives sound investments time to mature.",
+      "kind": "paraphrase",
+      "source": "Warren Buffett · Berkshire Hathaway shareholder letter 1996"
+    },
+    {
+      "id": 98,
+      "lang": "en",
+      "original": "A cheap price cannot repair a weak business.",
+      "kind": "paraphrase",
+      "source": "Warren Buffett · Berkshire Hathaway shareholder letter 1989"
+    },
+    {
+      "id": 99,
+      "lang": "en",
+      "original": "Business quality matters more than a clever bargain.",
+      "kind": "paraphrase",
+      "source": "Warren Buffett · Berkshire Hathaway shareholder letter 1989"
+    },
+    {
+      "id": 100,
+      "lang": "en",
+      "original": "Learn from costly mistakes.",
+      "kind": "paraphrase",
+      "source": "Warren Buffett · Berkshire Hathaway shareholder letter 1989"
+    },
+    {
+      "id": 101,
+      "lang": "en",
+      "original": "Market enthusiasm is not proof of value.",
+      "kind": "paraphrase",
+      "source": "Warren Buffett · Berkshire Hathaway shareholder letter 1999"
+    },
+    {
+      "id": 102,
+      "lang": "en",
+      "original": "Keep enough cash for real obligations.",
+      "kind": "paraphrase",
+      "source": "Warren Buffett · Berkshire Hathaway shareholder letter 1999"
+    },
+    {
+      "id": 103,
+      "lang": "en",
+      "original": "A share represents part of a business.",
+      "kind": "paraphrase",
+      "source": "Warren Buffett · Berkshire Hathaway shareholder letter 1996"
+    },
+    {
+      "id": 104,
+      "lang": "en",
+      "original": "Think about future earnings, not yesterday's price.",
+      "kind": "paraphrase",
+      "source": "Warren Buffett · Berkshire Hathaway shareholder letter 1992"
+    },
+    {
+      "id": 105,
+      "lang": "en",
+      "original": "Judge management by its treatment of shareholders.",
+      "kind": "paraphrase",
+      "source": "Warren Buffett · Berkshire Hathaway shareholder letter 1991"
     }
   ],
   "translations": {
@@ -697,7 +781,19 @@ window.SL_WISDOM_DATA = {
       "Nie ma tego złego, co by na dobre nie wyszło.",
       "Puste naczynia najgłośniej dźwięczą.",
       "Co zasiejesz, to zbierzesz.",
-      "Zastanów się, zanim skoczysz."
+      "Zastanów się, zanim skoczysz.",
+      "Rozumiej biznes stojący za akcją.",
+      "Znaj granice własnych kompetencji.",
+      "Nawet świetna firma może być przewartościowana.",
+      "Cierpliwość daje rozsądnym inwestycjom czas na rozwój.",
+      "Niska cena nie naprawi słabego biznesu.",
+      "Jakość biznesu jest ważniejsza niż sprytna okazja.",
+      "Ucz się na kosztownych błędach.",
+      "Entuzjazm rynku nie dowodzi wartości.",
+      "Zachowaj dość gotówki na rzeczywiste zobowiązania.",
+      "Akcja oznacza udział w przedsiębiorstwie.",
+      "Myśl o przyszłych zyskach, nie o wczorajszej cenie.",
+      "Oceniaj zarząd po stosunku do akcjonariuszy."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -792,7 +888,19 @@ window.SL_WISDOM_DATA = {
       "Jede Wolke hat einen Silberstreif.",
       "Leere Gefäße machen den meisten Lärm.",
       "Was du säst, wirst du ernten.",
-      "Schau, bevor du springst."
+      "Schau, bevor du springst.",
+      "Verstehe das Unternehmen hinter der Aktie.",
+      "Kenne die Grenzen deiner Kompetenz.",
+      "Auch ein hervorragendes Unternehmen kann überteuert sein.",
+      "Geduld gibt fundierten Anlagen Zeit zur Entwicklung.",
+      "Ein niedriger Preis heilt kein schwaches Geschäft.",
+      "Unternehmensqualität zählt mehr als ein geschicktes Schnäppchen.",
+      "Lerne aus kostspieligen Fehlern.",
+      "Marktbegeisterung beweist keinen Wert.",
+      "Halte genügend Bargeld für tatsächliche Verpflichtungen bereit.",
+      "Eine Aktie verkörpert einen Unternehmensanteil.",
+      "Denke an künftige Gewinne, nicht an den gestrigen Kurs.",
+      "Beurteile die Führung nach ihrem Umgang mit Aktionären."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -887,7 +995,19 @@ window.SL_WISDOM_DATA = {
       "رب ضارة نافعة.",
       "الأواني الفارغة أشد ضجيجًا.",
       "كما تزرع تحصد.",
-      "انظر قبل أن تقفز."
+      "انظر قبل أن تقفز.",
+      "افهم نشاط الشركة التي تمثلها الأسهم.",
+      "اعرف حدود خبرتك.",
+      "حتى الشركة الممتازة قد تكون مبالغًا في سعرها.",
+      "يمنح الصبر الاستثمارات المدروسة وقتًا للنضج.",
+      "السعر المنخفض لا يصلح شركة ضعيفة.",
+      "جودة العمل أهم من صفقة بارعة.",
+      "تعلم من الأخطاء المكلفة.",
+      "حماس السوق ليس دليلًا على القيمة.",
+      "احتفظ بسيولة كافية للالتزامات الفعلية.",
+      "السهم يمثل حصة في شركة.",
+      "فكر في الأرباح المستقبلية لا سعر الأمس.",
+      "قيّم الإدارة من خلال معاملتها للمساهمين."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -982,7 +1102,19 @@ window.SL_WISDOM_DATA = {
       "À quelque chose malheur est bon.",
       "Les vases vides font le plus de bruit.",
       "On récolte ce que l’on sème.",
-      "Regarde avant de sauter."
+      "Regarde avant de sauter.",
+      "Comprends l’entreprise derrière l’action.",
+      "Connais les limites de tes compétences.",
+      "Même une excellente entreprise peut être surévaluée.",
+      "La patience laisse aux investissements réfléchis le temps de mûrir.",
+      "Un prix bas ne répare pas une entreprise fragile.",
+      "La qualité de l’entreprise compte plus qu’une habile affaire.",
+      "Apprends de tes erreurs coûteuses.",
+      "L’enthousiasme du marché ne prouve pas la valeur.",
+      "Garde assez de liquidités pour les obligations réelles.",
+      "Une action représente une part d’entreprise.",
+      "Pense aux bénéfices futurs, pas au cours d’hier.",
+      "Juge la direction selon son traitement des actionnaires."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -1077,7 +1209,19 @@ window.SL_WISDOM_DATA = {
       "No hay mal que por bien no venga.",
       "Los recipientes vacíos hacen más ruido.",
       "Cosechas lo que siembras.",
-      "Mira antes de saltar."
+      "Mira antes de saltar.",
+      "Comprende el negocio detrás de la acción.",
+      "Conoce los límites de tu competencia.",
+      "Incluso una gran empresa puede estar sobrevalorada.",
+      "La paciencia da tiempo a las inversiones sensatas para madurar.",
+      "Un precio bajo no arregla un negocio débil.",
+      "La calidad del negocio importa más que una ganga astuta.",
+      "Aprende de los errores costosos.",
+      "El entusiasmo del mercado no demuestra el valor.",
+      "Conserva suficiente efectivo para las obligaciones reales.",
+      "Una acción representa una parte de una empresa.",
+      "Piensa en los beneficios futuros, no en el precio de ayer.",
+      "Juzga a la dirección por su trato a los accionistas."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -1172,7 +1316,19 @@ window.SL_WISDOM_DATA = {
       "Non tutto il male viene per nuocere.",
       "I vasi vuoti fanno più rumore.",
       "Raccogli ciò che semini.",
-      "Guarda prima di saltare."
+      "Guarda prima di saltare.",
+      "Comprendi l’impresa dietro l’azione.",
+      "Conosci i limiti delle tue competenze.",
+      "Anche un’ottima impresa può essere sopravvalutata.",
+      "La pazienza dà agli investimenti ponderati il tempo di maturare.",
+      "Un prezzo basso non risana un’impresa debole.",
+      "La qualità dell’impresa conta più di un affare astuto.",
+      "Impara dagli errori costosi.",
+      "L’entusiasmo del mercato non dimostra il valore.",
+      "Conserva liquidità sufficiente per gli impegni reali.",
+      "Un’azione rappresenta una quota d’impresa.",
+      "Pensa agli utili futuri, non al prezzo di ieri.",
+      "Giudica la dirigenza da come tratta gli azionisti."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -1267,7 +1423,19 @@ window.SL_WISDOM_DATA = {
       "Há males que vêm por bem.",
       "Os recipientes vazios fazem mais barulho.",
       "Colhes o que semeias.",
-      "Olha antes de saltar."
+      "Olha antes de saltar.",
+      "Compreende o negócio por trás da ação.",
+      "Conhece os limites da tua competência.",
+      "Até uma excelente empresa pode estar sobrevalorizada.",
+      "A paciência dá tempo aos investimentos ponderados para amadurecer.",
+      "Um preço baixo não corrige um negócio fraco.",
+      "A qualidade do negócio importa mais do que uma compra astuta.",
+      "Aprende com os erros dispendiosos.",
+      "O entusiasmo do mercado não prova o valor.",
+      "Mantém liquidez suficiente para as obrigações reais.",
+      "Uma ação representa uma parte de uma empresa.",
+      "Pensa nos lucros futuros, não no preço de ontem.",
+      "Avalia a gestão pelo modo como trata os acionistas."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -1362,7 +1530,19 @@ window.SL_WISDOM_DATA = {
       "Tot răul spre bine.",
       "Vasele goale fac cel mai mult zgomot.",
       "Culegi ceea ce semeni.",
-      "Privește înainte să sari."
+      "Privește înainte să sari.",
+      "Înțelege afacerea din spatele acțiunii.",
+      "Cunoaște limitele competenței tale.",
+      "Chiar și o companie excelentă poate fi supraevaluată.",
+      "Răbdarea oferă investițiilor chibzuite timp să se maturizeze.",
+      "Un preț mic nu repară o afacere slabă.",
+      "Calitatea afacerii contează mai mult decât o tranzacție ingenioasă.",
+      "Învață din greșelile costisitoare.",
+      "Entuziasmul pieței nu dovedește valoarea.",
+      "Păstrează suficienți bani pentru obligațiile reale.",
+      "O acțiune reprezintă o parte dintr-o afacere.",
+      "Gândește-te la profiturile viitoare, nu la prețul de ieri.",
+      "Judecă managementul după felul în care tratează acționarii."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -1457,7 +1637,19 @@ window.SL_WISDOM_DATA = {
       "Ամեն վատ բանի մեջ լավն էլ կա։",
       "Դատարկ ամաններն ամենաշատն են աղմկում։",
       "Ինչ ցանես, այն էլ կհնձես։",
-      "Նայիր, հետո ցատկիր։"
+      "Նայիր, հետո ցատկիր։",
+      "Հասկացիր բաժնետոմսի հետևում կանգնած բիզնեսը։",
+      "Իմացիր քո գիտելիքների սահմանները։",
+      "Նույնիսկ հիանալի ընկերությունը կարող է գերագնահատված լինել։",
+      "Համբերությունը խելամիտ ներդրումներին հասունանալու ժամանակ է տալիս։",
+      "Ցածր գինը չի շտկի թույլ բիզնեսը։",
+      "Բիզնեսի որակը ավելի կարևոր է, քան խորամանկ գործարքը։",
+      "Սովորիր թանկարժեք սխալներից։",
+      "Շուկայի ոգևորությունը արժեքի ապացույց չէ։",
+      "Պահպանիր բավարար կանխիկ միջոցներ իրական պարտավորությունների համար։",
+      "Բաժնետոմսը ներկայացնում է բիզնեսի մի բաժին։",
+      "Մտածիր ապագա շահույթի, ոչ թե երեկվա գնի մասին։",
+      "Գնահատիր ղեկավարությանը բաժնետերերի հանդեպ վերաբերմունքով։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -1552,7 +1744,19 @@ window.SL_WISDOM_DATA = {
       "ყველა ცუდში რაღაც კარგიც არის.",
       "ცარიელი ჭურჭელი ყველაზე ხმამაღლა ჟღერს.",
       "რასაც დათესავ, იმას მოიმკი.",
-      "გადახტომამდე გაიხედე."
+      "გადახტომამდე გაიხედე.",
+      "გაიგე აქციის უკან მდგომი ბიზნესი.",
+      "იცოდე შენი კომპეტენციის საზღვრები.",
+      "შესანიშნავი კომპანიაც შეიძლება ზედმეტად ძვირად შეფასდეს.",
+      "მოთმინება გონივრულ ინვესტიციებს მომწიფების დროს აძლევს.",
+      "დაბალი ფასი სუსტ ბიზნესს ვერ გამოასწორებს.",
+      "ბიზნესის ხარისხი ჭკვიანურ გარიგებაზე მნიშვნელოვანია.",
+      "ისწავლე ძვირადღირებული შეცდომებისგან.",
+      "ბაზრის აღფრთოვანება ღირებულებას არ ამტკიცებს.",
+      "რეალური ვალდებულებებისთვის საკმარისი ფული შეინახე.",
+      "აქცია ბიზნესის წილს წარმოადგენს.",
+      "იფიქრე მომავალ მოგებაზე და არა გუშინდელ ფასზე.",
+      "ხელმძღვანელობა აქციონერებისადმი დამოკიდებულებით შეაფასე."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -1647,7 +1851,19 @@ window.SL_WISDOM_DATA = {
       "Her şerde bir hayır vardır.",
       "Boş kaplar daha çok ses çıkarır.",
       "Ne ekersen onu biçersin.",
-      "Atlamadan önce bak."
+      "Atlamadan önce bak.",
+      "Hissenin arkasındaki işletmeyi anla.",
+      "Yetkinliğinin sınırlarını bil.",
+      "Harika bir şirket bile aşırı değerlenmiş olabilir.",
+      "Sabır, sağlam yatırımlara olgunlaşmaları için zaman verir.",
+      "Düşük fiyat zayıf bir işletmeyi düzeltmez.",
+      "İşletmenin kalitesi kurnazca bir pazarlıktan önemlidir.",
+      "Pahalı hatalardan ders çıkar.",
+      "Piyasanın coşkusu değerin kanıtı değildir.",
+      "Gerçek yükümlülükler için yeterli nakit bulundur.",
+      "Bir hisse işletmenin bir bölümünü temsil eder.",
+      "Dünkü fiyatı değil gelecekteki kazançları düşün.",
+      "Yönetimi hissedarlara davranışına göre değerlendir."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -1742,7 +1958,19 @@ window.SL_WISDOM_DATA = {
       "Ουδέν κακόν αμιγές καλού.",
       "Τα άδεια δοχεία κάνουν τον περισσότερο θόρυβο.",
       "Ό,τι σπείρεις θα θερίσεις.",
-      "Κοίτα πριν πηδήξεις."
+      "Κοίτα πριν πηδήξεις.",
+      "Κατανόησε την επιχείρηση πίσω από τη μετοχή.",
+      "Γνώριζε τα όρια των γνώσεών σου.",
+      "Ακόμη και μια εξαιρετική εταιρεία μπορεί να είναι υπερτιμημένη.",
+      "Η υπομονή δίνει χρόνο στις συνετές επενδύσεις να ωριμάσουν.",
+      "Η χαμηλή τιμή δεν διορθώνει μια αδύναμη επιχείρηση.",
+      "Η ποιότητα της επιχείρησης μετρά περισσότερο από μια έξυπνη ευκαιρία.",
+      "Μάθε από τα δαπανηρά λάθη.",
+      "Ο ενθουσιασμός της αγοράς δεν αποδεικνύει αξία.",
+      "Κράτα αρκετά μετρητά για πραγματικές υποχρεώσεις.",
+      "Μια μετοχή αντιπροσωπεύει μέρος μιας επιχείρησης.",
+      "Σκέψου τα μελλοντικά κέρδη, όχι τη χθεσινή τιμή.",
+      "Κρίνε τη διοίκηση από τη στάση της προς τους μετόχους."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -1837,7 +2065,19 @@ window.SL_WISDOM_DATA = {
       "Elk nadeel heeft zijn voordeel.",
       "Holle vaten klinken het hardst.",
       "Wat je zaait, zul je oogsten.",
-      "Kijk voordat je springt."
+      "Kijk voordat je springt.",
+      "Begrijp het bedrijf achter het aandeel.",
+      "Ken de grenzen van je deskundigheid.",
+      "Zelfs een geweldig bedrijf kan overgewaardeerd zijn.",
+      "Geduld geeft weloverwogen beleggingen tijd om te rijpen.",
+      "Een lage prijs herstelt geen zwak bedrijf.",
+      "Bedrijfskwaliteit telt meer dan een slimme koop.",
+      "Leer van kostbare fouten.",
+      "Marktenthousiasme bewijst geen waarde.",
+      "Houd genoeg geld beschikbaar voor werkelijke verplichtingen.",
+      "Een aandeel vertegenwoordigt een deel van een bedrijf.",
+      "Denk aan toekomstige winsten, niet aan de koers van gisteren.",
+      "Beoordeel het bestuur op zijn omgang met aandeelhouders."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -1932,7 +2172,19 @@ window.SL_WISDOM_DATA = {
       "Všechno zlé je k něčemu dobré.",
       "Prázdné nádoby nejvíce hlučí.",
       "Co zaseješ, to sklidíš.",
-      "Než skočíš, rozhlédni se."
+      "Než skočíš, rozhlédni se.",
+      "Rozuměj podniku, který stojí za akcií.",
+      "Znej hranice svých znalostí.",
+      "I skvělá firma může být nadhodnocená.",
+      "Trpělivost dává promyšleným investicím čas dozrát.",
+      "Nízká cena slabý podnik nenapraví.",
+      "Kvalita podniku je důležitější než chytrý obchod.",
+      "Pouč se z nákladných chyb.",
+      "Nadšení trhu není důkazem hodnoty.",
+      "Drž dostatek hotovosti na skutečné závazky.",
+      "Akcie představuje podíl v podniku.",
+      "Mysli na budoucí zisky, ne na včerejší cenu.",
+      "Posuzuj vedení podle jeho vztahu k akcionářům."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -2027,7 +2279,19 @@ window.SL_WISDOM_DATA = {
       "Všetko zlé je na niečo dobré.",
       "Prázdne nádoby najviac hrmia.",
       "Čo zaseješ, to zožneš.",
-      "Pred skokom sa pozri."
+      "Pred skokom sa pozri.",
+      "Rozumej podniku, ktorý stojí za akciou.",
+      "Poznaj hranice svojich znalostí.",
+      "Aj výborná firma môže byť nadhodnotená.",
+      "Trpezlivosť dáva premysleným investíciám čas dozrieť.",
+      "Nízka cena slabý podnik nenapraví.",
+      "Kvalita podniku je dôležitejšia než šikovný obchod.",
+      "Pouč sa z nákladných chýb.",
+      "Nadšenie trhu nie je dôkazom hodnoty.",
+      "Drž dostatok hotovosti na skutočné záväzky.",
+      "Akcia predstavuje podiel v podniku.",
+      "Mysli na budúce zisky, nie na včerajšiu cenu.",
+      "Posudzuj vedenie podľa jeho vzťahu k akcionárom."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -2122,7 +2386,19 @@ window.SL_WISDOM_DATA = {
       "Minden rosszban van valami jó.",
       "Az üres edények zörögnek a leghangosabban.",
       "Ki mint vet, úgy arat.",
-      "Nézz körül, mielőtt ugrasz."
+      "Nézz körül, mielőtt ugrasz.",
+      "Értsd meg a részvény mögötti vállalkozást.",
+      "Ismerd a hozzáértésed határait.",
+      "Még egy kiváló vállalat is lehet túlértékelt.",
+      "A türelem időt ad a megalapozott befektetéseknek a beérésre.",
+      "Az alacsony ár nem javít meg egy gyenge vállalkozást.",
+      "A vállalkozás minősége fontosabb az ügyes vételnél.",
+      "Tanulj a költséges hibákból.",
+      "A piaci lelkesedés nem bizonyítja az értéket.",
+      "Tarts elegendő készpénzt a valódi kötelezettségekre.",
+      "Egy részvény részesedést jelent egy vállalkozásban.",
+      "A jövőbeli nyereségre gondolj, ne a tegnapi árra.",
+      "A vezetést a részvényesekkel való bánásmódja alapján ítéld meg."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -2217,7 +2493,19 @@ window.SL_WISDOM_DATA = {
       "Inget ont som inte har något gott med sig.",
       "Tomma kärl skramlar mest.",
       "Som man sår får man skörda.",
-      "Se dig för innan du hoppar."
+      "Se dig för innan du hoppar.",
+      "Förstå företaget bakom aktien.",
+      "Känn gränserna för din kompetens.",
+      "Även ett utmärkt företag kan vara övervärderat.",
+      "Tålamod ger välgrundade investeringar tid att mogna.",
+      "Ett lågt pris reparerar inte ett svagt företag.",
+      "Företagets kvalitet är viktigare än ett listigt fynd.",
+      "Lär av kostsamma misstag.",
+      "Marknadens entusiasm bevisar inget värde.",
+      "Behåll tillräckligt med likvida medel för verkliga åtaganden.",
+      "En aktie representerar en del av ett företag.",
+      "Tänk på framtida vinster, inte gårdagens kurs.",
+      "Bedöm ledningen efter hur den behandlar aktieägarna."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -2312,7 +2600,19 @@ window.SL_WISDOM_DATA = {
       "Всяко зло за добро.",
       "Празните съдове дрънчат най-силно.",
       "Каквото посееш, това ще пожънеш.",
-      "Погледни, преди да скочиш."
+      "Погледни, преди да скочиш.",
+      "Разбирай бизнеса зад акцията.",
+      "Познавай границите на компетентността си.",
+      "Дори отлична компания може да е надценена.",
+      "Търпението дава време на обоснованите инвестиции да узреят.",
+      "Ниската цена не поправя слаб бизнес.",
+      "Качеството на бизнеса е по-важно от хитрата сделка.",
+      "Учи се от скъпите грешки.",
+      "Пазарният ентусиазъм не доказва стойност.",
+      "Пази достатъчно налични средства за реалните задължения.",
+      "Акцията представлява дял от бизнес.",
+      "Мисли за бъдещите печалби, не за вчерашната цена.",
+      "Оценявай ръководството по отношението му към акционерите."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -2407,7 +2707,19 @@ window.SL_WISDOM_DATA = {
       "Hər pislikdə bir xeyir var.",
       "Boş qablar daha çox səs çıxarır.",
       "Nə əkərsən, onu biçərsən.",
-      "Atlamadan əvvəl bax."
+      "Atlamadan əvvəl bax.",
+      "Səhmin arxasındakı biznesi anla.",
+      "Səriştənin sərhədlərini bil.",
+      "Əla şirkət belə həddindən artıq qiymətləndirilə bilər.",
+      "Səbir əsaslı investisiyalara yetişmək üçün vaxt verir.",
+      "Aşağı qiymət zəif biznesi düzəltmir.",
+      "Biznesin keyfiyyəti zirək sövdələşmədən vacibdir.",
+      "Bahalı səhvlərdən öyrən.",
+      "Bazarın coşğusu dəyərin sübutu deyil.",
+      "Həqiqi öhdəliklər üçün kifayət qədər nağd vəsait saxla.",
+      "Səhm biznesdə bir payı təmsil edir.",
+      "Dünənki qiyməti deyil, gələcək mənfəəti düşün.",
+      "Rəhbərliyi səhmdarlara münasibətinə görə qiymətləndir."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -2502,7 +2814,19 @@ window.SL_WISDOM_DATA = {
       "塞翁失马，焉知非福。",
       "空桶响声大。",
       "种瓜得瓜，种豆得豆。",
-      "三思而后行。"
+      "三思而后行。",
+      "了解股票背后的企业。",
+      "知道自己能力的边界。",
+      "优秀的企业也可能被高估。",
+      "耐心让有依据的投资有时间成熟。",
+      "低价无法挽救经营不善的企业。",
+      "企业质量比巧妙的低价交易更重要。",
+      "从代价高昂的错误中学习。",
+      "市场热情不是价值的证明。",
+      "为实际债务和义务保留足够现金。",
+      "股票代表企业的一部分所有权。",
+      "关注未来收益，而非昨天的价格。",
+      "根据管理层对待股东的方式评价他们。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -2597,7 +2921,19 @@ window.SL_WISDOM_DATA = {
       "禍を転じて福となす。",
       "空の器ほど大きな音を立てる。",
       "まいた種は自分で刈り取る。",
-      "跳ぶ前に足元を見よ。"
+      "跳ぶ前に足元を見よ。",
+      "株式の背後にある事業を理解せよ。",
+      "自分の専門知識の限界を知れ。",
+      "優良企業でも割高なことはある。",
+      "忍耐は根拠ある投資が成熟する時間を与える。",
+      "安い価格で弱い事業は立て直せない。",
+      "巧みな取引より事業の質が重要だ。",
+      "高くついた失敗から学べ。",
+      "市場の熱狂は価値の証明ではない。",
+      "実際の支払い義務に備えて十分な現金を確保せよ。",
+      "株式は事業の持分を表す。",
+      "昨日の株価ではなく将来の利益を考えよ。",
+      "株主への接し方で経営陣を評価せよ。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -2692,7 +3028,19 @@ window.SL_WISDOM_DATA = {
       "모든 불행에도 좋은 면이 있다.",
       "빈 수레가 요란하다.",
       "뿌린 대로 거둔다.",
-      "뛰기 전에 살펴라."
+      "뛰기 전에 살펴라.",
+      "주식 뒤에 있는 사업을 이해하라.",
+      "자신의 전문성의 한계를 알라.",
+      "훌륭한 기업도 과대평가될 수 있다.",
+      "인내는 근거 있는 투자가 성숙할 시간을 준다.",
+      "낮은 가격이 부실한 사업을 고쳐 주지는 않는다.",
+      "사업의 질이 영리한 거래보다 중요하다.",
+      "값비싼 실수에서 배워라.",
+      "시장의 열광은 가치의 증거가 아니다.",
+      "실제 의무를 이행할 충분한 현금을 확보하라.",
+      "주식은 사업의 일부 소유권을 나타낸다.",
+      "어제의 가격보다 미래의 이익을 생각하라.",
+      "주주를 대하는 방식으로 경영진을 평가하라."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -2787,7 +3135,19 @@ window.SL_WISDOM_DATA = {
       "בכל צרה יש גם צד טוב.",
       "כלים ריקים מרעישים יותר מכולם.",
       "מה שתזרע הוא מה שתקצור.",
-      "הבט לפני שתקפוץ."
+      "הבט לפני שתקפוץ.",
+      "הבן את העסק שמאחורי המניה.",
+      "הכר את גבולות המומחיות שלך.",
+      "גם חברה מצוינת עלולה להיות מתומחרת ביתר.",
+      "סבלנות נותנת להשקעות מבוססות זמן להבשיל.",
+      "מחיר נמוך אינו מתקן עסק חלש.",
+      "איכות העסק חשובה מעסקה מתוחכמת.",
+      "למד מטעויות יקרות.",
+      "התלהבות השוק אינה הוכחה לערך.",
+      "שמור די מזומנים להתחייבויות ממשיות.",
+      "מניה מייצגת חלק מבעלות על עסק.",
+      "חשוב על רווחים עתידיים ולא על מחיר האתמול.",
+      "שפוט את ההנהלה לפי יחסה לבעלי המניות."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -2882,7 +3242,19 @@ window.SL_WISDOM_DATA = {
       "हर बुराई में कुछ अच्छाई होती है।",
       "खाली बर्तन अधिक बजते हैं।",
       "जैसा बोओगे वैसा काटोगे।",
-      "कूदने से पहले देख लो।"
+      "कूदने से पहले देख लो।",
+      "शेयर के पीछे के कारोबार को समझो।",
+      "अपनी विशेषज्ञता की सीमाएँ जानो।",
+      "बेहतरीन कंपनी भी अधिक मूल्य पर बिक सकती है।",
+      "धैर्य ठोस निवेश को परिपक्व होने का समय देता है।",
+      "कम कीमत कमजोर कारोबार को ठीक नहीं करती।",
+      "कारोबार की गुणवत्ता चतुर सौदे से अधिक महत्वपूर्ण है।",
+      "महँगी गलतियों से सीखो।",
+      "बाजार का उत्साह मूल्य का प्रमाण नहीं है।",
+      "वास्तविक दायित्वों के लिए पर्याप्त नकदी रखो।",
+      "शेयर कारोबार में हिस्सेदारी दर्शाता है।",
+      "कल की कीमत नहीं, भविष्य के मुनाफे के बारे में सोचो।",
+      "प्रबंधन का मूल्यांकन शेयरधारकों के प्रति उसके व्यवहार से करो।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -2977,7 +3349,19 @@ window.SL_WISDOM_DATA = {
       "Di balik kesulitan ada hikmah.",
       "Tong kosong nyaring bunyinya.",
       "Apa yang kamu tabur, itulah yang kamu tuai.",
-      "Lihat sebelum melompat."
+      "Lihat sebelum melompat.",
+      "Pahami bisnis di balik saham.",
+      "Kenali batas keahlianmu.",
+      "Perusahaan hebat pun bisa dihargai terlalu tinggi.",
+      "Kesabaran memberi investasi yang berlandaskan pertimbangan matang waktu untuk berkembang.",
+      "Harga murah tidak memperbaiki bisnis yang lemah.",
+      "Mutu bisnis lebih penting daripada tawar-menawar yang cerdik.",
+      "Belajarlah dari kesalahan yang mahal.",
+      "Antusiasme pasar bukan bukti nilai.",
+      "Simpan cukup uang tunai untuk kewajiban nyata.",
+      "Saham mewakili bagian kepemilikan bisnis.",
+      "Pikirkan laba masa depan, bukan harga kemarin.",
+      "Nilai manajemen dari caranya memperlakukan pemegang saham."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -3072,7 +3456,19 @@ window.SL_WISDOM_DATA = {
       "Trong cái rủi có cái may.",
       "Thùng rỗng kêu to.",
       "Gieo gì gặt nấy.",
-      "Nhìn trước khi nhảy."
+      "Nhìn trước khi nhảy.",
+      "Hiểu doanh nghiệp đằng sau cổ phiếu.",
+      "Biết giới hạn chuyên môn của mình.",
+      "Ngay cả doanh nghiệp xuất sắc cũng có thể bị định giá quá cao.",
+      "Kiên nhẫn cho khoản đầu tư có cơ sở thời gian trưởng thành.",
+      "Giá rẻ không sửa được một doanh nghiệp yếu kém.",
+      "Chất lượng doanh nghiệp quan trọng hơn một thương vụ khôn khéo.",
+      "Học từ những sai lầm đắt giá.",
+      "Sự hưng phấn của thị trường không chứng minh giá trị.",
+      "Giữ đủ tiền mặt cho các nghĩa vụ thực tế.",
+      "Cổ phiếu đại diện cho một phần quyền sở hữu doanh nghiệp.",
+      "Hãy nghĩ về lợi nhuận tương lai, không phải giá hôm qua.",
+      "Đánh giá ban lãnh đạo qua cách họ đối xử với cổ đông."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -3167,7 +3563,19 @@ window.SL_WISDOM_DATA = {
       "Katika kila shida kuna upande mzuri.",
       "Vyombo vitupu hupiga kelele zaidi.",
       "Utavuna ulichopanda.",
-      "Tazama kabla ya kuruka."
+      "Tazama kabla ya kuruka.",
+      "Elewa biashara iliyo nyuma ya hisa.",
+      "Tambua mipaka ya ujuzi wako.",
+      "Hata kampuni bora inaweza kuwa na bei iliyozidi thamani yake.",
+      "Subira huupa uwekezaji wenye msingi muda wa kukomaa.",
+      "Bei ya chini haiwezi kurekebisha biashara dhaifu.",
+      "Ubora wa biashara ni muhimu kuliko dili la ujanja.",
+      "Jifunze kutokana na makosa ya gharama kubwa.",
+      "Shauku ya soko si uthibitisho wa thamani.",
+      "Weka fedha taslimu za kutosha kwa wajibu halisi.",
+      "Hisa inawakilisha sehemu ya umiliki wa biashara.",
+      "Fikiria faida za baadaye, si bei ya jana.",
+      "Pima uongozi kwa jinsi unavyowatendea wanahisa."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -3262,7 +3670,19 @@ window.SL_WISDOM_DATA = {
       "در هر بدی خیری نهفته است.",
       "ظرف خالی صدای بیشتری دارد.",
       "هر چه بکاری همان را درو می‌کنی.",
-      "پیش از پریدن نگاه کن."
+      "پیش از پریدن نگاه کن.",
+      "کسب‌وکار پشت سهم را بشناس.",
+      "حدود تخصص خود را بدان.",
+      "حتی شرکتی عالی ممکن است بیش از ارزشش قیمت‌گذاری شود.",
+      "صبر به سرمایه‌گذاری سنجیده فرصت رشد می‌دهد.",
+      "قیمت پایین کسب‌وکار ضعیف را اصلاح نمی‌کند.",
+      "کیفیت کسب‌وکار از معامله‌ای زیرکانه مهم‌تر است.",
+      "از اشتباهات پرهزینه درس بگیر.",
+      "هیجان بازار اثبات ارزش نیست.",
+      "برای تعهدات واقعی نقدینگی کافی نگه دار.",
+      "سهم نمایندهٔ بخشی از مالکیت کسب‌وکار است.",
+      "به سود آینده فکر کن نه قیمت دیروز.",
+      "مدیریت را از نحوهٔ رفتارش با سهام‌داران ارزیابی کن."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -3357,7 +3777,19 @@ window.SL_WISDOM_DATA = {
       "ہر برائی میں کچھ بھلائی ہوتی ہے۔",
       "خالی برتن زیادہ بجتے ہیں۔",
       "جیسا بوؤ گے ویسا کاٹو گے۔",
-      "چھلانگ لگانے سے پہلے دیکھ لو۔"
+      "چھلانگ لگانے سے پہلے دیکھ لو۔",
+      "حصص کے پیچھے موجود کاروبار کو سمجھو۔",
+      "اپنی مہارت کی حدود جانو۔",
+      "بہترین کمپنی کی قیمت بھی حد سے زیادہ ہو سکتی ہے۔",
+      "صبر مضبوط بنیاد والی سرمایہ کاری کو پختہ ہونے کا وقت دیتا ہے۔",
+      "کم قیمت کمزور کاروبار کو درست نہیں کرتی۔",
+      "کاروبار کا معیار چالاک سودے سے زیادہ اہم ہے۔",
+      "مہنگی غلطیوں سے سیکھو۔",
+      "بازار کا جوش قدر کا ثبوت نہیں۔",
+      "حقیقی ذمہ داریوں کے لیے کافی نقدی رکھو۔",
+      "حصہ کاروبار کی جزوی ملکیت ظاہر کرتا ہے۔",
+      "کل کی قیمت نہیں، مستقبل کے منافع کا سوچو۔",
+      "انتظامیہ کو حصص داروں سے اس کے رویے سے پرکھو۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -3452,7 +3884,19 @@ window.SL_WISDOM_DATA = {
       "প্রতিটি বিপদেরও ভালো দিক আছে।",
       "খালি পাত্র বেশি বাজে।",
       "যেমন বুনবে তেমন কাটবে।",
-      "লাফ দেওয়ার আগে দেখে নাও।"
+      "লাফ দেওয়ার আগে দেখে নাও।",
+      "শেয়ারের পেছনের ব্যবসাটি বোঝো।",
+      "নিজের দক্ষতার সীমা জানো।",
+      "চমৎকার কোম্পানির মূল্যও অতিরিক্ত হতে পারে।",
+      "ধৈর্য সুচিন্তিত বিনিয়োগকে পরিণত হওয়ার সময় দেয়।",
+      "কম দাম দুর্বল ব্যবসাকে ঠিক করতে পারে না।",
+      "চতুর চুক্তির চেয়ে ব্যবসার গুণমান বেশি গুরুত্বপূর্ণ।",
+      "ব্যয়বহুল ভুল থেকে শেখো।",
+      "বাজারের উচ্ছ্বাস মূল্যের প্রমাণ নয়।",
+      "প্রকৃত দায় মেটাতে পর্যাপ্ত নগদ রাখো।",
+      "শেয়ার ব্যবসার আংশিক মালিকানা নির্দেশ করে।",
+      "গতকালের দাম নয়, ভবিষ্যতের লাভ নিয়ে ভাবো।",
+      "শেয়ারহোল্ডারদের সঙ্গে আচরণ দেখে ব্যবস্থাপনাকে বিচার করো।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -3547,7 +3991,19 @@ window.SL_WISDOM_DATA = {
       "ในเรื่องร้ายก็มีเรื่องดี",
       "ภาชนะเปล่าส่งเสียงดังที่สุด",
       "หว่านอะไรย่อมได้เก็บเกี่ยวสิ่งนั้น",
-      "มองก่อนกระโดด"
+      "มองก่อนกระโดด",
+      "เข้าใจธุรกิจที่อยู่เบื้องหลังหุ้น",
+      "รู้ขอบเขตความเชี่ยวชาญของตน",
+      "แม้บริษัทที่ยอดเยี่ยมก็อาจมีราคาสูงเกินมูลค่า",
+      "ความอดทนให้เวลาการลงทุนที่มีเหตุผลเติบโต",
+      "ราคาถูกไม่อาจแก้ไขธุรกิจที่อ่อนแอ",
+      "คุณภาพธุรกิจสำคัญกว่าข้อตกลงที่ชาญฉลาด",
+      "เรียนรู้จากความผิดพลาดที่มีราคาแพง",
+      "ความตื่นเต้นของตลาดไม่ใช่หลักฐานของมูลค่า",
+      "เก็บเงินสดให้เพียงพอต่อภาระผูกพันจริง",
+      "หุ้นเป็นตัวแทนส่วนหนึ่งของความเป็นเจ้าของธุรกิจ",
+      "คิดถึงกำไรในอนาคต ไม่ใช่ราคาเมื่อวาน",
+      "ประเมินผู้บริหารจากการปฏิบัติต่อผู้ถือหุ้น"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -3642,7 +4098,19 @@ window.SL_WISDOM_DATA = {
       "Setiap kesusahan ada hikmahnya.",
       "Tong kosong berbunyi nyaring.",
       "Apa yang disemai itulah yang dituai.",
-      "Lihat sebelum melompat."
+      "Lihat sebelum melompat.",
+      "Fahami perniagaan di sebalik saham.",
+      "Ketahui batas kepakaranmu.",
+      "Syarikat yang hebat pun boleh terlebih nilai.",
+      "Kesabaran memberikan masa kepada pelaburan berasas untuk matang.",
+      "Harga rendah tidak membaiki perniagaan yang lemah.",
+      "Kualiti perniagaan lebih penting daripada tawaran yang licik.",
+      "Belajar daripada kesilapan yang mahal.",
+      "Keghairahan pasaran bukan bukti nilai.",
+      "Simpan wang tunai yang mencukupi untuk obligasi sebenar.",
+      "Saham mewakili sebahagian pemilikan perniagaan.",
+      "Fikirkan keuntungan masa depan, bukan harga semalam.",
+      "Nilai pengurusan melalui layanannya terhadap pemegang saham."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -3737,7 +4205,19 @@ window.SL_WISDOM_DATA = {
       "May mabuti sa bawat masamang pangyayari.",
       "Ang walang lamang sisidlan ang pinakamaingay.",
       "Kung ano ang itinanim, siya ring aanihin.",
-      "Tumingin bago tumalon."
+      "Tumingin bago tumalon.",
+      "Unawain ang negosyo sa likod ng sapi.",
+      "Alamin ang hangganan ng iyong kaalaman.",
+      "Maging ang mahusay na kompanya ay maaaring sobrang mahal.",
+      "Ang pasensya ay nagbibigay ng panahon sa matinong pamumuhunan upang lumago.",
+      "Hindi maaayos ng mababang presyo ang mahinang negosyo.",
+      "Mas mahalaga ang kalidad ng negosyo kaysa tusong kasunduan.",
+      "Matuto mula sa magagastos na pagkakamali.",
+      "Ang sigla ng merkado ay hindi patunay ng halaga.",
+      "Magtabi ng sapat na salapi para sa tunay na obligasyon.",
+      "Ang sapi ay kumakatawan sa bahagi ng pagmamay-ari ng negosyo.",
+      "Isipin ang kita sa hinaharap, hindi ang presyo kahapon.",
+      "Suriin ang pamunuan ayon sa pagtrato nito sa mga may-ari ng sapi."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -3832,7 +4312,19 @@ window.SL_WISDOM_DATA = {
       "Det er ikke så galt at det ikke er godt for noe.",
       "Tomme tønner ramler mest.",
       "Som du sår, skal du høste.",
-      "Se før du hopper."
+      "Se før du hopper.",
+      "Forstå virksomheten bak aksjen.",
+      "Kjenn grensene for din kompetanse.",
+      "Selv et fremragende selskap kan være overpriset.",
+      "Tålmodighet gir velbegrunnede investeringer tid til å modnes.",
+      "En lav pris reparerer ikke en svak virksomhet.",
+      "Virksomhetens kvalitet teller mer enn et smart kjøp.",
+      "Lær av kostbare feil.",
+      "Markedsentusiasme beviser ikke verdi.",
+      "Behold nok kontanter til reelle forpliktelser.",
+      "En aksje representerer en eierandel i en virksomhet.",
+      "Tenk på framtidig inntjening, ikke gårsdagens kurs.",
+      "Bedøm ledelsen etter hvordan den behandler aksjonærene."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -3927,7 +4419,19 @@ window.SL_WISDOM_DATA = {
       "Intet er så skidt, at det ikke er godt for noget.",
       "Tomme tønder buldrer mest.",
       "Som du sår, skal du høste.",
-      "Se dig for, før du springer."
+      "Se dig for, før du springer.",
+      "Forstå virksomheden bag aktien.",
+      "Kend grænserne for din kompetence.",
+      "Selv en fremragende virksomhed kan være overvurderet.",
+      "Tålmodighed giver velbegrundede investeringer tid til at modnes.",
+      "En lav pris reparerer ikke en svag virksomhed.",
+      "Virksomhedens kvalitet er vigtigere end en smart handel.",
+      "Lær af kostbare fejl.",
+      "Markedets begejstring beviser ikke værdi.",
+      "Behold nok kontanter til reelle forpligtelser.",
+      "En aktie repræsenterer en ejerandel i en virksomhed.",
+      "Tænk på fremtidig indtjening, ikke gårsdagens kurs.",
+      "Bedøm ledelsen efter dens behandling af aktionærerne."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -4022,7 +4526,19 @@ window.SL_WISDOM_DATA = {
       "Ei niin pahaa, ettei jotain hyvääkin.",
       "Tyhjät astiat kolisevat eniten.",
       "Mitä kylvät, sitä niität.",
-      "Katso ennen kuin hyppäät."
+      "Katso ennen kuin hyppäät.",
+      "Ymmärrä osakkeen taustalla oleva liiketoiminta.",
+      "Tunne osaamisesi rajat.",
+      "Erinomainenkin yritys voi olla ylihinnoiteltu.",
+      "Kärsivällisyys antaa perustelluille sijoituksille aikaa kypsyä.",
+      "Halpa hinta ei korjaa heikkoa liiketoimintaa.",
+      "Liiketoiminnan laatu on tärkeämpää kuin ovela kauppa.",
+      "Opi kalliista virheistä.",
+      "Markkinoiden innostus ei todista arvoa.",
+      "Pidä riittävästi käteistä todellisiin velvoitteisiin.",
+      "Osake edustaa omistusosuutta yrityksestä.",
+      "Ajattele tulevia voittoja, älä eilisen hintaa.",
+      "Arvioi johtoa sen perusteella, miten se kohtelee osakkeenomistajia."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -4117,7 +4633,19 @@ window.SL_WISDOM_DATA = {
       "У сваком злу има нечег доброг.",
       "Празне посуде највише звече.",
       "Што посејеш, то ћеш пожњети.",
-      "Погледај пре него што скочиш."
+      "Погледај пре него што скочиш.",
+      "Разуми пословање иза акције.",
+      "Познај границе своје стручности.",
+      "Чак и одлична компанија може бити прецењена.",
+      "Стрпљење даје промишљеним улагањима време да сазру.",
+      "Ниска цена не поправља слаб бизнис.",
+      "Квалитет пословања важнији је од веште погодбе.",
+      "Учи из скупих грешака.",
+      "Одушевљење тржишта није доказ вредности.",
+      "Чувај довољно готовине за стварне обавезе.",
+      "Акција представља власнички удео у предузећу.",
+      "Мисли на будућу добит, а не на јучерашњу цену.",
+      "Оцењуј руководство по односу према акционарима."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -4212,7 +4740,19 @@ window.SL_WISDOM_DATA = {
       "Every cloud has a silver lining.",
       "Empty vessels make the most noise.",
       "You reap what you sow.",
-      "Look before you leap."
+      "Look before you leap.",
+      "Understand the business behind the stock.",
+      "Know the limits of your expertise.",
+      "A great company can still be overpriced.",
+      "Patience gives sound investments time to mature.",
+      "A cheap price cannot repair a weak business.",
+      "Business quality matters more than a clever bargain.",
+      "Learn from costly mistakes.",
+      "Market enthusiasm is not proof of value.",
+      "Keep enough cash for real obligations.",
+      "A share represents part of a business.",
+      "Think about future earnings, not yesterday's price.",
+      "Judge management by its treatment of shareholders."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -4307,7 +4847,19 @@ window.SL_WISDOM_DATA = {
       "У кожній хмарі є світлий край.",
       "Порожня посудина найбільше гримить.",
       "Що посієш, те й пожнеш.",
-      "Не знаючи броду, не лізь у воду."
+      "Не знаючи броду, не лізь у воду.",
+      "Розумій бізнес, що стоїть за акцією.",
+      "Знай межі власної компетентності.",
+      "Навіть чудова компанія може бути переоціненою.",
+      "Терпіння дає обґрунтованим інвестиціям час дозріти.",
+      "Низька ціна не виправить слабкий бізнес.",
+      "Якість бізнесу важливіша за хитру угоду.",
+      "Вчися на дорогих помилках.",
+      "Захоплення ринку не доводить цінності.",
+      "Зберігай достатньо коштів для реальних зобов'язань.",
+      "Акція представляє частку бізнесу.",
+      "Думай про майбутні прибутки, а не вчорашню ціну.",
+      "Оцінюй керівництво за його ставленням до акціонерів."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -4402,7 +4954,19 @@ window.SL_WISDOM_DATA = {
       "Нет худа без добра.",
       "Пустая посуда громче гремит.",
       "Что посеешь, то и пожнёшь.",
-      "Семь раз подумай, прежде чем прыгнуть."
+      "Семь раз подумай, прежде чем прыгнуть.",
+      "Понимай бизнес, стоящий за акцией.",
+      "Знай границы своей компетентности.",
+      "Даже прекрасная компания может быть переоценена.",
+      "Терпение даёт обоснованным инвестициям время созреть.",
+      "Низкая цена не исправит слабый бизнес.",
+      "Качество бизнеса важнее хитрой сделки.",
+      "Учись на дорогостоящих ошибках.",
+      "Восторг рынка не доказывает ценности.",
+      "Сохраняй достаточно денег для реальных обязательств.",
+      "Акция представляет собой долю бизнеса.",
+      "Думай о будущих доходах, а не вчерашней цене.",
+      "Оценивай руководство по его отношению к акционерам."
     ]
   }
 };
