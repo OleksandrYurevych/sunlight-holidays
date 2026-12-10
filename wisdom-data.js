@@ -733,6 +733,102 @@ window.SL_WISDOM_DATA = {
       "kind": "quote",
       "author": "Franklin D. Roosevelt · Undelivered Jefferson Day Address (1945)",
       "sourceUrl": "https://www.presidency.ucsb.edu/documents/undelivered-address-prepared-for-jefferson-day"
+    },
+    {
+      "id": 112,
+      "lang": "en",
+      "original": "Make every day meaningful.",
+      "kind": "paraphrase",
+      "source": "Muhammad Ali · Parade, 2014",
+      "sourceUrl": "https://parade.com/264190/viannguyen/50th-anniversary-of-liston-clay-fight-15-of-muhammad-alis-best-quotes/"
+    },
+    {
+      "id": 113,
+      "lang": "en",
+      "original": "Respect others as well as yourself.",
+      "kind": "paraphrase",
+      "source": "Muhammad Ali · Muhammad Ali Center · Six Core Principles",
+      "sourceUrl": "https://alicenter.org/meet-ali/six-core-principles/"
+    },
+    {
+      "id": 114,
+      "lang": "en",
+      "original": "I don't have motivation, I have discipline.",
+      "kind": "quote",
+      "author": "Oleksandr Usyk · Reuters, 19 July 2025",
+      "sourceUrl": "https://www.reuters.com/en/motivation-overrated-discipline-key-undisputed-champion-usyk-2025-07-19/"
+    },
+    {
+      "id": 115,
+      "lang": "en",
+      "original": "Keep working even on days when inspiration is absent.",
+      "kind": "paraphrase",
+      "source": "Oleksandr Usyk · Interview with the National Academy of the SBU, 2025",
+      "sourceUrl": "https://new.nasbu.edu.ua/en/news/2025-04-11-ne-biytes-mriyati-virte-scho-u-vas-viyde-oleksandr-usik-zustrivsya-z-moloddyu-akademii-sbu"
+    },
+    {
+      "id": 116,
+      "lang": "en",
+      "original": "Train your mind as well as your body.",
+      "kind": "paraphrase",
+      "source": "Mike Tyson · The Guardian, 3 July 2005",
+      "sourceUrl": "https://www.theguardian.com/sport/2005/jul/03/boxing.features"
+    },
+    {
+      "id": 117,
+      "lang": "en",
+      "original": "Hard work needs discipline to become a habit.",
+      "kind": "paraphrase",
+      "source": "Mike Tyson · Club Shay Shay interview",
+      "sourceUrl": "https://podscripts.co/podcasts/club-shay-shay/mike-tyson"
+    },
+    {
+      "id": 118,
+      "lang": "en",
+      "original": "The boxing gym is a school of discipline.",
+      "kind": "paraphrase",
+      "source": "Joe Frazier · Alpha magazine interview · Ivan Smith",
+      "sourceUrl": "https://ivansmith.co.uk/work/interviews/joe-frazier/"
+    },
+    {
+      "id": 119,
+      "lang": "en",
+      "original": "You have to learn from your mistakes.",
+      "kind": "quote",
+      "author": "Evander Holyfield · Las Vegas Black Image, 2010",
+      "sourceUrl": "https://lasvegasblackimage.com/2010/04/still-the-real-deal-a-conversation-with-evander-holyfield/"
+    },
+    {
+      "id": 120,
+      "lang": "en",
+      "original": "Talent needs education, effort and focus.",
+      "kind": "paraphrase",
+      "source": "Andriy Shevchenko · Ukrainian Association of Football, 2024",
+      "sourceUrl": "https://uaf.ua/en/article/51598"
+    },
+    {
+      "id": 121,
+      "lang": "en",
+      "original": "Work for the team, not just for yourself.",
+      "kind": "paraphrase",
+      "source": "Andriy Shevchenko · Gatorade Team Talk, 2023",
+      "sourceUrl": "https://www.ots.at/presseaussendung/OTE_20230619_OTE0001/gatorade-assigns-ukrainian-football-legend-andriy-shevchenko-as-a-confidence-coach-to-inspire-the-next-generation"
+    },
+    {
+      "id": 122,
+      "lang": "en",
+      "original": "A failed attempt is better than refusing to try.",
+      "kind": "paraphrase",
+      "source": "Michael Jordan · USA Basketball, 2015",
+      "sourceUrl": "https://www.usab.com/news/2015/11/how-michael-jordans-mindset-made-him-a-great-competitor"
+    },
+    {
+      "id": 123,
+      "lang": "en",
+      "original": "Even at the highest level, there is still something to learn.",
+      "kind": "paraphrase",
+      "source": "Serena Williams · WTA interview, 2026",
+      "sourceUrl": "https://www.wtatennis.com/news/4515467/an-athlete-is-the-best-thing-you-can-be-serena-on-her-return-to-tennis"
     }
   ],
   "translations": {
@@ -847,7 +943,19 @@ window.SL_WISDOM_DATA = {
       "Gdy człowiek przestaje się doskonalić, zaczyna się cofać.",
       "Jedyną rzeczą, której powinniśmy się bać, jest sam strach.",
       "Szczęście nie polega na samym posiadaniu pieniędzy.",
-      "Jedynym ograniczeniem realizacji naszych jutrzejszych zamierzeń będą dzisiejsze wątpliwości."
+      "Jedynym ograniczeniem realizacji naszych jutrzejszych zamierzeń będą dzisiejsze wątpliwości.",
+      "Nadaj sens każdemu dniu.",
+      "Szanuj innych tak samo jak siebie.",
+      "Nie mam motywacji, mam dyscyplinę.",
+      "Pracuj także w dni, gdy brakuje natchnienia.",
+      "Trenuj umysł tak samo jak ciało.",
+      "Ciężka praca wymaga dyscypliny, aby stać się nawykiem.",
+      "Sala bokserska to szkoła dyscypliny.",
+      "Trzeba uczyć się na własnych błędach.",
+      "Talent wymaga nauki, wysiłku i skupienia.",
+      "Pracuj dla drużyny, nie tylko dla siebie.",
+      "Nieudana próba jest lepsza niż rezygnacja z prób.",
+      "Nawet na najwyższym poziomie zawsze można się czegoś nauczyć."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -960,7 +1068,19 @@ window.SL_WISDOM_DATA = {
       "Sobald ein Mensch aufhört, sich zu verbessern, geht er rückwärts.",
       "Das Einzige, was wir fürchten müssen, ist die Furcht selbst.",
       "Glück liegt nicht im bloßen Besitz von Geld.",
-      "Die einzige Grenze für die Verwirklichung unserer Zukunft werden unsere heutigen Zweifel sein."
+      "Die einzige Grenze für die Verwirklichung unserer Zukunft werden unsere heutigen Zweifel sein.",
+      "Gib jedem Tag einen Sinn.",
+      "Respektiere andere ebenso wie dich selbst.",
+      "Ich habe keine Motivation, ich habe Disziplin.",
+      "Arbeite auch an Tagen weiter, an denen dir die Inspiration fehlt.",
+      "Trainiere deinen Geist ebenso wie deinen Körper.",
+      "Harte Arbeit braucht Disziplin, um zur Gewohnheit zu werden.",
+      "Die Boxhalle ist eine Schule der Disziplin.",
+      "Man muss aus seinen Fehlern lernen.",
+      "Talent braucht Bildung, Einsatz und Konzentration.",
+      "Arbeite für das Team, nicht nur für dich selbst.",
+      "Ein gescheiterter Versuch ist besser, als es gar nicht zu versuchen.",
+      "Selbst auf höchstem Niveau gibt es noch etwas zu lernen."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -1073,7 +1193,19 @@ window.SL_WISDOM_DATA = {
       "ما إن يتوقف الإنسان عن تطوير نفسه حتى يبدأ بالتراجع.",
       "الشيء الوحيد الذي علينا أن نخافه هو الخوف نفسه.",
       "السعادة لا تكمن في مجرد امتلاك المال.",
-      "العائق الوحيد أمام تحقيق تطلعات الغد هو شكوكنا اليوم."
+      "العائق الوحيد أمام تحقيق تطلعات الغد هو شكوكنا اليوم.",
+      "اجعل لكل يوم معنى.",
+      "احترم الآخرين كما تحترم نفسك.",
+      "ليس لدي دافع، لدي انضباط.",
+      "واصل العمل حتى في الأيام التي يغيب فيها الإلهام.",
+      "درّب عقلك كما تدرّب جسدك.",
+      "يحتاج العمل الجاد إلى الانضباط ليصبح عادة.",
+      "صالة الملاكمة مدرسة للانضباط.",
+      "عليك أن تتعلم من أخطائك.",
+      "تحتاج الموهبة إلى التعليم والجهد والتركيز.",
+      "اعمل من أجل الفريق لا من أجل نفسك فقط.",
+      "المحاولة الفاشلة أفضل من رفض المحاولة.",
+      "حتى في أعلى المستويات يبقى هناك ما يمكن تعلمه."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -1186,7 +1318,19 @@ window.SL_WISDOM_DATA = {
       "Dès qu’un homme cesse de s’améliorer, il recule.",
       "La seule chose que nous ayons à craindre est la peur elle-même.",
       "Le bonheur ne réside pas dans la simple possession d’argent.",
-      "La seule limite à la réalisation de nos aspirations de demain sera nos doutes d’aujourd’hui."
+      "La seule limite à la réalisation de nos aspirations de demain sera nos doutes d’aujourd’hui.",
+      "Donne du sens à chaque journée.",
+      "Respecte les autres autant que toi-même.",
+      "Je n’ai pas de motivation, j’ai de la discipline.",
+      "Continue à travailler même les jours où l’inspiration manque.",
+      "Entraîne ton esprit autant que ton corps.",
+      "Le travail acharné a besoin de discipline pour devenir une habitude.",
+      "La salle de boxe est une école de discipline.",
+      "Il faut apprendre de ses erreurs.",
+      "Le talent demande de la formation, des efforts et de la concentration.",
+      "Travaille pour l’équipe, pas seulement pour toi.",
+      "Une tentative ratée vaut mieux que le refus d’essayer.",
+      "Même au plus haut niveau, il reste toujours quelque chose à apprendre."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -1299,7 +1443,19 @@ window.SL_WISDOM_DATA = {
       "En cuanto una persona deja de mejorar, empieza a retroceder.",
       "Lo único que debemos temer es al miedo mismo.",
       "La felicidad no reside en la mera posesión de dinero.",
-      "El único límite para realizar nuestras aspiraciones de mañana serán nuestras dudas de hoy."
+      "El único límite para realizar nuestras aspiraciones de mañana serán nuestras dudas de hoy.",
+      "Da sentido a cada día.",
+      "Respeta a los demás tanto como a ti mismo.",
+      "No tengo motivación, tengo disciplina.",
+      "Sigue trabajando incluso los días en que falta la inspiración.",
+      "Entrena tu mente tanto como tu cuerpo.",
+      "El trabajo duro necesita disciplina para convertirse en hábito.",
+      "El gimnasio de boxeo es una escuela de disciplina.",
+      "Hay que aprender de los propios errores.",
+      "El talento necesita formación, esfuerzo y concentración.",
+      "Trabaja para el equipo, no solo para ti.",
+      "Un intento fallido es mejor que negarse a intentarlo.",
+      "Incluso al más alto nivel, siempre queda algo por aprender."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -1412,7 +1568,19 @@ window.SL_WISDOM_DATA = {
       "Non appena una persona smette di migliorarsi, comincia a regredire.",
       "L’unica cosa che dobbiamo temere è la paura stessa.",
       "La felicità non consiste nel semplice possesso di denaro.",
-      "L’unico limite alla realizzazione delle aspirazioni di domani saranno i nostri dubbi di oggi."
+      "L’unico limite alla realizzazione delle aspirazioni di domani saranno i nostri dubbi di oggi.",
+      "Dai un senso a ogni giorno.",
+      "Rispetta gli altri come te stesso.",
+      "Non ho motivazione, ho disciplina.",
+      "Continua a lavorare anche nei giorni in cui manca l’ispirazione.",
+      "Allena la mente quanto il corpo.",
+      "Il duro lavoro richiede disciplina per diventare un’abitudine.",
+      "La palestra di pugilato è una scuola di disciplina.",
+      "Bisogna imparare dai propri errori.",
+      "Il talento richiede formazione, impegno e concentrazione.",
+      "Lavora per la squadra, non solo per te stesso.",
+      "Un tentativo fallito è meglio che rinunciare a provare.",
+      "Anche al massimo livello c’è sempre qualcosa da imparare."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -1525,7 +1693,19 @@ window.SL_WISDOM_DATA = {
       "Assim que uma pessoa deixa de melhorar, começa a regredir.",
       "A única coisa que devemos temer é o próprio medo.",
       "A felicidade não reside na mera posse de dinheiro.",
-      "O único limite à realização das aspirações de amanhã serão as nossas dúvidas de hoje."
+      "O único limite à realização das aspirações de amanhã serão as nossas dúvidas de hoje.",
+      "Dá significado a cada dia.",
+      "Respeita os outros tanto como a ti próprio.",
+      "Não tenho motivação, tenho disciplina.",
+      "Continua a trabalhar mesmo nos dias em que falta inspiração.",
+      "Treina a mente tanto como o corpo.",
+      "O trabalho árduo precisa de disciplina para se tornar um hábito.",
+      "O ginásio de boxe é uma escola de disciplina.",
+      "É preciso aprender com os próprios erros.",
+      "O talento precisa de formação, esforço e concentração.",
+      "Trabalha pela equipa, não apenas por ti.",
+      "Uma tentativa falhada é melhor do que recusar tentar.",
+      "Mesmo ao mais alto nível, há sempre algo a aprender."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -1638,7 +1818,19 @@ window.SL_WISDOM_DATA = {
       "De îndată ce omul încetează să se perfecționeze, începe să dea înapoi.",
       "Singurul lucru de care trebuie să ne temem este frica însăși.",
       "Fericirea nu constă în simpla posesie a banilor.",
-      "Singura limită în realizarea aspirațiilor de mâine vor fi îndoielile noastre de astăzi."
+      "Singura limită în realizarea aspirațiilor de mâine vor fi îndoielile noastre de astăzi.",
+      "Dă sens fiecărei zile.",
+      "Respectă-i pe ceilalți la fel ca pe tine.",
+      "Nu am motivație, am disciplină.",
+      "Continuă să muncești chiar și în zilele fără inspirație.",
+      "Antrenează-ți mintea la fel ca trupul.",
+      "Munca asiduă are nevoie de disciplină pentru a deveni un obicei.",
+      "Sala de box este o școală a disciplinei.",
+      "Trebuie să înveți din propriile greșeli.",
+      "Talentul are nevoie de educație, efort și concentrare.",
+      "Muncește pentru echipă, nu doar pentru tine.",
+      "O încercare nereușită este mai bună decât refuzul de a încerca.",
+      "Chiar și la cel mai înalt nivel mai ai ceva de învățat."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -1751,7 +1943,19 @@ window.SL_WISDOM_DATA = {
       "Հենց մարդը դադարում է կատարելագործվել, սկսում է հետ գնալ։",
       "Միակ բանը, որից պետք է վախենանք, հենց վախն է։",
       "Երջանկությունը միայն փող ունենալու մեջ չէ։",
-      "Վաղվա մեր ձգտումների իրականացման միակ սահմանը այսօրվա մեր կասկածները կլինեն։"
+      "Վաղվա մեր ձգտումների իրականացման միակ սահմանը այսօրվա մեր կասկածները կլինեն։",
+      "Իմաստ տուր յուրաքանչյուր օրվան։",
+      "Հարգիր ուրիշներին այնպես, ինչպես ինքդ քեզ։",
+      "Ես մոտիվացիա չունեմ, ես կարգապահություն ունեմ։",
+      "Շարունակիր աշխատել նույնիսկ այն օրերին, երբ ներշնչանք չկա։",
+      "Մարզիր միտքդ այնպես, ինչպես մարմինդ։",
+      "Տքնաջան աշխատանքը կարգապահություն է պահանջում՝ սովորություն դառնալու համար։",
+      "Բռնցքամարտի մարզասրահը կարգապահության դպրոց է։",
+      "Պետք է սովորել սեփական սխալներից։",
+      "Տաղանդը կրթություն, ջանք ու կենտրոնացում է պահանջում։",
+      "Աշխատիր թիմի համար, ոչ միայն քեզ համար։",
+      "Անհաջող փորձն ավելի լավ է, քան փորձելուց հրաժարվելը։",
+      "Նույնիսկ ամենաբարձր մակարդակում դեռ սովորելու բան կա։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -1864,7 +2068,19 @@ window.SL_WISDOM_DATA = {
       "როგორც კი ადამიანი განვითარებას წყვეტს, უკან სვლას იწყებს.",
       "ერთადერთი, რისიც უნდა გვეშინოდეს, თავად შიშია.",
       "ბედნიერება მხოლოდ ფულის ფლობაში არ არის.",
-      "ხვალინდელი მიზნების განხორციელების ერთადერთი შემაფერხებელი ჩვენი დღევანდელი ეჭვები იქნება."
+      "ხვალინდელი მიზნების განხორციელების ერთადერთი შემაფერხებელი ჩვენი დღევანდელი ეჭვები იქნება.",
+      "ყოველ დღეს აზრი შესძინე.",
+      "პატივი ეცი სხვებს ისევე, როგორც საკუთარ თავს.",
+      "მოტივაცია არ მაქვს, დისციპლინა მაქვს.",
+      "განაგრძე მუშაობა იმ დღეებშიც, როცა შთაგონება არ გაქვს.",
+      "ავარჯიშე გონება ისევე, როგორც სხეული.",
+      "შრომას დისციპლინა სჭირდება, რომ ჩვევად იქცეს.",
+      "კრივის დარბაზი დისციპლინის სკოლაა.",
+      "საკუთარ შეცდომებზე უნდა ისწავლო.",
+      "ნიჭს განათლება, ძალისხმევა და კონცენტრაცია სჭირდება.",
+      "იმუშავე გუნდისთვის და არა მხოლოდ საკუთარი თავისთვის.",
+      "წარუმატებელი მცდელობა სჯობს ცდაზე უარის თქმას.",
+      "უმაღლეს დონეზეც კი ყოველთვის არის რაღაც სასწავლი."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -1977,7 +2193,19 @@ window.SL_WISDOM_DATA = {
       "İnsan kendini geliştirmeyi bırakır bırakmaz gerilemeye başlar.",
       "Korkmamız gereken tek şey korkunun kendisidir.",
       "Mutluluk yalnızca para sahibi olmakta değildir.",
-      "Yarını gerçekleştirmemizin tek sınırı bugünkü kuşkularımız olacaktır."
+      "Yarını gerçekleştirmemizin tek sınırı bugünkü kuşkularımız olacaktır.",
+      "Her güne anlam kat.",
+      "Kendine olduğu kadar başkalarına da saygı göster.",
+      "Motivasyonum yok, disiplinim var.",
+      "İlhamın olmadığı günlerde bile çalışmaya devam et.",
+      "Bedenin kadar zihnini de çalıştır.",
+      "Çok çalışmanın alışkanlığa dönüşmesi için disiplin gerekir.",
+      "Boks salonu bir disiplin okuludur.",
+      "Hatalarından ders çıkarmalısın.",
+      "Yetenek eğitim, çaba ve odaklanma gerektirir.",
+      "Sadece kendin için değil, takım için çalış.",
+      "Başarısız bir deneme, denemeyi reddetmekten iyidir.",
+      "En üst düzeyde bile öğrenilecek bir şey vardır."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -2090,7 +2318,19 @@ window.SL_WISDOM_DATA = {
       "Μόλις ο άνθρωπος πάψει να βελτιώνεται, αρχίζει να οπισθοδρομεί.",
       "Το μόνο που έχουμε να φοβηθούμε είναι ο ίδιος ο φόβος.",
       "Η ευτυχία δεν βρίσκεται στην απλή κατοχή χρημάτων.",
-      "Το μόνο όριο στην πραγματοποίηση των αυριανών μας προσδοκιών θα είναι οι σημερινές μας αμφιβολίες."
+      "Το μόνο όριο στην πραγματοποίηση των αυριανών μας προσδοκιών θα είναι οι σημερινές μας αμφιβολίες.",
+      "Δώσε νόημα σε κάθε μέρα.",
+      "Σεβάσου τους άλλους όσο και τον εαυτό σου.",
+      "Δεν έχω κίνητρο, έχω πειθαρχία.",
+      "Συνέχισε να εργάζεσαι ακόμη και τις μέρες χωρίς έμπνευση.",
+      "Γύμνασε τον νου σου όπως και το σώμα σου.",
+      "Η σκληρή δουλειά χρειάζεται πειθαρχία για να γίνει συνήθεια.",
+      "Το γυμναστήριο πυγμαχίας είναι σχολείο πειθαρχίας.",
+      "Πρέπει να μαθαίνεις από τα λάθη σου.",
+      "Το ταλέντο χρειάζεται εκπαίδευση, προσπάθεια και συγκέντρωση.",
+      "Δούλεψε για την ομάδα, όχι μόνο για τον εαυτό σου.",
+      "Μια αποτυχημένη προσπάθεια είναι καλύτερη από την άρνηση να προσπαθήσεις.",
+      "Ακόμη και στο υψηλότερο επίπεδο υπάρχει κάτι να μάθεις."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -2203,7 +2443,19 @@ window.SL_WISDOM_DATA = {
       "Zodra iemand ophoudt zich te verbeteren, gaat hij achteruit.",
       "Het enige wat we moeten vrezen, is de angst zelf.",
       "Geluk ligt niet in het loutere bezit van geld.",
-      "Onze twijfels van vandaag zullen de enige grens zijn aan wat we morgen kunnen verwezenlijken."
+      "Onze twijfels van vandaag zullen de enige grens zijn aan wat we morgen kunnen verwezenlijken.",
+      "Geef elke dag betekenis.",
+      "Respecteer anderen net zo goed als jezelf.",
+      "Ik heb geen motivatie, ik heb discipline.",
+      "Blijf werken, ook op dagen zonder inspiratie.",
+      "Train je geest net zo goed als je lichaam.",
+      "Hard werken heeft discipline nodig om een gewoonte te worden.",
+      "De boksschool is een school van discipline.",
+      "Je moet van je fouten leren.",
+      "Talent vraagt om opleiding, inspanning en concentratie.",
+      "Werk voor het team, niet alleen voor jezelf.",
+      "Een mislukte poging is beter dan weigeren het te proberen.",
+      "Zelfs op het hoogste niveau valt er nog iets te leren."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -2316,7 +2568,19 @@ window.SL_WISDOM_DATA = {
       "Jakmile se člověk přestane zlepšovat, začne ustupovat.",
       "Jediné, čeho se musíme bát, je strach sám.",
       "Štěstí nespočívá v pouhém vlastnictví peněz.",
-      "Jedinou hranicí uskutečnění zítřejších plánů budou naše dnešní pochybnosti."
+      "Jedinou hranicí uskutečnění zítřejších plánů budou naše dnešní pochybnosti.",
+      "Dej každému dni smysl.",
+      "Respektuj druhé stejně jako sebe.",
+      "Nemám motivaci, mám disciplínu.",
+      "Pracuj dál i ve dnech, kdy chybí inspirace.",
+      "Trénuj mysl stejně jako tělo.",
+      "Tvrdá práce potřebuje disciplínu, aby se stala zvykem.",
+      "Boxerská tělocvična je školou disciplíny.",
+      "Musíš se učit ze svých chyb.",
+      "Talent potřebuje vzdělání, úsilí a soustředění.",
+      "Pracuj pro tým, nejen pro sebe.",
+      "Neúspěšný pokus je lepší než odmítnout to zkusit.",
+      "I na nejvyšší úrovni je stále co se učit."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -2429,7 +2693,19 @@ window.SL_WISDOM_DATA = {
       "Len čo sa človek prestane zlepšovať, začne ustupovať.",
       "Jediné, čoho sa musíme báť, je samotný strach.",
       "Šťastie nespočíva v samotnom vlastníctve peňazí.",
-      "Jedinou hranicou uskutočnenia zajtrajších plánov budú naše dnešné pochybnosti."
+      "Jedinou hranicou uskutočnenia zajtrajších plánov budú naše dnešné pochybnosti.",
+      "Daj každému dňu zmysel.",
+      "Rešpektuj druhých rovnako ako seba.",
+      "Nemám motiváciu, mám disciplínu.",
+      "Pracuj ďalej aj v dňoch, keď chýba inšpirácia.",
+      "Trénuj myseľ rovnako ako telo.",
+      "Tvrdá práca potrebuje disciplínu, aby sa stala zvykom.",
+      "Boxerská telocvičňa je školou disciplíny.",
+      "Musíš sa učiť zo svojich chýb.",
+      "Talent potrebuje vzdelanie, úsilie a sústredenie.",
+      "Pracuj pre tím, nielen pre seba.",
+      "Neúspešný pokus je lepší ako odmietnuť to skúsiť.",
+      "Aj na najvyššej úrovni sa stále máš čo učiť."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -2542,7 +2818,19 @@ window.SL_WISDOM_DATA = {
       "Amint az ember abbahagyja a fejlődést, visszafelé kezd haladni.",
       "Az egyetlen dolog, amitől félnünk kell, maga a félelem.",
       "A boldogság nem pusztán a pénz birtoklásában rejlik.",
-      "A holnap megvalósításának egyetlen korlátja a mai kételyeink lesznek."
+      "A holnap megvalósításának egyetlen korlátja a mai kételyeink lesznek.",
+      "Adj értelmet minden napnak.",
+      "Tisztelj másokat éppúgy, mint önmagadat.",
+      "Nincs motivációm, van fegyelmem.",
+      "Dolgozz tovább azokon a napokon is, amikor nincs ihleted.",
+      "Edzd az elmédet éppúgy, mint a testedet.",
+      "A kemény munkához fegyelem kell, hogy szokássá váljon.",
+      "A bokszterem a fegyelem iskolája.",
+      "Tanulnod kell a hibáidból.",
+      "A tehetséghez tanulás, erőfeszítés és összpontosítás kell.",
+      "Dolgozz a csapatért, ne csak magadért.",
+      "Egy sikertelen próbálkozás jobb, mint meg sem próbálni.",
+      "Még a legmagasabb szinten is van mit tanulni."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -2655,7 +2943,19 @@ window.SL_WISDOM_DATA = {
       "Så snart en människa slutar utvecklas går hon bakåt.",
       "Det enda vi behöver frukta är fruktan själv.",
       "Lycka ligger inte i att bara äga pengar.",
-      "Den enda gränsen för vad vi kan förverkliga i morgon blir våra tvivel i dag."
+      "Den enda gränsen för vad vi kan förverkliga i morgon blir våra tvivel i dag.",
+      "Ge varje dag mening.",
+      "Respektera andra lika mycket som dig själv.",
+      "Jag har ingen motivation, jag har disciplin.",
+      "Fortsätt arbeta även de dagar då inspirationen saknas.",
+      "Träna ditt sinne lika väl som din kropp.",
+      "Hårt arbete behöver disciplin för att bli en vana.",
+      "Boxningslokalen är en skola i disciplin.",
+      "Du måste lära dig av dina misstag.",
+      "Talang kräver utbildning, ansträngning och fokus.",
+      "Arbeta för laget, inte bara för dig själv.",
+      "Ett misslyckat försök är bättre än att vägra försöka.",
+      "Även på högsta nivå finns det något att lära."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -2768,7 +3068,19 @@ window.SL_WISDOM_DATA = {
       "Щом човек престане да се усъвършенства, започва да върви назад.",
       "Единственото, от което трябва да се страхуваме, е самият страх.",
       "Щастието не се състои просто в притежаването на пари.",
-      "Единствената пречка за осъществяването на утрешните ни стремежи ще бъдат днешните ни съмнения."
+      "Единствената пречка за осъществяването на утрешните ни стремежи ще бъдат днешните ни съмнения.",
+      "Придавай смисъл на всеки ден.",
+      "Уважавай другите така, както уважаваш себе си.",
+      "Нямам мотивация, имам дисциплина.",
+      "Продължавай да работиш дори в дните без вдъхновение.",
+      "Тренирай ума си така, както и тялото си.",
+      "Упоритият труд се нуждае от дисциплина, за да стане навик.",
+      "Боксовата зала е школа за дисциплина.",
+      "Трябва да се учиш от грешките си.",
+      "Талантът изисква образование, усилия и съсредоточеност.",
+      "Работи за отбора, а не само за себе си.",
+      "Неуспешният опит е по-добър от отказа да опиташ.",
+      "Дори на най-високо ниво винаги има какво да научиш."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -2881,7 +3193,19 @@ window.SL_WISDOM_DATA = {
       "İnsan inkişaf etməyi dayandıran kimi geriləməyə başlayır.",
       "Qorxmalı olduğumuz yeganə şey qorxunun özüdür.",
       "Xoşbəxtlik sadəcə pula sahib olmaqda deyil.",
-      "Sabahkı arzularımızın gerçəkləşməsinə yeganə maneə bugünkü şübhələrimiz olacaq."
+      "Sabahkı arzularımızın gerçəkləşməsinə yeganə maneə bugünkü şübhələrimiz olacaq.",
+      "Hər günə məna qat.",
+      "Özünə olduğu kimi başqalarına da hörmət et.",
+      "Motivasiyam yoxdur, intizamım var.",
+      "İlhamın olmadığı günlərdə də işləməyə davam et.",
+      "Bədənin kimi zehnini də məşq etdir.",
+      "Zəhmətin vərdişə çevrilməsi üçün intizam lazımdır.",
+      "Boks zalı intizam məktəbidir.",
+      "Səhvlərindən öyrənməlisən.",
+      "İstedad təhsil, səy və diqqət tələb edir.",
+      "Təkcə özün üçün deyil, komanda üçün çalış.",
+      "Uğursuz cəhd cəhd etməkdən imtinadan yaxşıdır.",
+      "Ən yüksək səviyyədə belə öyrəniləcək bir şey var."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -2994,7 +3318,19 @@ window.SL_WISDOM_DATA = {
       "人一旦停止进步，就会开始退步。",
       "我们唯一需要恐惧的就是恐惧本身。",
       "幸福并不在于仅仅拥有金钱。",
-      "实现明天愿景的唯一限制，将是我们今天的疑虑。"
+      "实现明天愿景的唯一限制，将是我们今天的疑虑。",
+      "让每一天都有意义。",
+      "尊重他人，就像尊重自己一样。",
+      "我没有动力，我有纪律。",
+      "即使没有灵感，也要继续努力。",
+      "训练身体，也要训练心智。",
+      "勤奋需要自律才能成为习惯。",
+      "拳击馆是培养自律的学校。",
+      "你必须从自己的错误中学习。",
+      "天赋需要教育、努力和专注。",
+      "为团队努力，而不仅仅是为了自己。",
+      "尝试失败也比拒绝尝试好。",
+      "即使达到最高水平，也仍有值得学习的东西。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -3107,7 +3443,19 @@ window.SL_WISDOM_DATA = {
       "人は向上することをやめた途端、後退し始める。",
       "私たちが恐れるべき唯一のものは、恐怖そのものだ。",
       "幸福は単にお金を所有することにあるのではない。",
-      "明日の実現を妨げる唯一の限界は、今日の私たちの疑念である。"
+      "明日の実現を妨げる唯一の限界は、今日の私たちの疑念である。",
+      "毎日を意味のあるものにしよう。",
+      "自分自身と同じように他人も尊重せよ。",
+      "私にあるのはモチベーションではなく規律だ。",
+      "意欲が湧かない日も努力を続けよ。",
+      "身体と同じように心も鍛えよ。",
+      "努力を習慣にするには規律が必要だ。",
+      "ボクシングジムは規律を学ぶ学校だ。",
+      "自分の失敗から学ばなければならない。",
+      "才能には教育と努力と集中力が必要だ。",
+      "自分のためだけでなくチームのために努力せよ。",
+      "挑戦して失敗する方が、挑戦を拒むよりよい。",
+      "最高のレベルに達しても学ぶべきことはある。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -3220,7 +3568,19 @@ window.SL_WISDOM_DATA = {
       "사람은 발전을 멈추는 순간 퇴보하기 시작한다.",
       "우리가 두려워해야 할 유일한 것은 두려움 그 자체다.",
       "행복은 단순히 돈을 소유하는 데 있지 않다.",
-      "내일의 꿈을 실현하는 데 유일한 한계는 오늘의 의심일 것이다."
+      "내일의 꿈을 실현하는 데 유일한 한계는 오늘의 의심일 것이다.",
+      "하루하루를 의미 있게 만들어라.",
+      "자신을 존중하듯 다른 사람도 존중하라.",
+      "나는 동기부여가 아니라 규율을 갖고 있다.",
+      "영감이 없는 날에도 계속 노력하라.",
+      "몸과 함께 마음도 단련하라.",
+      "노력이 습관이 되려면 규율이 필요하다.",
+      "복싱 체육관은 규율을 배우는 학교다.",
+      "자신의 실수에서 배워야 한다.",
+      "재능에는 교육과 노력과 집중력이 필요하다.",
+      "자신만이 아니라 팀을 위해 노력하라.",
+      "실패한 시도도 시도하지 않는 것보다 낫다.",
+      "최고의 수준에서도 배울 것이 남아 있다."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -3333,7 +3693,19 @@ window.SL_WISDOM_DATA = {
       "ברגע שאדם מפסיק להשתפר, הוא מתחיל לסגת.",
       "הדבר היחיד שעלינו לפחד ממנו הוא הפחד עצמו.",
       "האושר אינו טמון בעצם הבעלות על כסף.",
-      "המגבלה היחידה להגשמת שאיפות המחר תהיה ספקותינו היום."
+      "המגבלה היחידה להגשמת שאיפות המחר תהיה ספקותינו היום.",
+      "תן משמעות לכל יום.",
+      "כבד אחרים כפי שאתה מכבד את עצמך.",
+      "אין לי מוטיבציה, יש לי משמעת.",
+      "המשך לעבוד גם בימים שבהם אין השראה.",
+      "אמן את התודעה שלך כמו את גופך.",
+      "עבודה קשה זקוקה למשמעת כדי להפוך להרגל.",
+      "אולם האגרוף הוא בית ספר למשמעת.",
+      "עליך ללמוד מהטעויות שלך.",
+      "כישרון דורש השכלה, מאמץ וריכוז.",
+      "עבוד למען הקבוצה, לא רק למען עצמך.",
+      "ניסיון שנכשל עדיף על סירוב לנסות.",
+      "גם ברמה הגבוהה ביותר יש עוד מה ללמוד."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -3446,7 +3818,19 @@ window.SL_WISDOM_DATA = {
       "जैसे ही मनुष्य सुधार करना छोड़ता है, वह पीछे जाने लगता है।",
       "हमें केवल भय से ही डरना चाहिए।",
       "सुख केवल धन रखने में नहीं है।",
-      "कल की आकांक्षाओं को साकार करने की एकमात्र सीमा आज के हमारे संदेह होंगे।"
+      "कल की आकांक्षाओं को साकार करने की एकमात्र सीमा आज के हमारे संदेह होंगे।",
+      "हर दिन को सार्थक बनाओ।",
+      "दूसरों का उतना ही सम्मान करो जितना अपना।",
+      "मेरे पास प्रेरणा नहीं, अनुशासन है।",
+      "प्रेरणा न होने वाले दिनों में भी काम करते रहो।",
+      "शरीर की तरह मन को भी प्रशिक्षित करो।",
+      "कड़ी मेहनत को आदत बनाने के लिए अनुशासन चाहिए।",
+      "मुक्केबाजी का जिम अनुशासन की पाठशाला है।",
+      "अपनी गलतियों से सीखना चाहिए।",
+      "प्रतिभा को शिक्षा, प्रयास और एकाग्रता चाहिए।",
+      "सिर्फ अपने लिए नहीं, टीम के लिए काम करो।",
+      "असफल प्रयास, प्रयास करने से इनकार करने से बेहतर है।",
+      "सर्वोच्च स्तर पर भी कुछ सीखना बाकी रहता है।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -3559,7 +3943,19 @@ window.SL_WISDOM_DATA = {
       "Begitu seseorang berhenti memperbaiki diri, ia mulai mundur.",
       "Satu-satunya yang harus kita takuti adalah rasa takut itu sendiri.",
       "Kebahagiaan tidak terletak pada sekadar memiliki uang.",
-      "Satu-satunya batas untuk mewujudkan cita-cita esok adalah keraguan kita hari ini."
+      "Satu-satunya batas untuk mewujudkan cita-cita esok adalah keraguan kita hari ini.",
+      "Jadikan setiap hari bermakna.",
+      "Hormati orang lain sebagaimana kamu menghormati dirimu.",
+      "Saya tidak punya motivasi, saya punya disiplin.",
+      "Terus bekerja bahkan pada hari tanpa inspirasi.",
+      "Latih pikiran sebagaimana kamu melatih tubuh.",
+      "Kerja keras membutuhkan disiplin agar menjadi kebiasaan.",
+      "Gim tinju adalah sekolah disiplin.",
+      "Kamu harus belajar dari kesalahanmu.",
+      "Bakat membutuhkan pendidikan, usaha, dan fokus.",
+      "Bekerjalah untuk tim, bukan hanya untuk diri sendiri.",
+      "Percobaan yang gagal lebih baik daripada menolak mencoba.",
+      "Bahkan di tingkat tertinggi, masih ada hal yang dapat dipelajari."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -3672,7 +4068,19 @@ window.SL_WISDOM_DATA = {
       "Khi con người ngừng hoàn thiện mình, họ bắt đầu thụt lùi.",
       "Điều duy nhất chúng ta phải sợ là chính nỗi sợ hãi.",
       "Hạnh phúc không nằm ở việc chỉ sở hữu tiền bạc.",
-      "Giới hạn duy nhất cho việc hiện thực hóa ngày mai là những nghi ngờ của chúng ta hôm nay."
+      "Giới hạn duy nhất cho việc hiện thực hóa ngày mai là những nghi ngờ của chúng ta hôm nay.",
+      "Hãy làm cho mỗi ngày có ý nghĩa.",
+      "Tôn trọng người khác như tôn trọng chính mình.",
+      "Tôi không có động lực, tôi có kỷ luật.",
+      "Hãy tiếp tục làm việc ngay cả những ngày thiếu cảm hứng.",
+      "Rèn luyện tâm trí cũng như cơ thể.",
+      "Nỗ lực cần kỷ luật để trở thành thói quen.",
+      "Phòng tập quyền anh là trường học về kỷ luật.",
+      "Bạn phải học từ những sai lầm của mình.",
+      "Tài năng cần giáo dục, nỗ lực và tập trung.",
+      "Hãy làm việc vì đội, không chỉ vì bản thân.",
+      "Thử mà thất bại vẫn tốt hơn từ chối thử.",
+      "Ngay cả ở trình độ cao nhất, vẫn còn điều để học."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -3785,7 +4193,19 @@ window.SL_WISDOM_DATA = {
       "Mtu anapoacha kujiboresha, huanza kurudi nyuma.",
       "Kitu pekee tunachopaswa kuogopa ni hofu yenyewe.",
       "Furaha haiko katika kuwa na pesa tu.",
-      "Kizuizi pekee cha kutimiza matarajio ya kesho kitakuwa mashaka yetu ya leo."
+      "Kizuizi pekee cha kutimiza matarajio ya kesho kitakuwa mashaka yetu ya leo.",
+      "Fanya kila siku iwe na maana.",
+      "Waheshimu wengine kama unavyojiheshimu.",
+      "Sina motisha, nina nidhamu.",
+      "Endelea kufanya kazi hata siku ambazo huna msukumo.",
+      "Zoeza akili yako kama unavyozoeza mwili wako.",
+      "Kazi ngumu inahitaji nidhamu ili iwe mazoea.",
+      "Ukumbi wa ndondi ni shule ya nidhamu.",
+      "Unapaswa kujifunza kutokana na makosa yako.",
+      "Kipaji kinahitaji elimu, juhudi na umakini.",
+      "Fanya kazi kwa ajili ya timu, si kwa ajili yako tu.",
+      "Jaribio lililoshindwa ni bora kuliko kukataa kujaribu.",
+      "Hata katika kiwango cha juu kabisa bado kuna jambo la kujifunza."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -3898,7 +4318,19 @@ window.SL_WISDOM_DATA = {
       "همین که انسان از پیشرفت دست بکشد، به عقب بازمی‌گردد.",
       "تنها چیزی که باید از آن بترسیم، خود ترس است.",
       "خوشبختی صرفاً در داشتن پول نیست.",
-      "تنها محدودیت تحقق آرزوهای فردا، تردیدهای امروز ما خواهد بود."
+      "تنها محدودیت تحقق آرزوهای فردا، تردیدهای امروز ما خواهد بود.",
+      "به هر روز معنا بده.",
+      "به دیگران همان‌گونه احترام بگذار که به خودت.",
+      "من انگیزه ندارم، انضباط دارم.",
+      "حتی در روزهای بی‌الهام به کار ادامه بده.",
+      "ذهنت را همانند بدنت تمرین بده.",
+      "کار سخت برای تبدیل شدن به عادت به انضباط نیاز دارد.",
+      "باشگاه بوکس مدرسهٔ انضباط است.",
+      "باید از اشتباهات خود بیاموزی.",
+      "استعداد به آموزش، تلاش و تمرکز نیاز دارد.",
+      "برای تیم کار کن، نه فقط برای خودت.",
+      "تلاش ناموفق بهتر از امتناع از تلاش است.",
+      "حتی در بالاترین سطح هم چیزی برای آموختن وجود دارد."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -4011,7 +4443,19 @@ window.SL_WISDOM_DATA = {
       "انسان جیسے ہی اپنی اصلاح چھوڑ دیتا ہے، پیچھے جانے لگتا ہے۔",
       "ہمیں جس واحد چیز سے ڈرنا چاہیے وہ خود خوف ہے۔",
       "خوشی محض پیسہ رکھنے میں نہیں ہے۔",
-      "کل کے خوابوں کی تکمیل میں واحد رکاوٹ آج کے ہمارے شکوک ہوں گے۔"
+      "کل کے خوابوں کی تکمیل میں واحد رکاوٹ آج کے ہمارے شکوک ہوں گے۔",
+      "ہر دن کو بامعنی بناؤ۔",
+      "دوسروں کا اتنا ہی احترام کرو جتنا اپنا۔",
+      "میرے پاس حوصلہ افزائی نہیں، نظم و ضبط ہے۔",
+      "ان دنوں میں بھی کام جاری رکھو جب دل نہ چاہے۔",
+      "جسم کے ساتھ ذہن کی بھی تربیت کرو۔",
+      "محنت کو عادت بنانے کے لیے نظم و ضبط ضروری ہے۔",
+      "باکسنگ کا جم نظم و ضبط کی درسگاہ ہے۔",
+      "اپنی غلطیوں سے سیکھنا چاہیے۔",
+      "صلاحیت کو تعلیم، محنت اور توجہ درکار ہے۔",
+      "صرف اپنے لیے نہیں، ٹیم کے لیے کام کرو۔",
+      "ناکام کوشش کوشش سے انکار کرنے سے بہتر ہے۔",
+      "اعلیٰ ترین سطح پر بھی کچھ سیکھنا باقی رہتا ہے۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -4124,7 +4568,19 @@ window.SL_WISDOM_DATA = {
       "মানুষ উন্নতি করা বন্ধ করলেই পিছিয়ে যেতে শুরু করে।",
       "আমাদের ভয় করার একমাত্র বিষয় হলো ভয় নিজেই।",
       "সুখ শুধু অর্থের মালিক হওয়ার মধ্যে নেই।",
-      "আগামীকালের স্বপ্ন বাস্তবায়নের একমাত্র সীমা হবে আজকের আমাদের সংশয়।"
+      "আগামীকালের স্বপ্ন বাস্তবায়নের একমাত্র সীমা হবে আজকের আমাদের সংশয়।",
+      "প্রতিটি দিন অর্থবহ করে তোলো।",
+      "নিজেকে যেমন সম্মান করো, অন্যদেরও তেমন সম্মান করো।",
+      "আমার অনুপ্রেরণা নেই, আমার শৃঙ্খলা আছে।",
+      "অনুপ্রেরণা না থাকলেও কাজ চালিয়ে যাও।",
+      "শরীরের মতো মনকেও প্রশিক্ষণ দাও।",
+      "কঠোর পরিশ্রমকে অভ্যাসে পরিণত করতে শৃঙ্খলা দরকার।",
+      "বক্সিং জিম শৃঙ্খলার বিদ্যালয়।",
+      "নিজের ভুল থেকে শিখতে হবে।",
+      "প্রতিভার জন্য শিক্ষা, পরিশ্রম ও মনোযোগ দরকার।",
+      "শুধু নিজের জন্য নয়, দলের জন্য কাজ করো।",
+      "ব্যর্থ চেষ্টা চেষ্টা না করার চেয়ে ভালো।",
+      "সর্বোচ্চ স্তরেও শেখার কিছু থাকে।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -4237,7 +4693,19 @@ window.SL_WISDOM_DATA = {
       "ทันทีที่มนุษย์หยุดพัฒนาตนเอง เขาก็เริ่มถอยหลัง",
       "สิ่งเดียวที่เราต้องกลัวคือความกลัวเอง",
       "ความสุขไม่ได้อยู่เพียงแค่การมีเงิน",
-      "ข้อจำกัดเดียวในการทำความหวังของวันพรุ่งนี้ให้เป็นจริงคือความสงสัยของเราในวันนี้"
+      "ข้อจำกัดเดียวในการทำความหวังของวันพรุ่งนี้ให้เป็นจริงคือความสงสัยของเราในวันนี้",
+      "ทำให้ทุกวันมีความหมาย",
+      "เคารพผู้อื่นเช่นเดียวกับที่เคารพตนเอง",
+      "ผมไม่มีแรงจูงใจ แต่ผมมีวินัย",
+      "ทำงานต่อไปแม้ในวันที่ไร้แรงบันดาลใจ",
+      "ฝึกจิตใจเช่นเดียวกับที่ฝึกร่างกาย",
+      "ความขยันต้องอาศัยวินัยจึงจะกลายเป็นนิสัย",
+      "โรงยิมมวยคือโรงเรียนแห่งวินัย",
+      "จงเรียนรู้จากความผิดพลาดของตนเอง",
+      "พรสวรรค์ต้องอาศัยการศึกษา ความพยายาม และสมาธิ",
+      "ทำงานเพื่อทีม ไม่ใช่เพียงเพื่อตนเอง",
+      "ความพยายามที่ล้มเหลวดีกว่าการปฏิเสธที่จะลอง",
+      "แม้ในระดับสูงสุดก็ยังมีสิ่งให้เรียนรู้"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -4350,7 +4818,19 @@ window.SL_WISDOM_DATA = {
       "Sebaik sahaja seseorang berhenti memperbaiki diri, dia mula mundur.",
       "Satu-satunya perkara yang perlu kita takuti ialah ketakutan itu sendiri.",
       "Kebahagiaan bukan sekadar memiliki wang.",
-      "Satu-satunya batas untuk merealisasikan cita-cita esok ialah keraguan kita hari ini."
+      "Satu-satunya batas untuk merealisasikan cita-cita esok ialah keraguan kita hari ini.",
+      "Jadikan setiap hari bermakna.",
+      "Hormati orang lain sebagaimana kamu menghormati dirimu.",
+      "Saya tiada motivasi, saya ada disiplin.",
+      "Terus bekerja walaupun pada hari tanpa inspirasi.",
+      "Latih minda sebagaimana kamu melatih tubuh.",
+      "Kerja keras memerlukan disiplin untuk menjadi kebiasaan.",
+      "Gim tinju ialah sekolah disiplin.",
+      "Kamu perlu belajar daripada kesilapan sendiri.",
+      "Bakat memerlukan pendidikan, usaha dan tumpuan.",
+      "Bekerjalah untuk pasukan, bukan hanya untuk diri sendiri.",
+      "Percubaan yang gagal lebih baik daripada enggan mencuba.",
+      "Walaupun di peringkat tertinggi, masih ada perkara untuk dipelajari."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -4463,7 +4943,19 @@ window.SL_WISDOM_DATA = {
       "Sa sandaling tumigil ang tao sa pagpapaunlad ng sarili, nagsisimula siyang umurong.",
       "Ang tanging dapat nating katakutan ay ang takot mismo.",
       "Ang kaligayahan ay hindi nakasalalay sa pagmamay-ari lamang ng pera.",
-      "Ang tanging hadlang sa pagsasakatuparan ng mga pangarap bukas ay ang ating mga pag-aalinlangan ngayon."
+      "Ang tanging hadlang sa pagsasakatuparan ng mga pangarap bukas ay ang ating mga pag-aalinlangan ngayon.",
+      "Gawing makabuluhan ang bawat araw.",
+      "Igalang ang iba gaya ng paggalang sa sarili.",
+      "Wala akong motibasyon, mayroon akong disiplina.",
+      "Magpatuloy sa paggawa kahit sa mga araw na walang inspirasyon.",
+      "Sanayin ang isip gaya ng pagsasanay sa katawan.",
+      "Kailangan ng disiplina upang maging gawi ang pagsusumikap.",
+      "Ang bulwagan ng boksing ay paaralan ng disiplina.",
+      "Kailangan mong matuto mula sa iyong mga pagkakamali.",
+      "Ang talento ay nangangailangan ng edukasyon, pagsisikap at pokus.",
+      "Magtrabaho para sa koponan, hindi lamang para sa sarili.",
+      "Mas mabuti ang nabigong pagtatangka kaysa tumangging sumubok.",
+      "Kahit sa pinakamataas na antas, may matututuhan pa."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -4576,7 +5068,19 @@ window.SL_WISDOM_DATA = {
       "Så snart et menneske slutter å forbedre seg, går det bakover.",
       "Det eneste vi har å frykte, er frykten selv.",
       "Lykke ligger ikke i bare å eie penger.",
-      "Den eneste grensen for hva vi kan virkeliggjøre i morgen, vil være vår tvil i dag."
+      "Den eneste grensen for hva vi kan virkeliggjøre i morgen, vil være vår tvil i dag.",
+      "Gi hver dag mening.",
+      "Respekter andre like mye som deg selv.",
+      "Jeg har ikke motivasjon, jeg har disiplin.",
+      "Fortsett å arbeide også på dager uten inspirasjon.",
+      "Tren sinnet ditt like mye som kroppen.",
+      "Hardt arbeid trenger disiplin for å bli en vane.",
+      "Bokselokalet er en skole i disiplin.",
+      "Du må lære av feilene dine.",
+      "Talent krever utdanning, innsats og konsentrasjon.",
+      "Arbeid for laget, ikke bare for deg selv.",
+      "Et mislykket forsøk er bedre enn å nekte å prøve.",
+      "Selv på øverste nivå er det fortsatt noe å lære."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -4689,7 +5193,19 @@ window.SL_WISDOM_DATA = {
       "Så snart et menneske holder op med at forbedre sig, går det tilbage.",
       "Det eneste, vi har at frygte, er frygten selv.",
       "Lykken ligger ikke i blot at eje penge.",
-      "Den eneste grænse for, hvad vi kan virkeliggøre i morgen, vil være vores tvivl i dag."
+      "Den eneste grænse for, hvad vi kan virkeliggøre i morgen, vil være vores tvivl i dag.",
+      "Giv hver dag mening.",
+      "Respektér andre lige så meget som dig selv.",
+      "Jeg har ingen motivation, jeg har disciplin.",
+      "Fortsæt arbejdet selv på dage uden inspiration.",
+      "Træn dit sind lige så vel som din krop.",
+      "Hårdt arbejde kræver disciplin for at blive en vane.",
+      "Boksehallen er en skole i disciplin.",
+      "Du skal lære af dine fejl.",
+      "Talent kræver uddannelse, indsats og koncentration.",
+      "Arbejd for holdet, ikke kun for dig selv.",
+      "Et mislykket forsøg er bedre end at nægte at prøve.",
+      "Selv på højeste niveau er der stadig noget at lære."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -4802,7 +5318,19 @@ window.SL_WISDOM_DATA = {
       "Heti kun ihminen lakkaa kehittämästä itseään, hän alkaa taantua.",
       "Ainoa asia, jota meidän on pelättävä, on pelko itse.",
       "Onni ei ole pelkässä rahan omistamisessa.",
-      "Ainoa raja huomisen tavoitteiden toteutumiselle ovat tämän päivän epäilyksemme."
+      "Ainoa raja huomisen tavoitteiden toteutumiselle ovat tämän päivän epäilyksemme.",
+      "Anna jokaiselle päivälle merkitys.",
+      "Kunnioita muita yhtä lailla kuin itseäsi.",
+      "Minulla ei ole motivaatiota, minulla on itsekuria.",
+      "Jatka työntekoa myös päivinä, jolloin inspiraatio puuttuu.",
+      "Harjoita mieltäsi yhtä lailla kuin kehoasi.",
+      "Kova työ vaatii itsekuria muuttuakseen tavaksi.",
+      "Nyrkkeilysali on itsekurin koulu.",
+      "Virheistään on opittava.",
+      "Lahjakkuus vaatii koulutusta, ponnistelua ja keskittymistä.",
+      "Tee työtä joukkueen eteen, älä vain itsesi vuoksi.",
+      "Epäonnistunut yritys on parempi kuin yrittämättä jättäminen.",
+      "Korkeimmallakin tasolla on vielä opittavaa."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -4915,7 +5443,19 @@ window.SL_WISDOM_DATA = {
       "Чим човек престане да се усавршава, почиње да назадује.",
       "Једино чега треба да се плашимо јесте сам страх.",
       "Срећа није у пуком поседовању новца.",
-      "Једина препрека остварењу сутрашњих стремљења биће наше данашње сумње."
+      "Једина препрека остварењу сутрашњих стремљења биће наше данашње сумње.",
+      "Дај смисао сваком дану.",
+      "Поштуј друге као што поштујеш себе.",
+      "Немам мотивацију, имам дисциплину.",
+      "Настави да радиш чак и данима када нема надахнућа.",
+      "Вежбај ум као што вежбаш тело.",
+      "Напорном раду је потребна дисциплина да би постао навика.",
+      "Боксерска сала је школа дисциплине.",
+      "Мораш учити из својих грешака.",
+      "Таленат захтева образовање, труд и усредсређеност.",
+      "Ради за тим, а не само за себе.",
+      "Неуспео покушај је бољи од одбијања да покушаш.",
+      "Чак и на највишем нивоу има још шта да се научи."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -5028,7 +5568,19 @@ window.SL_WISDOM_DATA = {
       "As soon as a man ceases to improve, he goes backward.",
       "The only thing we have to fear is fear itself.",
       "Happiness lies not in the mere possession of money.",
-      "The only limit to our realization of tomorrow will be our doubts of today."
+      "The only limit to our realization of tomorrow will be our doubts of today.",
+      "Make every day meaningful.",
+      "Respect others as well as yourself.",
+      "I don't have motivation, I have discipline.",
+      "Keep working even on days when inspiration is absent.",
+      "Train your mind as well as your body.",
+      "Hard work needs discipline to become a habit.",
+      "The boxing gym is a school of discipline.",
+      "You have to learn from your mistakes.",
+      "Talent needs education, effort and focus.",
+      "Work for the team, not just for yourself.",
+      "A failed attempt is better than refusing to try.",
+      "Even at the highest level, there is still something to learn."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -5141,7 +5693,19 @@ window.SL_WISDOM_DATA = {
       "Щойно людина перестає вдосконалюватися, вона починає рухатися назад.",
       "Єдине, чого нам слід боятися, — це самого страху.",
       "Щастя полягає не в самому лише володінні грошима.",
-      "Єдиною перешкодою для здійснення завтрашніх задумів будуть наші сьогоднішні сумніви."
+      "Єдиною перешкодою для здійснення завтрашніх задумів будуть наші сьогоднішні сумніви.",
+      "Наповнюй кожен день змістом.",
+      "Поважай інших так само, як і себе.",
+      "У мене немає мотивації, у мене є дисципліна.",
+      "Продовжуй працювати навіть у дні, коли немає натхнення.",
+      "Тренуй розум так само, як і тіло.",
+      "Наполегливій праці потрібна дисципліна, щоб стати звичкою.",
+      "Боксерська зала — школа дисципліни.",
+      "Потрібно вчитися на своїх помилках.",
+      "Талант потребує освіти, зусиль і зосередженості.",
+      "Працюй заради команди, а не лише заради себе.",
+      "Невдала спроба краща за відмову спробувати.",
+      "Навіть на найвищому рівні завжди є чого навчитися."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -5254,7 +5818,19 @@ window.SL_WISDOM_DATA = {
       "Как только человек перестаёт совершенствоваться, он начинает двигаться назад.",
       "Единственное, чего нам следует бояться, — это самого страха.",
       "Счастье заключается не в одном лишь обладании деньгами.",
-      "Единственной преградой для осуществления завтрашних замыслов станут наши сегодняшние сомнения."
+      "Единственной преградой для осуществления завтрашних замыслов станут наши сегодняшние сомнения.",
+      "Наполняй каждый день смыслом.",
+      "Уважай других так же, как и себя.",
+      "У меня нет мотивации, у меня есть дисциплина.",
+      "Продолжай работать даже в те дни, когда нет вдохновения.",
+      "Тренируй разум так же, как и тело.",
+      "Упорному труду нужна дисциплина, чтобы стать привычкой.",
+      "Боксёрский зал — школа дисциплины.",
+      "Нужно учиться на своих ошибках.",
+      "Талант требует образования, усилий и сосредоточенности.",
+      "Работай ради команды, а не только ради себя.",
+      "Неудачная попытка лучше отказа попробовать.",
+      "Даже на высшем уровне всегда есть чему научиться."
     ]
   }
 };
