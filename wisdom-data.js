@@ -1029,6 +1029,78 @@ window.SL_WISDOM_DATA = {
         "uk": "За мотивами: Альберт Ейнштейн · LIFE, 02.05.1955",
         "ar": "مستوحى من: ألبرت أينشتاين · LIFE، 02.05.1955"
       }
+    },
+    {
+      "id": 143,
+      "lang": "en",
+      "original": "Wisdom begins with an honest question.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 144,
+      "lang": "en",
+      "original": "A calm mind sees beyond anger.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 145,
+      "lang": "en",
+      "original": "Do not confuse attention with respect.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 146,
+      "lang": "en",
+      "original": "The truth does not need applause.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 147,
+      "lang": "en",
+      "original": "A mistake is a lesson, not a verdict.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 148,
+      "lang": "en",
+      "original": "Small acts of courage build character.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 149,
+      "lang": "en",
+      "original": "A quiet conscience is a precious reward.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 150,
+      "lang": "en",
+      "original": "Spend your time where it has meaning.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 151,
+      "lang": "en",
+      "original": "True friendship leaves room for honesty.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 152,
+      "lang": "en",
+      "original": "Never let pride stand in the way of learning.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 153,
+      "lang": "en",
+      "original": "A gentle answer can open a closed heart.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 154,
+      "lang": "en",
+      "original": "Build bridges where others build walls.",
+      "kind": "aphorism"
     }
   ],
   "translations": {
@@ -1174,7 +1246,19 @@ window.SL_WISDOM_DATA = {
       "Przed snem zastanów się nad czynami minionego dnia.",
       "Zachowuj umiar w jedzeniu, piciu i ćwiczeniach fizycznych.",
       "Życie jest jak jazda na rowerze: równowaga wymaga ruchu.",
-      "Nigdy nie trać chęci zadawania pytań."
+      "Nigdy nie trać chęci zadawania pytań.",
+      "Mądrość zaczyna się od szczerego pytania.",
+      "Spokojny umysł widzi dalej niż gniew.",
+      "Nie myl uwagi z szacunkiem.",
+      "Prawda nie potrzebuje oklasków.",
+      "Błąd to lekcja, a nie wyrok.",
+      "Drobne akty odwagi kształtują charakter.",
+      "Spokojne sumienie jest cenną nagrodą.",
+      "Poświęcaj czas temu, co ma sens.",
+      "W prawdziwej przyjaźni jest miejsce na szczerość.",
+      "Nie pozwól, by duma przeszkadzała ci w nauce.",
+      "Łagodna odpowiedź może otworzyć zamknięte serce.",
+      "Buduj mosty tam, gdzie inni wznoszą mury."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -1318,7 +1402,19 @@ window.SL_WISDOM_DATA = {
       "Denke vor dem Schlafengehen über die Taten des Tages nach.",
       "Übe Maß beim Essen, Trinken und Sport.",
       "Das Leben gleicht dem Radfahren: Gleichgewicht erfordert Bewegung.",
-      "Verliere nie den Wunsch, Fragen zu stellen."
+      "Verliere nie den Wunsch, Fragen zu stellen.",
+      "Weisheit beginnt mit einer ehrlichen Frage.",
+      "Ein ruhiger Geist sieht über den Zorn hinaus.",
+      "Verwechsle Aufmerksamkeit nicht mit Respekt.",
+      "Die Wahrheit braucht keinen Applaus.",
+      "Ein Fehler ist eine Lektion, kein Urteil.",
+      "Kleine Taten des Mutes formen den Charakter.",
+      "Ein ruhiges Gewissen ist eine kostbare Belohnung.",
+      "Widme deine Zeit dem, was sinnvoll ist.",
+      "Wahre Freundschaft lässt Raum für Ehrlichkeit.",
+      "Lass deinen Stolz niemals dem Lernen im Wege stehen.",
+      "Eine sanfte Antwort kann ein verschlossenes Herz öffnen.",
+      "Baue Brücken, wo andere Mauern errichten."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -1462,7 +1558,19 @@ window.SL_WISDOM_DATA = {
       "قبل النوم، تأمل أعمال يومك.",
       "التزم بالاعتدال في الطعام والشراب والتمارين البدنية.",
       "الحياة مثل ركوب الدراجة: التوازن يتطلب الحركة.",
-      "لا تفقد أبدًا رغبتك في طرح الأسئلة."
+      "لا تفقد أبدًا رغبتك في طرح الأسئلة.",
+      "تبدأ الحكمة بسؤال صادق.",
+      "العقل الهادئ يرى ما وراء الغضب.",
+      "لا تخلط بين الاهتمام والاحترام.",
+      "الحقيقة لا تحتاج إلى تصفيق.",
+      "الخطأ درس وليس حكمًا نهائيًا.",
+      "أفعال الشجاعة الصغيرة تبني الشخصية.",
+      "راحة الضمير مكافأة ثمينة.",
+      "خصص وقتك لما له معنى.",
+      "الصداقة الحقيقية تفسح مجالًا للصدق.",
+      "لا تدع الكبرياء يمنعك من التعلم.",
+      "قد يفتح الرد اللطيف قلبًا مغلقًا.",
+      "ابنِ الجسور حيث يبني الآخرون الجدران."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -1606,7 +1714,19 @@ window.SL_WISDOM_DATA = {
       "Avant de dormir, réfléchis aux actes de ta journée.",
       "Sois modéré dans la nourriture, la boisson et l’exercice physique.",
       "La vie ressemble au vélo : l’équilibre exige le mouvement.",
-      "Ne perds jamais l’envie de poser des questions."
+      "Ne perds jamais l’envie de poser des questions.",
+      "La sagesse commence par une question sincère.",
+      "Un esprit calme voit au-delà de la colère.",
+      "Ne confonds pas attention et respect.",
+      "La vérité n’a pas besoin d’applaudissements.",
+      "Une erreur est une leçon, non un verdict.",
+      "Les petits actes de courage forgent le caractère.",
+      "Une conscience tranquille est une précieuse récompense.",
+      "Consacre ton temps à ce qui a du sens.",
+      "La véritable amitié laisse place à la franchise.",
+      "Ne laisse jamais l’orgueil entraver ton apprentissage.",
+      "Une réponse douce peut ouvrir un cœur fermé.",
+      "Construis des ponts là où les autres dressent des murs."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -1750,7 +1870,19 @@ window.SL_WISDOM_DATA = {
       "Antes de dormir, reflexiona sobre los actos de tu día.",
       "Practica la moderación en la comida, la bebida y el ejercicio.",
       "La vida es como montar en bicicleta: el equilibrio requiere movimiento.",
-      "Nunca pierdas el deseo de hacer preguntas."
+      "Nunca pierdas el deseo de hacer preguntas.",
+      "La sabiduría comienza con una pregunta sincera.",
+      "Una mente serena ve más allá de la ira.",
+      "No confundas la atención con el respeto.",
+      "La verdad no necesita aplausos.",
+      "Un error es una lección, no una sentencia.",
+      "Los pequeños actos de valentía forjan el carácter.",
+      "Una conciencia tranquila es una recompensa valiosa.",
+      "Dedica tu tiempo a lo que tiene sentido.",
+      "La verdadera amistad deja espacio para la sinceridad.",
+      "Nunca dejes que el orgullo te impida aprender.",
+      "Una respuesta amable puede abrir un corazón cerrado.",
+      "Construye puentes donde otros levantan muros."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -1894,7 +2026,19 @@ window.SL_WISDOM_DATA = {
       "Prima di dormire, rifletti sulle azioni della giornata.",
       "Pratica la moderazione nel mangiare, nel bere e nell’esercizio fisico.",
       "La vita è come andare in bicicletta: l’equilibrio richiede movimento.",
-      "Non perdere mai il desiderio di fare domande."
+      "Non perdere mai il desiderio di fare domande.",
+      "La saggezza inizia con una domanda sincera.",
+      "Una mente calma vede oltre la rabbia.",
+      "Non confondere l’attenzione con il rispetto.",
+      "La verità non ha bisogno di applausi.",
+      "Un errore è una lezione, non una condanna.",
+      "Piccoli atti di coraggio formano il carattere.",
+      "Una coscienza tranquilla è una ricompensa preziosa.",
+      "Dedica il tuo tempo a ciò che ha senso.",
+      "La vera amicizia lascia spazio alla sincerità.",
+      "Non lasciare mai che l’orgoglio ostacoli l’apprendimento.",
+      "Una risposta gentile può aprire un cuore chiuso.",
+      "Costruisci ponti dove altri innalzano muri."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -2038,7 +2182,19 @@ window.SL_WISDOM_DATA = {
       "Antes de dormir, reflete sobre os atos do teu dia.",
       "Pratica a moderação na alimentação, na bebida e no exercício físico.",
       "A vida é como andar de bicicleta: o equilíbrio exige movimento.",
-      "Nunca percas a vontade de fazer perguntas."
+      "Nunca percas a vontade de fazer perguntas.",
+      "A sabedoria começa com uma pergunta sincera.",
+      "Uma mente calma vê para além da ira.",
+      "Não confundas atenção com respeito.",
+      "A verdade não precisa de aplausos.",
+      "Um erro é uma lição, não uma sentença.",
+      "Pequenos atos de coragem moldam o caráter.",
+      "Uma consciência tranquila é uma recompensa preciosa.",
+      "Dedica o teu tempo ao que tem sentido.",
+      "A verdadeira amizade dá espaço à sinceridade.",
+      "Nunca deixes que o orgulho te impeça de aprender.",
+      "Uma resposta gentil pode abrir um coração fechado.",
+      "Constrói pontes onde outros erguem muros."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -2182,7 +2338,19 @@ window.SL_WISDOM_DATA = {
       "Înainte de culcare, reflectează asupra faptelor zilei.",
       "Păstrează măsura în mâncare, băutură și exerciții fizice.",
       "Viața seamănă cu mersul pe bicicletă: echilibrul cere mișcare.",
-      "Nu-ți pierde niciodată dorința de a pune întrebări."
+      "Nu-ți pierde niciodată dorința de a pune întrebări.",
+      "Înțelepciunea începe cu o întrebare sinceră.",
+      "O minte calmă vede dincolo de furie.",
+      "Nu confunda atenția cu respectul.",
+      "Adevărul nu are nevoie de aplauze.",
+      "O greșeală este o lecție, nu o sentință.",
+      "Micile acte de curaj formează caracterul.",
+      "O conștiință liniștită este o răsplată prețioasă.",
+      "Dedică-ți timpul lucrurilor care au sens.",
+      "Prietenia adevărată lasă loc sincerității.",
+      "Nu lăsa niciodată mândria să te împiedice să înveți.",
+      "Un răspuns blând poate deschide o inimă închisă.",
+      "Construiește poduri acolo unde alții ridică ziduri."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -2326,7 +2494,19 @@ window.SL_WISDOM_DATA = {
       "Քնելուց առաջ խորհիր օրվա արարքներիդ մասին։",
       "Չափավոր եղիր սննդի, խմիչքի և ֆիզիկական վարժությունների հարցում։",
       "Կյանքը նման է հեծանիվ վարելուն. հավասարակշռությունը շարժում է պահանջում։",
-      "Երբեք մի կորցրու հարցեր տալու ցանկությունը։"
+      "Երբեք մի կորցրու հարցեր տալու ցանկությունը։",
+      "Իմաստությունը սկսվում է անկեղծ հարցից։",
+      "Հանգիստ միտքը տեսնում է զայրույթից այն կողմ։",
+      "Մի շփոթիր ուշադրությունը հարգանքի հետ։",
+      "Ճշմարտությունը ծափահարությունների կարիք չունի։",
+      "Սխալը դաս է, ոչ թե դատավճիռ։",
+      "Քաջության փոքր դրսևորումները ձևավորում են բնավորությունը։",
+      "Հանգիստ խիղճը թանկարժեք պարգև է։",
+      "Ժամանակդ նվիրիր իմաստալից գործերին։",
+      "Իսկական ընկերության մեջ անկեղծության տեղ կա։",
+      "Երբեք թույլ մի տուր, որ հպարտությունը խանգարի սովորելուն։",
+      "Մեղմ պատասխանը կարող է բացել փակ սիրտը։",
+      "Կամուրջներ կառուցիր այնտեղ, որտեղ ուրիշները պատեր են բարձրացնում։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -2470,7 +2650,19 @@ window.SL_WISDOM_DATA = {
       "ძილის წინ დაფიქრდი დღის განმავლობაში ჩადენილ საქმეებზე.",
       "ზომიერება დაიცავი ჭამაში, სმაში და ფიზიკურ ვარჯიშში.",
       "ცხოვრება ველოსიპედით სვლას ჰგავს: წონასწორობას მოძრაობა სჭირდება.",
-      "არასოდეს დაკარგო კითხვების დასმის სურვილი."
+      "არასოდეს დაკარგო კითხვების დასმის სურვილი.",
+      "სიბრძნე გულწრფელი კითხვით იწყება.",
+      "მშვიდი გონება ბრაზის მიღმა ხედავს.",
+      "ყურადღება პატივისცემაში არ აგერიოს.",
+      "ჭეშმარიტებას ტაში არ სჭირდება.",
+      "შეცდომა გაკვეთილია და არა განაჩენი.",
+      "სიმამაცის მცირე გამოვლინებები ხასიათს აყალიბებს.",
+      "მშვიდი სინდისი ძვირფასი ჯილდოა.",
+      "დრო იმას დაუთმე, რასაც აზრი აქვს.",
+      "ნამდვილ მეგობრობაში გულწრფელობის ადგილია.",
+      "არ მისცე სიამაყეს უფლება, სწავლაში ხელი შეგიშალოს.",
+      "ნაზ პასუხს დახურული გულის გახსნა შეუძლია.",
+      "ააშენე ხიდები იქ, სადაც სხვები კედლებს აღმართავენ."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -2614,7 +2806,19 @@ window.SL_WISDOM_DATA = {
       "Uyumadan önce gün içinde yaptıklarını düşün.",
       "Yemede, içmede ve egzersizde ölçülü ol.",
       "Hayat bisiklet sürmeye benzer: denge hareket gerektirir.",
-      "Soru sorma isteğini asla kaybetme."
+      "Soru sorma isteğini asla kaybetme.",
+      "Bilgelik dürüst bir soruyla başlar.",
+      "Sakin bir zihin öfkenin ötesini görür.",
+      "İlgiyi saygıyla karıştırma.",
+      "Gerçeğin alkışa ihtiyacı yoktur.",
+      "Hata bir derstir, hüküm değil.",
+      "Küçük cesaret örnekleri karakteri şekillendirir.",
+      "Rahat bir vicdan değerli bir ödüldür.",
+      "Zamanını anlamlı şeylere ayır.",
+      "Gerçek dostluk dürüstlüğe yer açar.",
+      "Gururun öğrenmene engel olmasına asla izin verme.",
+      "Nazik bir cevap kapalı bir kalbi açabilir.",
+      "Başkalarının duvar ördüğü yerde köprüler kur."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -2758,7 +2962,19 @@ window.SL_WISDOM_DATA = {
       "Πριν κοιμηθείς, σκέψου τις πράξεις της ημέρας σου.",
       "Να τηρείς το μέτρο στο φαγητό, το ποτό και τη σωματική άσκηση.",
       "Η ζωή μοιάζει με την ποδηλασία: η ισορροπία απαιτεί κίνηση.",
-      "Μη χάσεις ποτέ την επιθυμία να κάνεις ερωτήσεις."
+      "Μη χάσεις ποτέ την επιθυμία να κάνεις ερωτήσεις.",
+      "Η σοφία αρχίζει με μια ειλικρινή ερώτηση.",
+      "Ένας ήρεμος νους βλέπει πέρα από τον θυμό.",
+      "Μη συγχέεις την προσοχή με τον σεβασμό.",
+      "Η αλήθεια δεν χρειάζεται χειροκρότημα.",
+      "Το λάθος είναι μάθημα, όχι καταδίκη.",
+      "Οι μικρές πράξεις θάρρους διαμορφώνουν τον χαρακτήρα.",
+      "Η ήσυχη συνείδηση είναι πολύτιμη ανταμοιβή.",
+      "Αφιέρωνε τον χρόνο σου σε ό,τι έχει νόημα.",
+      "Η αληθινή φιλία αφήνει χώρο για ειλικρίνεια.",
+      "Μην αφήνεις ποτέ την υπερηφάνεια να σε εμποδίζει να μαθαίνεις.",
+      "Μια ήπια απάντηση μπορεί να ανοίξει μια κλειστή καρδιά.",
+      "Χτίζε γέφυρες εκεί όπου άλλοι υψώνουν τείχη."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -2902,7 +3118,19 @@ window.SL_WISDOM_DATA = {
       "Denk voor het slapengaan na over je daden van die dag.",
       "Wees matig met eten, drinken en lichaamsbeweging.",
       "Het leven is als fietsen: evenwicht vraagt om beweging.",
-      "Verlies nooit de wens om vragen te stellen."
+      "Verlies nooit de wens om vragen te stellen.",
+      "Wijsheid begint met een eerlijke vraag.",
+      "Een kalme geest kijkt voorbij de woede.",
+      "Verwar aandacht niet met respect.",
+      "De waarheid heeft geen applaus nodig.",
+      "Een fout is een les, geen vonnis.",
+      "Kleine moedige daden vormen je karakter.",
+      "Een rustig geweten is een kostbare beloning.",
+      "Besteed je tijd aan wat betekenis heeft.",
+      "Ware vriendschap biedt ruimte voor eerlijkheid.",
+      "Laat trots je nooit beletten om te leren.",
+      "Een zacht antwoord kan een gesloten hart openen.",
+      "Bouw bruggen waar anderen muren optrekken."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -3046,7 +3274,19 @@ window.SL_WISDOM_DATA = {
       "Před spaním se zamysli nad skutky uplynulého dne.",
       "Zachovávej míru v jídle, pití a tělesném cvičení.",
       "Život je jako jízda na kole: rovnováha vyžaduje pohyb.",
-      "Nikdy neztrácej chuť klást otázky."
+      "Nikdy neztrácej chuť klást otázky.",
+      "Moudrost začíná upřímnou otázkou.",
+      "Klidná mysl vidí dál než hněv.",
+      "Nezaměňuj pozornost za úctu.",
+      "Pravda nepotřebuje potlesk.",
+      "Chyba je lekce, nikoli rozsudek.",
+      "Drobné projevy odvahy formují charakter.",
+      "Klidné svědomí je vzácnou odměnou.",
+      "Věnuj čas tomu, co má smysl.",
+      "Opravdové přátelství dává prostor upřímnosti.",
+      "Nedovol, aby ti pýcha bránila v učení.",
+      "Vlídná odpověď může otevřít uzavřené srdce.",
+      "Stav mosty tam, kde jiní stavějí zdi."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -3190,7 +3430,19 @@ window.SL_WISDOM_DATA = {
       "Pred spaním sa zamysli nad skutkami uplynulého dňa.",
       "Zachovávaj mieru v jedle, pití a telesnom cvičení.",
       "Život je ako jazda na bicykli: rovnováha vyžaduje pohyb.",
-      "Nikdy nestrácaj chuť klásť otázky."
+      "Nikdy nestrácaj chuť klásť otázky.",
+      "Múdrosť sa začína úprimnou otázkou.",
+      "Pokojná myseľ vidí ďalej než hnev.",
+      "Nezamieňaj pozornosť za úctu.",
+      "Pravda nepotrebuje potlesk.",
+      "Chyba je lekcia, nie rozsudok.",
+      "Malé prejavy odvahy formujú charakter.",
+      "Pokojné svedomie je vzácna odmena.",
+      "Venuj čas tomu, čo má zmysel.",
+      "Skutočné priateľstvo dáva priestor úprimnosti.",
+      "Nedovoľ, aby ti pýcha bránila učiť sa.",
+      "Vľúdna odpoveď môže otvoriť zatvorené srdce.",
+      "Stavaj mosty tam, kde iní stavajú múry."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -3334,7 +3586,19 @@ window.SL_WISDOM_DATA = {
       "Elalvás előtt gondold át a nap folyamán tett cselekedeteidet.",
       "Tarts mértéket az evésben, ivásban és testmozgásban.",
       "Az élet olyan, mint a kerékpározás: az egyensúlyhoz mozgás kell.",
-      "Soha ne veszítsd el a kérdezés vágyát."
+      "Soha ne veszítsd el a kérdezés vágyát.",
+      "A bölcsesség egy őszinte kérdéssel kezdődik.",
+      "A nyugodt elme túllát a haragon.",
+      "Ne téveszd össze a figyelmet a tisztelettel.",
+      "Az igazságnak nincs szüksége tapsra.",
+      "A hiba tanulság, nem ítélet.",
+      "A bátorság apró megnyilvánulásai formálják a jellemet.",
+      "A nyugodt lelkiismeret értékes jutalom.",
+      "Arra fordítsd az idődet, aminek értelme van.",
+      "Az igaz barátságban van helye az őszinteségnek.",
+      "Soha ne engedd, hogy a büszkeséged akadályozzon a tanulásban.",
+      "Egy szelíd válasz megnyithat egy bezárkózott szívet.",
+      "Építs hidakat ott, ahol mások falakat emelnek."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -3478,7 +3742,19 @@ window.SL_WISDOM_DATA = {
       "Tänk igenom dagens handlingar innan du somnar.",
       "Var måttfull i mat, dryck och motion.",
       "Livet är som att cykla: balans kräver rörelse.",
-      "Förlora aldrig lusten att ställa frågor."
+      "Förlora aldrig lusten att ställa frågor.",
+      "Visdom börjar med en ärlig fråga.",
+      "Ett lugnt sinne ser bortom ilskan.",
+      "Förväxla inte uppmärksamhet med respekt.",
+      "Sanningen behöver inga applåder.",
+      "Ett misstag är en lärdom, inte en dom.",
+      "Små modiga handlingar formar karaktären.",
+      "Ett lugnt samvete är en dyrbar belöning.",
+      "Ägna din tid åt det som har mening.",
+      "Sann vänskap ger utrymme för ärlighet.",
+      "Låt aldrig stoltheten hindra dig från att lära.",
+      "Ett vänligt svar kan öppna ett slutet hjärta.",
+      "Bygg broar där andra bygger murar."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -3622,7 +3898,19 @@ window.SL_WISDOM_DATA = {
       "Преди сън осмисли постъпките си през деня.",
       "Спазвай умереност в храненето, пиенето и физическите упражнения.",
       "Животът е като каране на велосипед: равновесието изисква движение.",
-      "Никога не губи желанието да задаваш въпроси."
+      "Никога не губи желанието да задаваш въпроси.",
+      "Мъдростта започва с искрен въпрос.",
+      "Спокойният ум вижда отвъд гнева.",
+      "Не бъркай вниманието с уважението.",
+      "Истината не се нуждае от аплодисменти.",
+      "Грешката е урок, а не присъда.",
+      "Малките прояви на смелост изграждат характера.",
+      "Спокойната съвест е ценна награда.",
+      "Посвещавай времето си на това, което има смисъл.",
+      "Истинското приятелство оставя място за искреност.",
+      "Не позволявай на гордостта да ти пречи да учиш.",
+      "Мекият отговор може да отвори затворено сърце.",
+      "Строй мостове там, където другите издигат стени."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -3766,7 +4054,19 @@ window.SL_WISDOM_DATA = {
       "Yatmazdan əvvəl gün ərzində etdiklərini düşün.",
       "Yeməkdə, içməkdə və fiziki məşqlərdə ölçülü ol.",
       "Həyat velosiped sürməyə bənzəyir: tarazlıq hərəkət tələb edir.",
-      "Sual vermək istəyini heç vaxt itirmə."
+      "Sual vermək istəyini heç vaxt itirmə.",
+      "Müdriklik səmimi bir sualla başlayır.",
+      "Sakit ağıl qəzəbin fövqünü görür.",
+      "Diqqəti hörmətlə qarışdırma.",
+      "Həqiqətin alqışa ehtiyacı yoxdur.",
+      "Səhv dərsdir, hökm deyil.",
+      "Kiçik cəsarət nümunələri xarakteri formalaşdırır.",
+      "Rahat vicdan qiymətli mükafatdır.",
+      "Vaxtını mənalı işlərə ayır.",
+      "Həqiqi dostluqda səmimiyyətə yer var.",
+      "Qürurun öyrənməyinə mane olmasına heç vaxt imkan vermə.",
+      "Yumşaq cavab qapalı qəlbi aça bilər.",
+      "Başqalarının divar ucaltdığı yerdə körpülər qur."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -3910,7 +4210,19 @@ window.SL_WISDOM_DATA = {
       "睡前反思当天的所作所为。",
       "饮食和锻炼都应适度。",
       "人生如同骑自行车：保持平衡需要运动。",
-      "永远不要失去提问的愿望。"
+      "永远不要失去提问的愿望。",
+      "智慧始于一个真诚的问题。",
+      "平静的心能看见愤怒之外的世界。",
+      "不要把关注误当作尊重。",
+      "真理不需要掌声。",
+      "错误是一堂课，不是判决。",
+      "小小的勇敢之举塑造品格。",
+      "问心无愧是一份珍贵的奖赏。",
+      "把时间花在有意义的事情上。",
+      "真正的友谊容得下坦诚。",
+      "永远不要让骄傲妨碍学习。",
+      "温柔的回答能打开封闭的心。",
+      "在别人筑墙的地方架起桥梁。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -4054,7 +4366,19 @@ window.SL_WISDOM_DATA = {
       "眠る前に、その日の行いを振り返ろう。",
       "食事、飲み物、運動はほどほどにしよう。",
       "人生は自転車に乗るようなものだ。バランスを保つには動きが必要だ。",
-      "問いかける意欲を決して失ってはならない。"
+      "問いかける意欲を決して失ってはならない。",
+      "知恵は誠実な問いから始まる。",
+      "穏やかな心は怒りの向こう側を見通す。",
+      "注目されることと尊敬されることを混同してはいけない。",
+      "真実に拍手は要らない。",
+      "失敗は教訓であり、宣告ではない。",
+      "小さな勇気ある行動が人格を育てる。",
+      "やましいことのない心は貴重な報いだ。",
+      "意味のあることに時間を使おう。",
+      "真の友情には率直さがある。",
+      "誇りが学びの妨げにならないようにしよう。",
+      "優しい返事は閉ざされた心を開くことがある。",
+      "他の人が壁を築くところに橋を架けよう。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -4198,7 +4522,19 @@ window.SL_WISDOM_DATA = {
       "잠들기 전에 하루 동안의 행동을 돌아보라.",
       "음식과 음료와 운동에서 절제를 실천하라.",
       "인생은 자전거 타기와 같다. 균형을 유지하려면 움직여야 한다.",
-      "질문하고 싶은 마음을 결코 잃지 마라."
+      "질문하고 싶은 마음을 결코 잃지 마라.",
+      "지혜는 진솔한 질문에서 시작된다.",
+      "차분한 마음은 분노 너머를 본다.",
+      "관심을 존중과 혼동하지 마라.",
+      "진실에는 박수가 필요 없다.",
+      "실수는 교훈이지 판결이 아니다.",
+      "작은 용기 있는 행동들이 인격을 빚는다.",
+      "떳떳한 양심은 귀중한 보상이다.",
+      "의미 있는 일에 시간을 써라.",
+      "진정한 우정에는 솔직함이 자리한다.",
+      "자만심이 배움을 가로막게 하지 마라.",
+      "부드러운 대답은 닫힌 마음을 열 수 있다.",
+      "다른 이들이 벽을 쌓는 곳에 다리를 놓아라."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -4342,7 +4678,19 @@ window.SL_WISDOM_DATA = {
       "לפני השינה חשוב על מעשיך במשך היום.",
       "נהג במתינות באכילה, בשתייה ובפעילות גופנית.",
       "החיים דומים לרכיבה על אופניים: שיווי משקל דורש תנועה.",
-      "לעולם אל תאבד את הרצון לשאול שאלות."
+      "לעולם אל תאבד את הרצון לשאול שאלות.",
+      "חוכמה מתחילה בשאלה כנה.",
+      "נפש רגועה רואה מעבר לכעס.",
+      "אל תבלבל בין תשומת לב לכבוד.",
+      "האמת אינה זקוקה למחיאות כפיים.",
+      "טעות היא שיעור, לא גזר דין.",
+      "מעשי אומץ קטנים מעצבים את האופי.",
+      "מצפון שקט הוא גמול יקר.",
+      "הקדש את זמנך למה שיש בו משמעות.",
+      "בחברות אמיתית יש מקום לכנות.",
+      "לעולם אל תיתן לגאווה להפריע לך ללמוד.",
+      "תשובה עדינה יכולה לפתוח לב סגור.",
+      "בנה גשרים במקום שבו אחרים מקימים חומות."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -4486,7 +4834,19 @@ window.SL_WISDOM_DATA = {
       "सोने से पहले दिन भर के अपने कार्यों पर विचार करो।",
       "खाने, पीने और व्यायाम में संयम रखो।",
       "जीवन साइकिल चलाने जैसा है: संतुलन के लिए गति आवश्यक है।",
-      "प्रश्न पूछने की इच्छा कभी मत खोओ।"
+      "प्रश्न पूछने की इच्छा कभी मत खोओ।",
+      "बुद्धिमत्ता एक सच्चे प्रश्न से शुरू होती है।",
+      "शांत मन क्रोध से परे देखता है।",
+      "ध्यान को सम्मान मत समझो।",
+      "सत्य को तालियों की आवश्यकता नहीं होती।",
+      "गलती एक सीख है, कोई अंतिम फैसला नहीं।",
+      "साहस के छोटे-छोटे कार्य चरित्र बनाते हैं।",
+      "शांत अंतःकरण एक अनमोल पुरस्कार है।",
+      "अपना समय सार्थक कामों में लगाओ।",
+      "सच्ची मित्रता में ईमानदारी के लिए जगह होती है।",
+      "अहंकार को कभी सीखने में बाधा मत बनने दो।",
+      "एक कोमल उत्तर बंद हृदय को खोल सकता है।",
+      "जहाँ दूसरे दीवारें बनाते हैं, वहाँ पुल बनाओ।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -4630,7 +4990,19 @@ window.SL_WISDOM_DATA = {
       "Sebelum tidur, renungkan perbuatanmu sepanjang hari.",
       "Bersikaplah secukupnya dalam makan, minum, dan berolahraga.",
       "Hidup seperti mengendarai sepeda: keseimbangan membutuhkan gerak.",
-      "Jangan pernah kehilangan keinginan untuk bertanya."
+      "Jangan pernah kehilangan keinginan untuk bertanya.",
+      "Kebijaksanaan berawal dari pertanyaan yang jujur.",
+      "Pikiran yang tenang melihat melampaui amarah.",
+      "Jangan samakan perhatian dengan penghormatan.",
+      "Kebenaran tidak membutuhkan tepuk tangan.",
+      "Kesalahan adalah pelajaran, bukan vonis.",
+      "Tindakan berani yang kecil membentuk karakter.",
+      "Hati nurani yang tenang adalah imbalan berharga.",
+      "Luangkan waktumu untuk hal yang bermakna.",
+      "Persahabatan sejati memberi ruang bagi kejujuran.",
+      "Jangan biarkan kesombongan menghalangimu belajar.",
+      "Jawaban yang lembut dapat membuka hati yang tertutup.",
+      "Bangun jembatan di tempat orang lain mendirikan tembok."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -4774,7 +5146,19 @@ window.SL_WISDOM_DATA = {
       "Trước khi ngủ, hãy suy ngẫm về những việc mình đã làm trong ngày.",
       "Hãy điều độ trong ăn uống và tập luyện thể chất.",
       "Cuộc sống giống như đi xe đạp: muốn giữ thăng bằng cần chuyển động.",
-      "Đừng bao giờ đánh mất mong muốn đặt câu hỏi."
+      "Đừng bao giờ đánh mất mong muốn đặt câu hỏi.",
+      "Trí tuệ bắt đầu từ một câu hỏi chân thành.",
+      "Tâm trí bình tĩnh nhìn xa hơn cơn giận.",
+      "Đừng nhầm sự chú ý với sự tôn trọng.",
+      "Sự thật không cần tiếng vỗ tay.",
+      "Sai lầm là bài học, không phải bản án.",
+      "Những hành động can đảm nhỏ bé hun đúc nhân cách.",
+      "Lương tâm thanh thản là phần thưởng quý giá.",
+      "Hãy dành thời gian cho những điều có ý nghĩa.",
+      "Tình bạn chân thành luôn có chỗ cho sự thành thật.",
+      "Đừng bao giờ để lòng kiêu hãnh cản trở việc học hỏi.",
+      "Một lời đáp dịu dàng có thể mở cánh cửa trái tim.",
+      "Hãy xây cầu ở nơi người khác dựng tường."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -4918,7 +5302,19 @@ window.SL_WISDOM_DATA = {
       "Kabla ya kulala, tafakari matendo yako ya siku hiyo.",
       "Kuwa na kiasi katika kula, kunywa na kufanya mazoezi.",
       "Maisha ni kama kuendesha baiskeli: usawa unahitaji mwendo.",
-      "Usipoteze kamwe hamu ya kuuliza maswali."
+      "Usipoteze kamwe hamu ya kuuliza maswali.",
+      "Hekima huanza kwa swali la dhati.",
+      "Akili tulivu huona zaidi ya hasira.",
+      "Usichanganye kupewa kipaumbele na kuheshimiwa.",
+      "Ukweli hauhitaji makofi.",
+      "Kosa ni somo, si hukumu.",
+      "Matendo madogo ya ujasiri hujenga tabia.",
+      "Dhamiri tulivu ni thawabu yenye thamani.",
+      "Tumia muda wako kwa mambo yenye maana.",
+      "Urafiki wa kweli una nafasi ya uaminifu.",
+      "Usiruhusu kiburi kikuzuie kujifunza.",
+      "Jibu la upole linaweza kufungua moyo uliofungwa.",
+      "Jenga madaraja pale wengine wanapojenga kuta."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -5062,7 +5458,19 @@ window.SL_WISDOM_DATA = {
       "پیش از خواب، دربارهٔ کارهای روز خود تأمل کن.",
       "در خوردن، آشامیدن و ورزش اعتدال را رعایت کن.",
       "زندگی مانند دوچرخه‌سواری است: تعادل به حرکت نیاز دارد.",
-      "هرگز میل به پرسیدن سؤال را از دست نده."
+      "هرگز میل به پرسیدن سؤال را از دست نده.",
+      "خرد با پرسشی صادقانه آغاز می‌شود.",
+      "ذهن آرام فراتر از خشم را می‌بیند.",
+      "توجه را با احترام اشتباه نگیر.",
+      "حقیقت به تشویق نیاز ندارد.",
+      "اشتباه یک درس است، نه حکم محکومیت.",
+      "کارهای کوچک شجاعانه شخصیت را می‌سازند.",
+      "وجدان آسوده پاداشی گران‌بهاست.",
+      "وقتت را صرف کارهای معنادار کن.",
+      "در دوستی واقعی برای صداقت جا هست.",
+      "هرگز نگذار غرور مانع یادگیری‌ات شود.",
+      "پاسخی ملایم می‌تواند دلی بسته را بگشاید.",
+      "آنجا که دیگران دیوار می‌سازند، پل بساز."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -5206,7 +5614,19 @@ window.SL_WISDOM_DATA = {
       "سونے سے پہلے دن بھر کے اپنے اعمال پر غور کرو۔",
       "کھانے، پینے اور ورزش میں اعتدال اختیار کرو۔",
       "زندگی سائیکل چلانے جیسی ہے: توازن کے لیے حرکت ضروری ہے۔",
-      "سوال پوچھنے کی خواہش کبھی نہ کھونا۔"
+      "سوال پوچھنے کی خواہش کبھی نہ کھونا۔",
+      "دانائی ایک مخلصانہ سوال سے شروع ہوتی ہے۔",
+      "پرسکون ذہن غصے سے آگے دیکھتا ہے۔",
+      "توجہ کو احترام نہ سمجھو۔",
+      "سچائی کو تالیوں کی ضرورت نہیں۔",
+      "غلطی ایک سبق ہے، فیصلہ نہیں۔",
+      "جرأت کے چھوٹے چھوٹے کام کردار بناتے ہیں۔",
+      "مطمئن ضمیر ایک قیمتی انعام ہے۔",
+      "اپنا وقت بامقصد کاموں میں صرف کرو۔",
+      "سچی دوستی میں صاف گوئی کی گنجائش ہوتی ہے۔",
+      "غرور کو کبھی سیکھنے میں رکاوٹ نہ بننے دو۔",
+      "نرم جواب بند دل کو کھول سکتا ہے۔",
+      "جہاں دوسرے دیواریں کھڑی کرتے ہیں، وہاں پل بناؤ۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -5350,7 +5770,19 @@ window.SL_WISDOM_DATA = {
       "ঘুমানোর আগে দিনের কাজগুলো নিয়ে ভাবো।",
       "খাওয়া, পান করা ও শরীরচর্চায় পরিমিতি বজায় রাখো।",
       "জীবন সাইকেল চালানোর মতো: ভারসাম্যের জন্য গতি প্রয়োজন।",
-      "প্রশ্ন করার ইচ্ছা কখনো হারিয়ো না।"
+      "প্রশ্ন করার ইচ্ছা কখনো হারিয়ো না।",
+      "প্রজ্ঞা শুরু হয় একটি আন্তরিক প্রশ্ন দিয়ে।",
+      "শান্ত মন রাগের ঊর্ধ্বে দেখতে পায়।",
+      "মনোযোগকে সম্মান ভেবে ভুল কোরো না।",
+      "সত্যের করতালির প্রয়োজন নেই।",
+      "ভুল একটি শিক্ষা, চূড়ান্ত রায় নয়।",
+      "সাহসের ছোট ছোট কাজ চরিত্র গড়ে তোলে।",
+      "শান্ত বিবেক একটি মূল্যবান পুরস্কার।",
+      "অর্থপূর্ণ কাজে সময় ব্যয় করো।",
+      "প্রকৃত বন্ধুত্বে অকপটতার জায়গা আছে।",
+      "অহংকারকে কখনো শেখার পথে বাধা হতে দিয়ো না।",
+      "কোমল উত্তর বন্ধ হৃদয় খুলে দিতে পারে।",
+      "অন্যরা যেখানে দেয়াল তোলে, সেখানে সেতু গড়ো।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -5494,7 +5926,19 @@ window.SL_WISDOM_DATA = {
       "ก่อนนอนจงทบทวนการกระทำของตนในวันนั้น",
       "จงรักษาความพอดีในการกิน ดื่ม และออกกำลังกาย",
       "ชีวิตเหมือนการขี่จักรยาน การทรงตัวต้องอาศัยการเคลื่อนไหว",
-      "อย่าสูญเสียความอยากตั้งคำถาม"
+      "อย่าสูญเสียความอยากตั้งคำถาม",
+      "ปัญญาเริ่มต้นจากคำถามที่จริงใจ",
+      "จิตใจที่สงบมองเห็นสิ่งที่อยู่เหนือความโกรธ",
+      "อย่าสับสนระหว่างความสนใจกับความเคารพ",
+      "ความจริงไม่ต้องการเสียงปรบมือ",
+      "ความผิดพลาดคือบทเรียน ไม่ใช่คำตัดสิน",
+      "การกระทำที่กล้าหาญเล็ก ๆ หล่อหลอมอุปนิสัย",
+      "มโนธรรมที่สงบคือรางวัลอันล้ำค่า",
+      "จงใช้เวลากับสิ่งที่มีความหมาย",
+      "มิตรภาพที่แท้จริงเปิดพื้นที่ให้ความจริงใจ",
+      "อย่าให้ความหยิ่งขัดขวางการเรียนรู้",
+      "คำตอบที่อ่อนโยนอาจเปิดหัวใจที่ปิดอยู่",
+      "จงสร้างสะพานในที่ที่คนอื่นสร้างกำแพง"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -5638,7 +6082,19 @@ window.SL_WISDOM_DATA = {
       "Sebelum tidur, renungkan perbuatanmu sepanjang hari.",
       "Amalkan kesederhanaan dalam makan, minum dan bersenam.",
       "Hidup seperti menunggang basikal: keseimbangan memerlukan gerakan.",
-      "Jangan sekali-kali hilang keinginan untuk bertanya."
+      "Jangan sekali-kali hilang keinginan untuk bertanya.",
+      "Kebijaksanaan bermula dengan soalan yang ikhlas.",
+      "Fikiran yang tenang melihat melampaui kemarahan.",
+      "Jangan kelirukan perhatian dengan rasa hormat.",
+      "Kebenaran tidak memerlukan tepukan.",
+      "Kesilapan ialah pengajaran, bukan hukuman muktamad.",
+      "Perbuatan berani yang kecil membentuk peribadi.",
+      "Hati nurani yang tenang ialah ganjaran berharga.",
+      "Luangkan masa untuk perkara yang bermakna.",
+      "Persahabatan sejati memberi ruang kepada kejujuran.",
+      "Jangan biarkan kesombongan menghalangmu belajar.",
+      "Jawapan yang lembut boleh membuka hati yang tertutup.",
+      "Bina jambatan di tempat orang lain membina tembok."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -5782,7 +6238,19 @@ window.SL_WISDOM_DATA = {
       "Bago matulog, pagnilayan ang iyong mga ginawa sa maghapon.",
       "Maging katamtaman sa pagkain, pag-inom at ehersisyo.",
       "Ang buhay ay parang pagbibisikleta: kailangan ang paggalaw upang mapanatili ang balanse.",
-      "Huwag kailanman mawala ang pagnanais na magtanong."
+      "Huwag kailanman mawala ang pagnanais na magtanong.",
+      "Ang karunungan ay nagsisimula sa isang tapat na tanong.",
+      "Ang mahinahong isip ay nakakakita nang higit sa galit.",
+      "Huwag ipagkamali ang atensyon sa paggalang.",
+      "Hindi kailangan ng katotohanan ang palakpakan.",
+      "Ang pagkakamali ay aral, hindi hatol.",
+      "Ang maliliit na gawa ng katapangan ay humuhubog sa pagkatao.",
+      "Ang payapang konsensya ay mahalagang gantimpala.",
+      "Ilaan ang oras mo sa mga bagay na may kabuluhan.",
+      "May puwang ang katapatan sa tunay na pagkakaibigan.",
+      "Huwag hayaang hadlangan ng pagmamataas ang iyong pagkatuto.",
+      "Maaaring buksan ng mahinahong sagot ang isang saradong puso.",
+      "Magtayo ng mga tulay kung saan nagtatayo ng mga pader ang iba."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -5926,7 +6394,19 @@ window.SL_WISDOM_DATA = {
       "Tenk over dagens handlinger før du sovner.",
       "Vis måtehold i mat, drikke og mosjon.",
       "Livet er som å sykle: balanse krever bevegelse.",
-      "Mist aldri lysten til å stille spørsmål."
+      "Mist aldri lysten til å stille spørsmål.",
+      "Visdom begynner med et ærlig spørsmål.",
+      "Et rolig sinn ser forbi sinnet.",
+      "Ikke forveksle oppmerksomhet med respekt.",
+      "Sannheten trenger ingen applaus.",
+      "En feil er en lærdom, ikke en dom.",
+      "Små modige handlinger former karakteren.",
+      "En rolig samvittighet er en dyrebar belønning.",
+      "Bruk tiden din på det som har mening.",
+      "Ekte vennskap gir rom for ærlighet.",
+      "La aldri stolthet hindre deg i å lære.",
+      "Et mildt svar kan åpne et lukket hjerte.",
+      "Bygg broer der andre reiser murer."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -6070,7 +6550,19 @@ window.SL_WISDOM_DATA = {
       "Tænk over dagens handlinger, før du sover.",
       "Vis mådehold med mad, drikke og motion.",
       "Livet er som at cykle: balance kræver bevægelse.",
-      "Mist aldrig lysten til at stille spørgsmål."
+      "Mist aldrig lysten til at stille spørgsmål.",
+      "Visdom begynder med et ærligt spørgsmål.",
+      "Et roligt sind ser ud over vreden.",
+      "Forveksl ikke opmærksomhed med respekt.",
+      "Sandheden behøver ingen klapsalver.",
+      "En fejl er en lære, ikke en dom.",
+      "Små modige handlinger former karakteren.",
+      "En rolig samvittighed er en kostbar belønning.",
+      "Brug din tid på det, der giver mening.",
+      "Ægte venskab giver plads til ærlighed.",
+      "Lad aldrig stolthed forhindre dig i at lære.",
+      "Et mildt svar kan åbne et lukket hjerte.",
+      "Byg broer, hvor andre rejser mure."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -6214,7 +6706,19 @@ window.SL_WISDOM_DATA = {
       "Pohdi päivän tekojasi ennen nukkumaanmenoa.",
       "Noudata kohtuutta syömisessä, juomisessa ja liikunnassa.",
       "Elämä on kuin pyöräilyä: tasapaino vaatii liikettä.",
-      "Älä koskaan menetä haluasi esittää kysymyksiä."
+      "Älä koskaan menetä haluasi esittää kysymyksiä.",
+      "Viisaus alkaa vilpittömästä kysymyksestä.",
+      "Rauhallinen mieli näkee vihan tuolle puolen.",
+      "Älä sekoita huomiota kunnioitukseen.",
+      "Totuus ei tarvitse suosionosoituksia.",
+      "Virhe on oppitunti, ei tuomio.",
+      "Pienet rohkeat teot muovaavat luonnetta.",
+      "Rauhallinen omatunto on kallisarvoinen palkinto.",
+      "Käytä aikasi siihen, millä on merkitystä.",
+      "Todellisessa ystävyydessä on tilaa rehellisyydelle.",
+      "Älä koskaan anna ylpeyden estää oppimista.",
+      "Lempeä vastaus voi avata suljetun sydämen.",
+      "Rakenna siltoja sinne, minne muut pystyttävät muureja."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -6358,7 +6862,19 @@ window.SL_WISDOM_DATA = {
       "Пре спавања размисли о поступцима протеклог дана.",
       "Буди умерен у јелу, пићу и физичком вежбању.",
       "Живот је попут вожње бицикла: равнотежа захтева кретање.",
-      "Никада не губи жељу да постављаш питања."
+      "Никада не губи жељу да постављаш питања.",
+      "Мудрост почиње искреним питањем.",
+      "Миран ум види даље од беса.",
+      "Не мешај пажњу с поштовањем.",
+      "Истини није потребан аплауз.",
+      "Грешка је лекција, а не пресуда.",
+      "Мала дела храбрости обликују карактер.",
+      "Мирна савест је драгоцена награда.",
+      "Посвети време ономе што има смисла.",
+      "У правом пријатељству има места за искреност.",
+      "Не дозволи поносу да те спречи да учиш.",
+      "Благ одговор може отворити затворено срце.",
+      "Гради мостове тамо где други подижу зидове."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -6502,7 +7018,19 @@ window.SL_WISDOM_DATA = {
       "Before sleeping, reflect on the deeds of your day.",
       "Practice moderation in food, drink, and exercise.",
       "Life is like cycling: balance requires movement.",
-      "Never lose the desire to ask questions."
+      "Never lose the desire to ask questions.",
+      "Wisdom begins with an honest question.",
+      "A calm mind sees beyond anger.",
+      "Do not confuse attention with respect.",
+      "The truth does not need applause.",
+      "A mistake is a lesson, not a verdict.",
+      "Small acts of courage build character.",
+      "A quiet conscience is a precious reward.",
+      "Spend your time where it has meaning.",
+      "True friendship leaves room for honesty.",
+      "Never let pride stand in the way of learning.",
+      "A gentle answer can open a closed heart.",
+      "Build bridges where others build walls."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -6646,7 +7174,19 @@ window.SL_WISDOM_DATA = {
       "Перед сном осмисли вчинки прожитого дня.",
       "Дотримуйся помірності в їжі, питті та фізичних вправах.",
       "Життя подібне до їзди на велосипеді: для рівноваги потрібен рух.",
-      "Ніколи не втрачай бажання ставити запитання."
+      "Ніколи не втрачай бажання ставити запитання.",
+      "Мудрість починається з чесного запитання.",
+      "Спокійний розум бачить далі за гнів.",
+      "Не плутай увагу з повагою.",
+      "Істина не потребує оплесків.",
+      "Помилка — це урок, а не вирок.",
+      "Маленькі прояви сміливості формують характер.",
+      "Спокійне сумління — дорогоцінна нагорода.",
+      "Присвячуй час тому, що має сенс.",
+      "У справжній дружбі є місце для чесності.",
+      "Не дозволяй гордості заважати навчанню.",
+      "Лагідна відповідь може відкрити закрите серце.",
+      "Будуй мости там, де інші зводять стіни."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -6790,7 +7330,19 @@ window.SL_WISDOM_DATA = {
       "Перед сном осмысли поступки прожитого дня.",
       "Соблюдай умеренность в еде, питье и физических упражнениях.",
       "Жизнь подобна езде на велосипеде: для равновесия нужно движение.",
-      "Никогда не теряй желания задавать вопросы."
+      "Никогда не теряй желания задавать вопросы.",
+      "Мудрость начинается с честного вопроса.",
+      "Спокойный разум видит дальше гнева.",
+      "Не путай внимание с уважением.",
+      "Истина не нуждается в аплодисментах.",
+      "Ошибка — это урок, а не приговор.",
+      "Маленькие проявления смелости формируют характер.",
+      "Спокойная совесть — драгоценная награда.",
+      "Посвящай время тому, что имеет смысл.",
+      "В настоящей дружбе есть место для честности.",
+      "Не позволяй гордости мешать учиться.",
+      "Мягкий ответ может открыть закрытое сердце.",
+      "Строй мосты там, где другие возводят стены."
     ]
   }
 };
