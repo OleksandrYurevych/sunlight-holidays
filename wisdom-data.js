@@ -1363,6 +1363,36 @@ window.SL_WISDOM_DATA = {
       "original": "Build habits that make progress easier tomorrow.",
       "kind": "reflection",
       "source": "James Clear · Atomic Habits"
+    },
+    {
+      "id": 197,
+      "lang": "en",
+      "original": "Be punctual and respect other people's time.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 198,
+      "lang": "en",
+      "original": "Finish what you start.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 199,
+      "lang": "en",
+      "original": "If you do not know, do not pretend to know.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 200,
+      "lang": "en",
+      "original": "Think before you speak; not every thought needs to be spoken.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 201,
+      "lang": "en",
+      "original": "Do not promise what you cannot deliver.",
+      "kind": "aphorism"
     }
   ],
   "translations": {
@@ -1562,7 +1592,12 @@ window.SL_WISDOM_DATA = {
       "Nie myl chwilowej porażki z ostatecznym niepowodzeniem.",
       "Naucz się odróżniać aktywa od zobowiązań.",
       "Rozwijaj umiejętności zwiększające twoje możliwości zarobkowe.",
-      "Buduj nawyki, które ułatwią jutrzejsze postępy."
+      "Buduj nawyki, które ułatwią jutrzejsze postępy.",
+      "Bądź punktualny i szanuj czas innych.",
+      "Doprowadzaj rozpoczęte sprawy do końca.",
+      "Jeśli nie wiesz, nie udawaj, że wiesz.",
+      "Myśl, zanim coś powiesz; nie każdą myśl trzeba wypowiadać.",
+      "Nie obiecuj tego, czego nie możesz spełnić."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -1760,7 +1795,12 @@ window.SL_WISDOM_DATA = {
       "Verwechsle eine vorübergehende Niederlage nicht mit endgültigem Scheitern.",
       "Lerne, Vermögenswerte von Verbindlichkeiten zu unterscheiden.",
       "Entwickle Fähigkeiten, die deine Verdienstmöglichkeiten verbessern.",
-      "Entwickle Gewohnheiten, die morgen Fortschritte erleichtern."
+      "Entwickle Gewohnheiten, die morgen Fortschritte erleichtern.",
+      "Sei pünktlich und respektiere die Zeit anderer.",
+      "Bringe zu Ende, was du beginnst.",
+      "Wenn du etwas nicht weißt, tu nicht so, als wüsstest du es.",
+      "Denke nach, bevor du sprichst; nicht jeder Gedanke muss ausgesprochen werden.",
+      "Versprich nichts, was du nicht halten kannst."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -1958,7 +1998,12 @@ window.SL_WISDOM_DATA = {
       "لا تخلط بين الهزيمة المؤقتة والفشل النهائي.",
       "تعلّم التمييز بين الأصول والالتزامات.",
       "طوّر مهارات تزيد قدرتك على الكسب.",
-      "ابنِ عادات تجعل التقدم غداً أسهل."
+      "ابنِ عادات تجعل التقدم غداً أسهل.",
+      "التزم بالمواعيد واحترم وقت الآخرين.",
+      "أتمم ما بدأت به.",
+      "إذا كنت لا تعلم فلا تتظاهر بالمعرفة.",
+      "فكر قبل أن تتكلم، فليس كل ما تفكر فيه يستحق أن يقال.",
+      "لا تعد بما لا تستطيع الوفاء به."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -2156,7 +2201,12 @@ window.SL_WISDOM_DATA = {
       "Ne confonds pas une défaite temporaire avec un échec définitif.",
       "Apprends à distinguer les actifs des dettes.",
       "Développe des compétences qui augmentent ta capacité à gagner de l’argent.",
-      "Cultive des habitudes qui faciliteront tes progrès demain."
+      "Cultive des habitudes qui faciliteront tes progrès demain.",
+      "Sois ponctuel et respecte le temps des autres.",
+      "Termine ce que tu commences.",
+      "Si tu ne sais pas, ne prétends pas savoir.",
+      "Réfléchis avant de parler ; toute pensée ne mérite pas d’être exprimée.",
+      "Ne promets pas ce que tu ne peux pas tenir."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -2354,7 +2404,12 @@ window.SL_WISDOM_DATA = {
       "No confundas una derrota temporal con un fracaso definitivo.",
       "Aprende a distinguir los activos de los pasivos.",
       "Desarrolla habilidades que aumenten tu capacidad de generar ingresos.",
-      "Cultiva hábitos que faciliten el progreso de mañana."
+      "Cultiva hábitos que faciliten el progreso de mañana.",
+      "Sé puntual y respeta el tiempo ajeno.",
+      "Termina lo que empiezas.",
+      "Si no sabes, no finjas saber.",
+      "Piensa antes de hablar; no es necesario expresar cada pensamiento.",
+      "No prometas lo que no puedas cumplir."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -2552,7 +2607,12 @@ window.SL_WISDOM_DATA = {
       "Non confondere una sconfitta temporanea con un fallimento definitivo.",
       "Impara a distinguere le attività dalle passività.",
       "Sviluppa competenze che aumentino la tua capacità di guadagnare.",
-      "Coltiva abitudini che rendano più facile progredire domani."
+      "Coltiva abitudini che rendano più facile progredire domani.",
+      "Sii puntuale e rispetta il tempo altrui.",
+      "Porta a termine ciò che inizi.",
+      "Se non sai, non fingere di sapere.",
+      "Pensa prima di parlare; non ogni pensiero va espresso.",
+      "Non promettere ciò che non puoi mantenere."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -2750,7 +2810,12 @@ window.SL_WISDOM_DATA = {
       "Não confundas uma derrota temporária com um fracasso definitivo.",
       "Aprende a distinguir ativos de passivos.",
       "Desenvolve competências que aumentem a tua capacidade de ganhar dinheiro.",
-      "Cultiva hábitos que facilitem o progresso de amanhã."
+      "Cultiva hábitos que facilitem o progresso de amanhã.",
+      "Sê pontual e respeita o tempo dos outros.",
+      "Termina o que começas.",
+      "Se não sabes, não finjas saber.",
+      "Pensa antes de falar; nem todo pensamento precisa ser expresso.",
+      "Não prometas o que não podes cumprir."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -2948,7 +3013,12 @@ window.SL_WISDOM_DATA = {
       "Nu confunda o înfrângere temporară cu un eșec definitiv.",
       "Învață să deosebești activele de datorii.",
       "Dezvoltă abilități care îți sporesc capacitatea de a câștiga bani.",
-      "Formează obiceiuri care vor facilita progresul de mâine."
+      "Formează obiceiuri care vor facilita progresul de mâine.",
+      "Fii punctual și respectă timpul celorlalți.",
+      "Du la bun sfârșit ceea ce începi.",
+      "Dacă nu știi, nu pretinde că știi.",
+      "Gândește înainte să vorbești; nu orice gând trebuie rostit.",
+      "Nu promite ceea ce nu poți îndeplini."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -3146,7 +3216,12 @@ window.SL_WISDOM_DATA = {
       "Ժամանակավոր պարտությունը մի շփոթիր վերջնական ձախողման հետ։",
       "Սովորիր տարբերել ակտիվները պարտավորություններից։",
       "Զարգացրու հմտություններ, որոնք մեծացնում են վաստակելու կարողությունդ։",
-      "Ձևավորիր սովորություններ, որոնք կհեշտացնեն վաղվա առաջընթացը։"
+      "Ձևավորիր սովորություններ, որոնք կհեշտացնեն վաղվա առաջընթացը։",
+      "Եղիր ճշտապահ և հարգիր ուրիշների ժամանակը։",
+      "Ավարտին հասցրու սկսածդ։",
+      "Եթե չգիտես, մի ձևացրու, թե գիտես։",
+      "Մտածիր խոսելուց առաջ․ ամեն միտք չէ, որ պետք է արտահայտել։",
+      "Մի խոստացիր այն, ինչ չես կարող կատարել։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -3344,7 +3419,12 @@ window.SL_WISDOM_DATA = {
       "დროებითი მარცხი საბოლოო წარუმატებლობაში არ აგერიოს.",
       "ისწავლე აქტივებისა და ვალდებულებების გარჩევა.",
       "განივითარე უნარები, რომლებიც შემოსავლის მიღების შესაძლებლობას ზრდის.",
-      "ჩამოაყალიბე ჩვევები, რომლებიც ხვალ წინსვლას გაგიადვილებს."
+      "ჩამოაყალიბე ჩვევები, რომლებიც ხვალ წინსვლას გაგიადვილებს.",
+      "იყავი პუნქტუალური და პატივი ეცი სხვების დროს.",
+      "დაწყებული საქმე ბოლომდე მიიყვანე.",
+      "თუ არ იცი, ნუ მოაჩვენებ თავს მცოდნედ.",
+      "დაფიქრდი, სანამ იტყვი; ყველა აზრის გამოთქმა საჭირო არ არის.",
+      "ნუ დაჰპირდები იმას, რასაც ვერ შეასრულებ."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -3542,7 +3622,12 @@ window.SL_WISDOM_DATA = {
       "Geçici yenilgiyi kalıcı başarısızlıkla karıştırma.",
       "Varlıklarla yükümlülükleri ayırt etmeyi öğren.",
       "Kazanç elde etme yeteneğini artıran beceriler geliştir.",
-      "Yarın ilerlemeyi kolaylaştıracak alışkanlıklar edin."
+      "Yarın ilerlemeyi kolaylaştıracak alışkanlıklar edin.",
+      "Dakik ol ve başkalarının zamanına saygı göster.",
+      "Başladığın işi bitir.",
+      "Bilmiyorsan biliyormuş gibi yapma.",
+      "Konuşmadan önce düşün; her düşünceyi dile getirmek gerekmez.",
+      "Tutamayacağın sözler verme."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -3740,7 +3825,12 @@ window.SL_WISDOM_DATA = {
       "Μη συγχέεις μια προσωρινή ήττα με μια οριστική αποτυχία.",
       "Μάθε να ξεχωρίζεις τα περιουσιακά στοιχεία από τις υποχρεώσεις.",
       "Ανάπτυξε δεξιότητες που αυξάνουν την ικανότητά σου να κερδίζεις χρήματα.",
-      "Καλλιέργησε συνήθειες που θα διευκολύνουν την αυριανή πρόοδο."
+      "Καλλιέργησε συνήθειες που θα διευκολύνουν την αυριανή πρόοδο.",
+      "Να είσαι συνεπής στην ώρα σου και να σέβεσαι τον χρόνο των άλλων.",
+      "Ολοκλήρωνε ό,τι αρχίζεις.",
+      "Αν δεν ξέρεις, μην προσποιείσαι ότι ξέρεις.",
+      "Σκέψου πριν μιλήσεις· δεν χρειάζεται να εκφράζεις κάθε σκέψη.",
+      "Μην υπόσχεσαι όσα δεν μπορείς να τηρήσεις."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -3938,7 +4028,12 @@ window.SL_WISDOM_DATA = {
       "Verwar een tijdelijke nederlaag niet met definitief falen.",
       "Leer activa van verplichtingen te onderscheiden.",
       "Ontwikkel vaardigheden die je verdienvermogen vergroten.",
-      "Ontwikkel gewoonten die morgen vooruitgang makkelijker maken."
+      "Ontwikkel gewoonten die morgen vooruitgang makkelijker maken.",
+      "Wees op tijd en respecteer de tijd van anderen.",
+      "Maak af waaraan je begint.",
+      "Als je iets niet weet, doe dan niet alsof.",
+      "Denk na voordat je spreekt; niet elke gedachte hoeft uitgesproken te worden.",
+      "Beloof niets wat je niet kunt waarmaken."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -4136,7 +4231,12 @@ window.SL_WISDOM_DATA = {
       "Nezaměňuj dočasnou porážku za konečný neúspěch.",
       "Nauč se rozlišovat aktiva a závazky.",
       "Rozvíjej dovednosti, které zvyšují tvou schopnost vydělávat.",
-      "Vytvářej návyky, které zítra usnadní pokrok."
+      "Vytvářej návyky, které zítra usnadní pokrok.",
+      "Buď dochvilný a respektuj čas druhých.",
+      "Dokonči, co začneš.",
+      "Když nevíš, nepředstírej, že víš.",
+      "Přemýšlej, než promluvíš; ne každou myšlenku je třeba vyslovit.",
+      "Neslibuj, co nemůžeš splnit."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -4334,7 +4434,12 @@ window.SL_WISDOM_DATA = {
       "Nezamieňaj dočasnú porážku za konečný neúspech.",
       "Nauč sa rozlišovať aktíva a záväzky.",
       "Rozvíjaj zručnosti, ktoré zvyšujú tvoju schopnosť zarábať.",
-      "Vytváraj návyky, ktoré zajtra uľahčia pokrok."
+      "Vytváraj návyky, ktoré zajtra uľahčia pokrok.",
+      "Buď dochvíľny a rešpektuj čas druhých.",
+      "Dokonči, čo začneš.",
+      "Ak nevieš, nepredstieraj, že vieš.",
+      "Premýšľaj, než prehovoríš; nie každú myšlienku treba vysloviť.",
+      "Nesľubuj, čo nemôžeš splniť."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -4532,7 +4637,12 @@ window.SL_WISDOM_DATA = {
       "Ne téveszd össze az átmeneti vereséget a végleges kudarccal.",
       "Tanuld meg megkülönböztetni az eszközöket a kötelezettségektől.",
       "Fejlessz olyan készségeket, amelyek növelik a keresőképességedet.",
-      "Alakíts ki olyan szokásokat, amelyek holnap megkönnyítik a haladást."
+      "Alakíts ki olyan szokásokat, amelyek holnap megkönnyítik a haladást.",
+      "Légy pontos, és tiszteld mások idejét.",
+      "Fejezd be, amit elkezdtél.",
+      "Ha nem tudod, ne tégy úgy, mintha tudnád.",
+      "Gondolkodj, mielőtt beszélsz; nem kell minden gondolatot kimondani.",
+      "Ne ígérj olyat, amit nem tudsz teljesíteni."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -4730,7 +4840,12 @@ window.SL_WISDOM_DATA = {
       "Förväxla inte ett tillfälligt nederlag med ett slutgiltigt misslyckande.",
       "Lär dig skilja tillgångar från skulder.",
       "Utveckla färdigheter som ökar din förmåga att tjäna pengar.",
-      "Bygg vanor som gör morgondagens framsteg lättare."
+      "Bygg vanor som gör morgondagens framsteg lättare.",
+      "Var punktlig och respektera andras tid.",
+      "Slutför det du påbörjar.",
+      "Om du inte vet, låtsas inte att du vet.",
+      "Tänk innan du talar; varje tanke behöver inte uttalas.",
+      "Lova inte sådant du inte kan hålla."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -4928,7 +5043,12 @@ window.SL_WISDOM_DATA = {
       "Не бъркай временното поражение с окончателния провал.",
       "Научи се да различаваш активите от задълженията.",
       "Развивай умения, които увеличават способността ти да печелиш.",
-      "Изграждай навици, които утре ще улеснят напредъка."
+      "Изграждай навици, които утре ще улеснят напредъка.",
+      "Бъди точен и уважавай времето на другите.",
+      "Довършвай започнатото.",
+      "Ако не знаеш, не се преструвай, че знаеш.",
+      "Мисли, преди да говориш; не всяка мисъл трябва да бъде изречена.",
+      "Не обещавай нещо, което не можеш да изпълниш."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -5126,7 +5246,12 @@ window.SL_WISDOM_DATA = {
       "Müvəqqəti məğlubiyyəti son uğursuzluqla qarışdırma.",
       "Aktivləri öhdəliklərdən fərqləndirməyi öyrən.",
       "Qazanc əldə etmək bacarığını artıran vərdiş və bacarıqları inkişaf etdir.",
-      "Sabah irəliləyişi asanlaşdıran vərdişlər formalaşdır."
+      "Sabah irəliləyişi asanlaşdıran vərdişlər formalaşdır.",
+      "Vaxtında gəl və başqalarının vaxtına hörmət et.",
+      "Başladığın işi sona çatdır.",
+      "Bilmirsənsə, bilirmiş kimi davranma.",
+      "Danışmazdan əvvəl düşün; hər fikri söyləmək lazım deyil.",
+      "Yerinə yetirə bilməyəcəyin vədi vermə."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -5324,7 +5449,12 @@ window.SL_WISDOM_DATA = {
       "不要把暂时的挫折当作永久的失败。",
       "学会区分资产和负债。",
       "培养能提高赚钱能力的技能。",
-      "养成让明天更容易进步的习惯。"
+      "养成让明天更容易进步的习惯。",
+      "守时，尊重他人的时间。",
+      "有始有终。",
+      "不知道就不要装懂。",
+      "三思而后言，并非每个想法都需要说出来。",
+      "不要许下无法兑现的承诺。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -5522,7 +5652,12 @@ window.SL_WISDOM_DATA = {
       "一時的な敗北を決定的な失敗と混同してはいけない。",
       "資産と負債を区別できるようになろう。",
       "収入を得る力を高める技能を磨こう。",
-      "明日の進歩を容易にする習慣を身につけよう。"
+      "明日の進歩を容易にする習慣を身につけよう。",
+      "時間を守り、他人の時間を尊重しよう。",
+      "始めたことは最後までやり遂げよう。",
+      "知らないことを知っているふりをしない。",
+      "話す前に考えよう。すべての考えを口にする必要はない。",
+      "守れない約束はしない。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -5720,7 +5855,12 @@ window.SL_WISDOM_DATA = {
       "일시적인 패배를 영원한 실패로 착각하지 마라.",
       "자산과 부채를 구별하는 법을 배워라.",
       "수입을 얻는 능력을 높여 주는 기술을 개발하라.",
-      "내일의 발전을 더 쉽게 만드는 습관을 길러라."
+      "내일의 발전을 더 쉽게 만드는 습관을 길러라.",
+      "시간을 지키고 다른 사람의 시간을 존중하라.",
+      "시작한 일은 끝까지 마쳐라.",
+      "모르면 아는 척하지 마라.",
+      "말하기 전에 생각하라. 모든 생각을 말할 필요는 없다.",
+      "지킬 수 없는 약속은 하지 마라."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -5918,7 +6058,12 @@ window.SL_WISDOM_DATA = {
       "אל תבלבל בין מפלה זמנית לכישלון סופי.",
       "למד להבחין בין נכסים להתחייבויות.",
       "פתח מיומנויות שמגדילות את יכולת ההשתכרות שלך.",
-      "בנה הרגלים שיקלו על ההתקדמות מחר."
+      "בנה הרגלים שיקלו על ההתקדמות מחר.",
+      "הקפד להגיע בזמן וכבד את זמנם של אחרים.",
+      "סיים את מה שהתחלת.",
+      "אם אינך יודע, אל תעמיד פנים שאתה יודע.",
+      "חשוב לפני שתדבר; לא כל מחשבה חייבת להיאמר.",
+      "אל תבטיח דבר שאינך יכול לקיים."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -6116,7 +6261,12 @@ window.SL_WISDOM_DATA = {
       "अस्थायी हार को स्थायी असफलता मत समझो।",
       "संपत्तियों और देनदारियों में अंतर करना सीखो।",
       "ऐसे कौशल विकसित करो जो कमाने की क्षमता बढ़ाएँ।",
-      "ऐसी आदतें बनाओ जो कल की प्रगति आसान करें।"
+      "ऐसी आदतें बनाओ जो कल की प्रगति आसान करें।",
+      "समय का पाबंद रहो और दूसरों के समय का सम्मान करो।",
+      "जो शुरू करो उसे पूरा करो।",
+      "यदि नहीं जानते तो जानने का दिखावा मत करो।",
+      "बोलने से पहले सोचो; हर विचार कहना जरूरी नहीं है।",
+      "ऐसा वादा मत करो जिसे पूरा न कर सको।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -6314,7 +6464,12 @@ window.SL_WISDOM_DATA = {
       "Jangan samakan kekalahan sementara dengan kegagalan permanen.",
       "Belajarlah membedakan aset dan kewajiban.",
       "Kembangkan keterampilan yang meningkatkan kemampuanmu memperoleh penghasilan.",
-      "Bangun kebiasaan yang memudahkan kemajuan esok hari."
+      "Bangun kebiasaan yang memudahkan kemajuan esok hari.",
+      "Tepati waktu dan hormati waktu orang lain.",
+      "Selesaikan apa yang kamu mulai.",
+      "Jika tidak tahu, jangan berpura-pura tahu.",
+      "Berpikirlah sebelum berbicara; tidak semua pikiran perlu diucapkan.",
+      "Jangan menjanjikan sesuatu yang tidak dapat kamu tepati."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -6512,7 +6667,12 @@ window.SL_WISDOM_DATA = {
       "Đừng nhầm thất bại tạm thời với thất bại vĩnh viễn.",
       "Học cách phân biệt tài sản và nợ phải trả.",
       "Phát triển kỹ năng giúp nâng cao khả năng kiếm tiền.",
-      "Xây dựng thói quen giúp ngày mai tiến bộ dễ dàng hơn."
+      "Xây dựng thói quen giúp ngày mai tiến bộ dễ dàng hơn.",
+      "Hãy đúng giờ và tôn trọng thời gian của người khác.",
+      "Hãy hoàn thành việc đã bắt đầu.",
+      "Nếu không biết, đừng giả vờ biết.",
+      "Hãy suy nghĩ trước khi nói; không phải ý nghĩ nào cũng cần nói ra.",
+      "Đừng hứa điều mình không thể thực hiện."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -6710,7 +6870,12 @@ window.SL_WISDOM_DATA = {
       "Usichanganye kushindwa kwa muda na kushindwa kabisa.",
       "Jifunze kutofautisha mali na madeni.",
       "Kuza ujuzi unaoongeza uwezo wako wa kupata kipato.",
-      "Jenga mazoea yatakayorahisisha maendeleo ya kesho."
+      "Jenga mazoea yatakayorahisisha maendeleo ya kesho.",
+      "Heshimu muda wa wengine na ufike kwa wakati.",
+      "Maliza ulichoanza.",
+      "Usipojua, usijifanye unajua.",
+      "Fikiri kabla ya kusema; si kila wazo linapaswa kutamkwa.",
+      "Usiahidi jambo usiloweza kutimiza."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -6908,7 +7073,12 @@ window.SL_WISDOM_DATA = {
       "شکست موقت را با ناکامی همیشگی اشتباه نگیر.",
       "تمایز میان دارایی‌ها و بدهی‌ها را بیاموز.",
       "مهارت‌هایی پرورش بده که توان درآمدزایی‌ات را افزایش دهند.",
-      "عادت‌هایی بساز که پیشرفت فردا را آسان‌تر کنند."
+      "عادت‌هایی بساز که پیشرفت فردا را آسان‌تر کنند.",
+      "وقت‌شناس باش و به وقت دیگران احترام بگذار.",
+      "کاری را که آغاز کرده‌ای به پایان برسان.",
+      "اگر نمی‌دانی، وانمود نکن که می‌دانی.",
+      "پیش از سخن گفتن فکر کن؛ لازم نیست هر فکری را بیان کنی.",
+      "چیزی را که نمی‌توانی انجام دهی وعده نده."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -7106,7 +7276,12 @@ window.SL_WISDOM_DATA = {
       "عارضی شکست کو مستقل ناکامی نہ سمجھو۔",
       "اثاثوں اور واجبات میں فرق کرنا سیکھو۔",
       "ایسی مہارتیں پیدا کرو جو کمانے کی صلاحیت بڑھائیں۔",
-      "ایسی عادتیں بناؤ جو کل کی ترقی آسان کریں۔"
+      "ایسی عادتیں بناؤ جو کل کی ترقی آسان کریں۔",
+      "وقت کی پابندی کرو اور دوسروں کے وقت کا احترام کرو۔",
+      "جو شروع کرو اسے مکمل کرو۔",
+      "اگر نہیں جانتے تو جاننے کا دکھاوا نہ کرو۔",
+      "بولنے سے پہلے سوچو؛ ہر خیال بیان کرنا ضروری نہیں۔",
+      "ایسا وعدہ نہ کرو جو پورا نہ کر سکو۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -7304,7 +7479,12 @@ window.SL_WISDOM_DATA = {
       "সাময়িক পরাজয়কে চূড়ান্ত ব্যর্থতা ভেবো না।",
       "সম্পদ ও দায়ের পার্থক্য শিখে নাও।",
       "এমন দক্ষতা গড়ে তোলো যা আয়ের ক্ষমতা বাড়ায়।",
-      "এমন অভ্যাস গড়ে তোলো যা আগামীকালের অগ্রগতি সহজ করে।"
+      "এমন অভ্যাস গড়ে তোলো যা আগামীকালের অগ্রগতি সহজ করে।",
+      "সময়নিষ্ঠ হও এবং অন্যের সময়কে সম্মান করো।",
+      "যা শুরু করো তা শেষ করো।",
+      "না জানলে জানার ভান করো না।",
+      "বলার আগে ভাবো; সব চিন্তা প্রকাশ করার প্রয়োজন নেই।",
+      "যা রাখতে পারবে না এমন প্রতিশ্রুতি দিও না।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -7502,7 +7682,12 @@ window.SL_WISDOM_DATA = {
       "อย่าสับสนระหว่างความพ่ายแพ้ชั่วคราวกับความล้มเหลวถาวร",
       "เรียนรู้ที่จะแยกแยะสินทรัพย์ออกจากหนี้สิน",
       "พัฒนาทักษะที่เพิ่มความสามารถในการหารายได้",
-      "สร้างนิสัยที่ทำให้ความก้าวหน้าในวันพรุ่งนี้ง่ายขึ้น"
+      "สร้างนิสัยที่ทำให้ความก้าวหน้าในวันพรุ่งนี้ง่ายขึ้น",
+      "จงตรงต่อเวลาและเคารพเวลาของผู้อื่น",
+      "ทำสิ่งที่เริ่มไว้ให้เสร็จ",
+      "ถ้าไม่รู้ก็อย่าแสร้งทำเป็นรู้",
+      "คิดก่อนพูด ไม่จำเป็นต้องพูดทุกสิ่งที่คิด",
+      "อย่าสัญญาในสิ่งที่ทำไม่ได้"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -7700,7 +7885,12 @@ window.SL_WISDOM_DATA = {
       "Jangan kelirukan kekalahan sementara dengan kegagalan kekal.",
       "Belajar membezakan aset daripada liabiliti.",
       "Kembangkan kemahiran yang meningkatkan keupayaan menjana pendapatan.",
-      "Bina tabiat yang memudahkan kemajuan pada hari esok."
+      "Bina tabiat yang memudahkan kemajuan pada hari esok.",
+      "Tepati masa dan hormati masa orang lain.",
+      "Selesaikan apa yang kamu mulakan.",
+      "Jika tidak tahu, jangan berpura-pura tahu.",
+      "Fikir sebelum bercakap; tidak semua fikiran perlu diluahkan.",
+      "Jangan berjanji sesuatu yang tidak mampu ditunaikan."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -7898,7 +8088,12 @@ window.SL_WISDOM_DATA = {
       "Huwag ipagkamali ang pansamantalang pagkatalo sa permanenteng kabiguan.",
       "Matutong makilala ang pagkakaiba ng mga ari-arian at pananagutan.",
       "Paunlarin ang mga kasanayang nagpapataas ng kakayahan mong kumita.",
-      "Bumuo ng mga kaugaliang magpapadali sa pag-unlad bukas."
+      "Bumuo ng mga kaugaliang magpapadali sa pag-unlad bukas.",
+      "Dumating sa oras at igalang ang oras ng iba.",
+      "Tapusin ang iyong sinimulan.",
+      "Kung hindi mo alam, huwag magkunwaring alam mo.",
+      "Mag-isip bago magsalita; hindi kailangang sabihin ang bawat iniisip.",
+      "Huwag mangako ng hindi mo kayang tuparin."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -8096,7 +8291,12 @@ window.SL_WISDOM_DATA = {
       "Ikke forveksle et midlertidig nederlag med et endelig nederlag.",
       "Lær å skille eiendeler fra forpliktelser.",
       "Utvikle ferdigheter som øker evnen din til å tjene penger.",
-      "Bygg vaner som gjør morgendagens fremgang enklere."
+      "Bygg vaner som gjør morgendagens fremgang enklere.",
+      "Vær presis og respekter andres tid.",
+      "Fullfør det du begynner på.",
+      "Hvis du ikke vet, ikke lat som om du vet.",
+      "Tenk før du snakker; ikke alle tanker trenger å sies høyt.",
+      "Ikke lov noe du ikke kan holde."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -8294,7 +8494,12 @@ window.SL_WISDOM_DATA = {
       "Forveksl ikke et midlertidigt nederlag med en endelig fiasko.",
       "Lær at skelne aktiver fra forpligtelser.",
       "Udvikl færdigheder, der øger din evne til at tjene penge.",
-      "Opbyg vaner, der gør morgendagens fremskridt lettere."
+      "Opbyg vaner, der gør morgendagens fremskridt lettere.",
+      "Vær punktlig og respekter andres tid.",
+      "Gør det færdigt, du begynder på.",
+      "Hvis du ikke ved det, så lad ikke som om du ved det.",
+      "Tænk før du taler; ikke alle tanker behøver at blive sagt højt.",
+      "Lov ikke noget, du ikke kan holde."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -8492,7 +8697,12 @@ window.SL_WISDOM_DATA = {
       "Älä sekoita tilapäistä tappiota lopulliseen epäonnistumiseen.",
       "Opi erottamaan varat veloista.",
       "Kehitä taitoja, jotka parantavat ansaintakykyäsi.",
-      "Rakenna tapoja, jotka helpottavat huomista edistymistä."
+      "Rakenna tapoja, jotka helpottavat huomista edistymistä.",
+      "Ole täsmällinen ja kunnioita muiden aikaa.",
+      "Vie aloittamasi asiat loppuun.",
+      "Jos et tiedä, älä teeskentele tietäväsi.",
+      "Ajattele ennen kuin puhut; jokaista ajatusta ei tarvitse sanoa ääneen.",
+      "Älä lupaa sellaista, mitä et voi pitää."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -8690,7 +8900,12 @@ window.SL_WISDOM_DATA = {
       "Не мешај привремени пораз са коначним неуспехом.",
       "Научи да разликујеш имовину од обавеза.",
       "Развијај вештине које повећавају твоју способност зарађивања.",
-      "Стварај навике које ће сутра олакшати напредак."
+      "Стварај навике које ће сутра олакшати напредак.",
+      "Буди тачан и поштуј туђе време.",
+      "Доврши оно што започнеш.",
+      "Ако не знаш, не претварај се да знаш.",
+      "Размисли пре него што проговориш; не мораш изрећи сваку мисао.",
+      "Не обећавај оно што не можеш испунити."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -8888,7 +9103,12 @@ window.SL_WISDOM_DATA = {
       "Do not mistake temporary defeat for permanent failure.",
       "Learn to distinguish assets from liabilities.",
       "Develop skills that increase your ability to earn.",
-      "Build habits that make progress easier tomorrow."
+      "Build habits that make progress easier tomorrow.",
+      "Be punctual and respect other people's time.",
+      "Finish what you start.",
+      "If you do not know, do not pretend to know.",
+      "Think before you speak; not every thought needs to be spoken.",
+      "Do not promise what you cannot deliver."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -9086,7 +9306,12 @@ window.SL_WISDOM_DATA = {
       "Не плутай тимчасову поразку з остаточною невдачею.",
       "Навчися розрізняти активи й зобов’язання.",
       "Розвивай навички, що підвищують твою здатність заробляти.",
-      "Формуй звички, які полегшать завтрашній поступ."
+      "Формуй звички, які полегшать завтрашній поступ.",
+      "Будь пунктуальним і поважай чужий час.",
+      "Доводь розпочате до кінця.",
+      "Якщо не знаєш, не вдавай, що знаєш.",
+      "Думай, перш ніж говорити; не кожну думку треба озвучувати.",
+      "Не обіцяй того, чого не можеш виконати."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -9284,7 +9509,12 @@ window.SL_WISDOM_DATA = {
       "Не путай временное поражение с окончательной неудачей.",
       "Научись различать активы и обязательства.",
       "Развивай навыки, повышающие твою способность зарабатывать.",
-      "Формируй привычки, которые облегчат завтрашний прогресс."
+      "Формируй привычки, которые облегчат завтрашний прогресс.",
+      "Будь пунктуален и уважай чужое время.",
+      "Доводи начатое до конца.",
+      "Не знаешь — не притворяйся, что знаешь.",
+      "Думай, что говоришь, но не всегда говори то, что думаешь.",
+      "Не обещай того, чего не можешь выполнить."
     ]
   }
 };
