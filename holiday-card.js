@@ -73,8 +73,15 @@ function draw(translatedName){
  drawText(ctx,recipient.value.trim(),779,98,565,57,18,'700','#fff0fc',{x:cx,...violet});
  }
  drawText(ctx,body,887,149,565,30,14,'500','#fff3df',{x:cx,serif:true,outline:true});
- // Sender stays below the coins, left of the QR, with no background panel.
- if(sender.value.trim()){const signX=700,signWidth=440;drawText(ctx,labels[8]||labels[2],1528,31,signWidth,25,12,'600','#ffe6ae',{x:signX,serif:true,outline:true,outlineWidth:4});drawText(ctx,sender.value.trim(),1560,68,signWidth,37,10,'700','#fff5db',{x:signX,serif:true,outline:true,outlineWidth:5})}
+ // Dedicated sender area below the coins, separated from QR and footer. No background panel.
+ if(sender.value.trim()){
+  const signX=765,signWidth=300;
+  ctx.save();ctx.beginPath();ctx.rect(600,1541,330,87);ctx.clip();
+  try{
+   drawText(ctx,labels[8]||labels[2],1543,25,signWidth,22,10,'600','#ffe6ae',{x:signX,serif:true,outline:true,outlineWidth:3});
+   drawText(ctx,sender.value.trim(),1570,55,signWidth,32,8,'700','#fff5db',{x:signX,serif:true,outline:true,outlineWidth:4});
+  }finally{ctx.restore()}
+ }
  // QR has its own four-module quiet zone. Keep it in the open space above the corner flowers.
  drawQR(ctx,945,1325);
  drawText(ctx,'Light of the Sun Holidays',1630,28,630,20,15,'500','#ffdf91',{x:580,serif:true});
