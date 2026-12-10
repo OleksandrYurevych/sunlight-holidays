@@ -879,6 +879,78 @@ window.SL_WISDOM_DATA = {
         "ru": "Шутова-Чуприна Варвара Ивановна · Участница Второй мировой войны"
       },
       "attributionNote": "Traditional proverb; credited as shared by the named person according to information supplied by the project founder. Biographical details not independently verified."
+    },
+    {
+      "id": 125,
+      "lang": "en",
+      "original": "Love grows when it is shared.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 126,
+      "lang": "en",
+      "original": "Kindness needs no audience.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 127,
+      "lang": "en",
+      "original": "Gratitude turns ordinary days into gifts.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 128,
+      "lang": "en",
+      "original": "Peace begins with a gentle word.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 129,
+      "lang": "en",
+      "original": "Hope gives us courage to begin again.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 130,
+      "lang": "en",
+      "original": "Forgiveness frees the heart from bitterness.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 131,
+      "lang": "en",
+      "original": "Dignity is not measured by wealth.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 132,
+      "lang": "en",
+      "original": "A generous heart makes room for others.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 133,
+      "lang": "en",
+      "original": "Listen before you answer.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 134,
+      "lang": "en",
+      "original": "A promise is a responsibility.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 135,
+      "lang": "en",
+      "original": "Care for the earth as your home.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 136,
+      "lang": "en",
+      "original": "Let your success benefit others.",
+      "kind": "aphorism"
     }
   ],
   "translations": {
@@ -1006,7 +1078,19 @@ window.SL_WISDOM_DATA = {
       "Pracuj dla drużyny, nie tylko dla siebie.",
       "Nieudana próba jest lepsza niż rezygnacja z prób.",
       "Nawet na najwyższym poziomie zawsze można się czegoś nauczyć.",
-      "Łagodne cielę ssie mleko od dwóch matek."
+      "Łagodne cielę ssie mleko od dwóch matek.",
+      "Miłość rośnie, gdy się nią dzielimy.",
+      "Dobroć nie potrzebuje publiczności.",
+      "Wdzięczność zamienia zwykłe dni w dary.",
+      "Pokój zaczyna się od łagodnego słowa.",
+      "Nadzieja daje nam odwagę, by zacząć od nowa.",
+      "Przebaczenie uwalnia serce od goryczy.",
+      "Godności nie mierzy się bogactwem.",
+      "W szczodrym sercu jest miejsce dla innych.",
+      "Wysłuchaj, zanim odpowiesz.",
+      "Obietnica to odpowiedzialność.",
+      "Dbaj o Ziemię jak o własny dom.",
+      "Niech twój sukces służy innym."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -1132,7 +1216,19 @@ window.SL_WISDOM_DATA = {
       "Arbeite für das Team, nicht nur für dich selbst.",
       "Ein gescheiterter Versuch ist besser, als es gar nicht zu versuchen.",
       "Selbst auf höchstem Niveau gibt es noch etwas zu lernen.",
-      "Ein sanftes Kalb bekommt Milch von zwei Müttern."
+      "Ein sanftes Kalb bekommt Milch von zwei Müttern.",
+      "Liebe wächst, wenn man sie teilt.",
+      "Güte braucht kein Publikum.",
+      "Dankbarkeit verwandelt gewöhnliche Tage in Geschenke.",
+      "Frieden beginnt mit einem sanften Wort.",
+      "Hoffnung gibt uns den Mut, neu anzufangen.",
+      "Vergebung befreit das Herz von Bitterkeit.",
+      "Würde misst sich nicht am Reichtum.",
+      "Ein großzügiges Herz hat Platz für andere.",
+      "Höre zu, bevor du antwortest.",
+      "Ein Versprechen ist eine Verantwortung.",
+      "Sorge für die Erde wie für dein Zuhause.",
+      "Lass deinen Erfolg anderen zugutekommen."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -1258,7 +1354,19 @@ window.SL_WISDOM_DATA = {
       "اعمل من أجل الفريق لا من أجل نفسك فقط.",
       "المحاولة الفاشلة أفضل من رفض المحاولة.",
       "حتى في أعلى المستويات يبقى هناك ما يمكن تعلمه.",
-      "العجل الوديع يرضع الحليب من أمّين."
+      "العجل الوديع يرضع الحليب من أمّين.",
+      "ينمو الحب عندما نتشاركه.",
+      "لا يحتاج اللطف إلى جمهور.",
+      "يحوّل الامتنان الأيام العادية إلى هدايا.",
+      "يبدأ السلام بكلمة لطيفة.",
+      "يمنحنا الأمل الشجاعة لنبدأ من جديد.",
+      "يحرر التسامح القلب من المرارة.",
+      "لا تُقاس الكرامة بالثروة.",
+      "في القلب السخي متسع للآخرين.",
+      "استمع قبل أن تجيب.",
+      "الوعد مسؤولية.",
+      "اعتنِ بالأرض كما تعتني ببيتك.",
+      "اجعل نجاحك ينفع الآخرين."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -1384,7 +1492,19 @@ window.SL_WISDOM_DATA = {
       "Travaille pour l’équipe, pas seulement pour toi.",
       "Une tentative ratée vaut mieux que le refus d’essayer.",
       "Même au plus haut niveau, il reste toujours quelque chose à apprendre.",
-      "Un veau doux reçoit du lait de deux mères."
+      "Un veau doux reçoit du lait de deux mères.",
+      "L’amour grandit quand on le partage.",
+      "La bonté n’a pas besoin de public.",
+      "La gratitude transforme les jours ordinaires en cadeaux.",
+      "La paix commence par une parole douce.",
+      "L’espoir nous donne le courage de recommencer.",
+      "Le pardon libère le cœur de l’amertume.",
+      "La dignité ne se mesure pas à la richesse.",
+      "Un cœur généreux fait place aux autres.",
+      "Écoute avant de répondre.",
+      "Une promesse est une responsabilité.",
+      "Prends soin de la Terre comme de ta maison.",
+      "Que ta réussite profite aux autres."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -1510,7 +1630,19 @@ window.SL_WISDOM_DATA = {
       "Trabaja para el equipo, no solo para ti.",
       "Un intento fallido es mejor que negarse a intentarlo.",
       "Incluso al más alto nivel, siempre queda algo por aprender.",
-      "Un ternero manso recibe leche de dos madres."
+      "Un ternero manso recibe leche de dos madres.",
+      "El amor crece cuando se comparte.",
+      "La bondad no necesita público.",
+      "La gratitud convierte los días comunes en regalos.",
+      "La paz comienza con una palabra amable.",
+      "La esperanza nos da valor para empezar de nuevo.",
+      "El perdón libera al corazón de la amargura.",
+      "La dignidad no se mide por la riqueza.",
+      "Un corazón generoso tiene espacio para los demás.",
+      "Escucha antes de responder.",
+      "Una promesa es una responsabilidad.",
+      "Cuida la Tierra como tu hogar.",
+      "Haz que tu éxito beneficie a los demás."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -1636,7 +1768,19 @@ window.SL_WISDOM_DATA = {
       "Lavora per la squadra, non solo per te stesso.",
       "Un tentativo fallito è meglio che rinunciare a provare.",
       "Anche al massimo livello c’è sempre qualcosa da imparare.",
-      "Un vitello mansueto riceve latte da due madri."
+      "Un vitello mansueto riceve latte da due madri.",
+      "L’amore cresce quando lo si condivide.",
+      "La gentilezza non ha bisogno di pubblico.",
+      "La gratitudine trasforma i giorni ordinari in doni.",
+      "La pace comincia con una parola gentile.",
+      "La speranza ci dà il coraggio di ricominciare.",
+      "Il perdono libera il cuore dall’amarezza.",
+      "La dignità non si misura con la ricchezza.",
+      "Un cuore generoso fa spazio agli altri.",
+      "Ascolta prima di rispondere.",
+      "Una promessa è una responsabilità.",
+      "Prenditi cura della Terra come della tua casa.",
+      "Fa’ che il tuo successo giovi agli altri."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -1762,7 +1906,19 @@ window.SL_WISDOM_DATA = {
       "Trabalha pela equipa, não apenas por ti.",
       "Uma tentativa falhada é melhor do que recusar tentar.",
       "Mesmo ao mais alto nível, há sempre algo a aprender.",
-      "Um bezerro dócil recebe leite de duas mães."
+      "Um bezerro dócil recebe leite de duas mães.",
+      "O amor cresce quando é partilhado.",
+      "A bondade não precisa de plateia.",
+      "A gratidão transforma dias comuns em presentes.",
+      "A paz começa com uma palavra gentil.",
+      "A esperança dá-nos coragem para recomeçar.",
+      "O perdão liberta o coração da amargura.",
+      "A dignidade não se mede pela riqueza.",
+      "Um coração generoso tem espaço para os outros.",
+      "Ouve antes de responder.",
+      "Uma promessa é uma responsabilidade.",
+      "Cuida da Terra como da tua casa.",
+      "Que o teu sucesso beneficie os outros."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -1888,7 +2044,19 @@ window.SL_WISDOM_DATA = {
       "Muncește pentru echipă, nu doar pentru tine.",
       "O încercare nereușită este mai bună decât refuzul de a încerca.",
       "Chiar și la cel mai înalt nivel mai ai ceva de învățat.",
-      "Vițelul blând suge lapte de la două mame."
+      "Vițelul blând suge lapte de la două mame.",
+      "Iubirea crește atunci când este împărtășită.",
+      "Bunătatea nu are nevoie de public.",
+      "Recunoștința transformă zilele obișnuite în daruri.",
+      "Pacea începe cu un cuvânt blând.",
+      "Speranța ne dă curajul de a o lua de la capăt.",
+      "Iertarea eliberează inima de amărăciune.",
+      "Demnitatea nu se măsoară în bogăție.",
+      "O inimă generoasă are loc și pentru ceilalți.",
+      "Ascultă înainte de a răspunde.",
+      "O promisiune este o responsabilitate.",
+      "Ai grijă de Pământ ca de casa ta.",
+      "Fă ca succesul tău să le fie de folos și altora."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -2014,7 +2182,19 @@ window.SL_WISDOM_DATA = {
       "Աշխատիր թիմի համար, ոչ միայն քեզ համար։",
       "Անհաջող փորձն ավելի լավ է, քան փորձելուց հրաժարվելը։",
       "Նույնիսկ ամենաբարձր մակարդակում դեռ սովորելու բան կա։",
-      "Հեզ հորթը երկու մայրից կաթ է ստանում։"
+      "Հեզ հորթը երկու մայրից կաթ է ստանում։",
+      "Սերը մեծանում է, երբ այն կիսում ենք։",
+      "Բարությունը հանդիսատեսի կարիք չունի։",
+      "Երախտագիտությունը սովորական օրերը վերածում է նվերների։",
+      "Խաղաղությունը սկսվում է մեղմ խոսքից։",
+      "Հույսը մեզ քաջություն է տալիս նորից սկսելու։",
+      "Ներումը սիրտն ազատում է դառնությունից։",
+      "Արժանապատվությունը հարստությամբ չի չափվում։",
+      "Առատաձեռն սրտում տեղ կա ուրիշների համար։",
+      "Լսիր նախքան պատասխանելը։",
+      "Խոստումը պատասխանատվություն է։",
+      "Հոգ տար Երկրի մասին ինչպես քո տան։",
+      "Թող քո հաջողությունն օգտակար լինի ուրիշներին։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -2140,7 +2320,19 @@ window.SL_WISDOM_DATA = {
       "იმუშავე გუნდისთვის და არა მხოლოდ საკუთარი თავისთვის.",
       "წარუმატებელი მცდელობა სჯობს ცდაზე უარის თქმას.",
       "უმაღლეს დონეზეც კი ყოველთვის არის რაღაც სასწავლი.",
-      "თვინიერი ხბო ორი დედისგან იღებს რძეს."
+      "თვინიერი ხბო ორი დედისგან იღებს რძეს.",
+      "სიყვარული იზრდება, როცა მას ვუზიარებთ სხვებს.",
+      "სიკეთეს მაყურებელი არ სჭირდება.",
+      "მადლიერება ჩვეულებრივ დღეებს საჩუქრებად აქცევს.",
+      "მშვიდობა კეთილი სიტყვით იწყება.",
+      "იმედი თავიდან დაწყების გამბედაობას გვაძლევს.",
+      "პატიება გულს სიმწარისგან ათავისუფლებს.",
+      "ღირსება სიმდიდრით არ იზომება.",
+      "გულუხვ გულში სხვებისთვისაც არის ადგილი.",
+      "მოუსმინე, სანამ უპასუხებ.",
+      "დაპირება პასუხისმგებლობაა.",
+      "გაუფრთხილდი დედამიწას, როგორც საკუთარ სახლს.",
+      "დაე, შენმა წარმატებამ სხვებსაც მოუტანოს სარგებელი."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -2266,7 +2458,19 @@ window.SL_WISDOM_DATA = {
       "Sadece kendin için değil, takım için çalış.",
       "Başarısız bir deneme, denemeyi reddetmekten iyidir.",
       "En üst düzeyde bile öğrenilecek bir şey vardır.",
-      "Uysal buzağı iki anadan süt emer."
+      "Uysal buzağı iki anadan süt emer.",
+      "Sevgi paylaşıldıkça büyür.",
+      "İyilik seyirciye ihtiyaç duymaz.",
+      "Minnettarlık sıradan günleri hediyeye dönüştürür.",
+      "Barış nazik bir sözle başlar.",
+      "Umut bize yeniden başlama cesareti verir.",
+      "Affetmek kalbi kırgınlıktan kurtarır.",
+      "Onur zenginlikle ölçülmez.",
+      "Cömert bir kalpte başkalarına da yer vardır.",
+      "Cevap vermeden önce dinle.",
+      "Söz vermek sorumluluk almaktır.",
+      "Dünyaya kendi evin gibi özen göster.",
+      "Başarın başkalarına da yarar sağlasın."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -2392,7 +2596,19 @@ window.SL_WISDOM_DATA = {
       "Δούλεψε για την ομάδα, όχι μόνο για τον εαυτό σου.",
       "Μια αποτυχημένη προσπάθεια είναι καλύτερη από την άρνηση να προσπαθήσεις.",
       "Ακόμη και στο υψηλότερο επίπεδο υπάρχει κάτι να μάθεις.",
-      "Ένα ήμερο μοσχάρι παίρνει γάλα από δύο μητέρες."
+      "Ένα ήμερο μοσχάρι παίρνει γάλα από δύο μητέρες.",
+      "Η αγάπη μεγαλώνει όταν τη μοιραζόμαστε.",
+      "Η καλοσύνη δεν χρειάζεται κοινό.",
+      "Η ευγνωμοσύνη μετατρέπει τις συνηθισμένες μέρες σε δώρα.",
+      "Η ειρήνη αρχίζει με μια ευγενική λέξη.",
+      "Η ελπίδα μάς δίνει το θάρρος να αρχίσουμε ξανά.",
+      "Η συγχώρεση ελευθερώνει την καρδιά από την πικρία.",
+      "Η αξιοπρέπεια δεν μετριέται με τον πλούτο.",
+      "Μια γενναιόδωρη καρδιά έχει χώρο για τους άλλους.",
+      "Άκου πριν απαντήσεις.",
+      "Μια υπόσχεση είναι ευθύνη.",
+      "Φρόντιζε τη Γη σαν το σπίτι σου.",
+      "Ας ωφελεί η επιτυχία σου και τους άλλους."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -2518,7 +2734,19 @@ window.SL_WISDOM_DATA = {
       "Werk voor het team, niet alleen voor jezelf.",
       "Een mislukte poging is beter dan weigeren het te proberen.",
       "Zelfs op het hoogste niveau valt er nog iets te leren.",
-      "Een zachtaardig kalf krijgt melk van twee moeders."
+      "Een zachtaardig kalf krijgt melk van twee moeders.",
+      "Liefde groeit wanneer je haar deelt.",
+      "Goedheid heeft geen publiek nodig.",
+      "Dankbaarheid maakt van gewone dagen geschenken.",
+      "Vrede begint met een vriendelijk woord.",
+      "Hoop geeft ons de moed om opnieuw te beginnen.",
+      "Vergeving bevrijdt het hart van bitterheid.",
+      "Waardigheid wordt niet gemeten aan rijkdom.",
+      "Een gul hart biedt ruimte aan anderen.",
+      "Luister voordat je antwoordt.",
+      "Een belofte is een verantwoordelijkheid.",
+      "Zorg voor de aarde alsof het je thuis is.",
+      "Laat je succes ook anderen ten goede komen."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -2644,7 +2872,19 @@ window.SL_WISDOM_DATA = {
       "Pracuj pro tým, nejen pro sebe.",
       "Neúspěšný pokus je lepší než odmítnout to zkusit.",
       "I na nejvyšší úrovni je stále co se učit.",
-      "Mírné tele saje mléko od dvou matek."
+      "Mírné tele saje mléko od dvou matek.",
+      "Láska roste, když se o ni dělíme.",
+      "Laskavost nepotřebuje publikum.",
+      "Vděčnost proměňuje obyčejné dny v dary.",
+      "Mír začíná vlídným slovem.",
+      "Naděje nám dává odvahu začít znovu.",
+      "Odpuštění osvobozuje srdce od hořkosti.",
+      "Důstojnost se neměří bohatstvím.",
+      "Ve štědrém srdci je místo pro druhé.",
+      "Naslouchej, než odpovíš.",
+      "Slib je odpovědnost.",
+      "Pečuj o Zemi jako o svůj domov.",
+      "Ať tvůj úspěch prospívá i ostatním."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -2770,7 +3010,19 @@ window.SL_WISDOM_DATA = {
       "Pracuj pre tím, nielen pre seba.",
       "Neúspešný pokus je lepší ako odmietnuť to skúsiť.",
       "Aj na najvyššej úrovni sa stále máš čo učiť.",
-      "Krotké teľa saje mlieko od dvoch matiek."
+      "Krotké teľa saje mlieko od dvoch matiek.",
+      "Láska rastie, keď sa o ňu delíme.",
+      "Láskavosť nepotrebuje publikum.",
+      "Vďačnosť mení obyčajné dni na dary.",
+      "Mier sa začína vľúdnym slovom.",
+      "Nádej nám dáva odvahu začať odznova.",
+      "Odpustenie oslobodzuje srdce od horkosti.",
+      "Dôstojnosť sa nemeria bohatstvom.",
+      "V štedrom srdci je miesto aj pre druhých.",
+      "Počúvaj, skôr než odpovieš.",
+      "Sľub je zodpovednosť.",
+      "Staraj sa o Zem ako o svoj domov.",
+      "Nech tvoj úspech prospieva aj ostatným."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -2896,7 +3148,19 @@ window.SL_WISDOM_DATA = {
       "Dolgozz a csapatért, ne csak magadért.",
       "Egy sikertelen próbálkozás jobb, mint meg sem próbálni.",
       "Még a legmagasabb szinten is van mit tanulni.",
-      "A szelíd borjú két anyától kap tejet."
+      "A szelíd borjú két anyától kap tejet.",
+      "A szeretet nő, ha megosztjuk.",
+      "A jóságnak nincs szüksége közönségre.",
+      "A hála ajándékká változtatja a hétköznapokat.",
+      "A béke egy kedves szóval kezdődik.",
+      "A remény bátorságot ad az újrakezdéshez.",
+      "A megbocsátás megszabadítja a szívet a keserűségtől.",
+      "A méltóságot nem vagyonban mérik.",
+      "A nagylelkű szívben másoknak is jut hely.",
+      "Hallgass meg másokat, mielőtt válaszolsz.",
+      "Az ígéret felelősség.",
+      "Vigyázz a Földre, mint az otthonodra.",
+      "A sikered mások javát is szolgálja."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -3022,7 +3286,19 @@ window.SL_WISDOM_DATA = {
       "Arbeta för laget, inte bara för dig själv.",
       "Ett misslyckat försök är bättre än att vägra försöka.",
       "Även på högsta nivå finns det något att lära.",
-      "En mild kalv får mjölk från två mödrar."
+      "En mild kalv får mjölk från två mödrar.",
+      "Kärleken växer när den delas.",
+      "Vänlighet behöver ingen publik.",
+      "Tacksamhet förvandlar vanliga dagar till gåvor.",
+      "Fred börjar med ett vänligt ord.",
+      "Hopp ger oss mod att börja om.",
+      "Förlåtelse befriar hjärtat från bitterhet.",
+      "Värdighet mäts inte i rikedom.",
+      "I ett generöst hjärta finns plats för andra.",
+      "Lyssna innan du svarar.",
+      "Ett löfte är ett ansvar.",
+      "Ta hand om jorden som ditt eget hem.",
+      "Låt din framgång komma andra till godo."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -3148,7 +3424,19 @@ window.SL_WISDOM_DATA = {
       "Работи за отбора, а не само за себе си.",
       "Неуспешният опит е по-добър от отказа да опиташ.",
       "Дори на най-високо ниво винаги има какво да научиш.",
-      "Кроткото теле суче мляко от две майки."
+      "Кроткото теле суче мляко от две майки.",
+      "Любовта расте, когато я споделяме.",
+      "Добротата не се нуждае от публика.",
+      "Благодарността превръща обикновените дни в подаръци.",
+      "Мирът започва с добра дума.",
+      "Надеждата ни дава смелост да започнем отново.",
+      "Прошката освобождава сърцето от горчивината.",
+      "Достойнството не се измерва с богатство.",
+      "В щедрото сърце има място за другите.",
+      "Изслушай, преди да отговориш.",
+      "Обещанието е отговорност.",
+      "Пази Земята като свой дом.",
+      "Нека успехът ти носи полза и на другите."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -3274,7 +3562,19 @@ window.SL_WISDOM_DATA = {
       "Təkcə özün üçün deyil, komanda üçün çalış.",
       "Uğursuz cəhd cəhd etməkdən imtinadan yaxşıdır.",
       "Ən yüksək səviyyədə belə öyrəniləcək bir şey var.",
-      "Həlim buzov iki anadan süd əmər."
+      "Həlim buzov iki anadan süd əmər.",
+      "Sevgi paylaşıldıqca artır.",
+      "Xeyirxahlığın tamaşaçıya ehtiyacı yoxdur.",
+      "Minnətdarlıq adi günləri hədiyyəyə çevirir.",
+      "Sülh xoş bir sözlə başlayır.",
+      "Ümid bizə yenidən başlamaq cəsarəti verir.",
+      "Bağışlamaq qəlbi acı hisslərdən azad edir.",
+      "Ləyaqət var-dövlətlə ölçülmür.",
+      "Səxavətli qəlbdə başqalarına da yer var.",
+      "Cavab verməzdən əvvəl dinlə.",
+      "Vəd məsuliyyətdir.",
+      "Yer kürəsini öz evin kimi qoru.",
+      "Uğurun başqalarına da fayda versin."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -3400,7 +3700,19 @@ window.SL_WISDOM_DATA = {
       "为团队努力，而不仅仅是为了自己。",
       "尝试失败也比拒绝尝试好。",
       "即使达到最高水平，也仍有值得学习的东西。",
-      "温顺的小牛能从两位母亲那里喝到奶。"
+      "温顺的小牛能从两位母亲那里喝到奶。",
+      "爱因分享而增长。",
+      "善良不需要观众。",
+      "感恩让平凡的日子成为礼物。",
+      "和平始于一句温柔的话。",
+      "希望给我们重新开始的勇气。",
+      "宽恕让心灵摆脱苦涩。",
+      "尊严不能用财富衡量。",
+      "慷慨的心容得下他人。",
+      "先倾听，再回答。",
+      "承诺就是责任。",
+      "像爱护自己的家一样爱护地球。",
+      "让你的成功惠及他人。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -3526,7 +3838,19 @@ window.SL_WISDOM_DATA = {
       "自分のためだけでなくチームのために努力せよ。",
       "挑戦して失敗する方が、挑戦を拒むよりよい。",
       "最高のレベルに達しても学ぶべきことはある。",
-      "おとなしい子牛は二頭の母牛から乳をもらう。"
+      "おとなしい子牛は二頭の母牛から乳をもらう。",
+      "愛は分かち合うほど育つ。",
+      "親切に観客は要らない。",
+      "感謝は何気ない日々を贈り物に変える。",
+      "平和は優しい一言から始まる。",
+      "希望はやり直す勇気をくれる。",
+      "許しは心を苦しみから解き放つ。",
+      "尊厳は富では測れない。",
+      "寛大な心には他者のための場所がある。",
+      "答える前に耳を傾けよう。",
+      "約束には責任が伴う。",
+      "地球を自分の家のように大切にしよう。",
+      "自分の成功を他の人のためにも役立てよう。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -3652,7 +3976,19 @@ window.SL_WISDOM_DATA = {
       "자신만이 아니라 팀을 위해 노력하라.",
       "실패한 시도도 시도하지 않는 것보다 낫다.",
       "최고의 수준에서도 배울 것이 남아 있다.",
-      "온순한 송아지는 두 어미에게서 젖을 얻는다."
+      "온순한 송아지는 두 어미에게서 젖을 얻는다.",
+      "사랑은 나눌수록 커진다.",
+      "친절에는 관객이 필요 없다.",
+      "감사는 평범한 하루를 선물로 바꾼다.",
+      "평화는 다정한 말 한마디에서 시작된다.",
+      "희망은 우리에게 다시 시작할 용기를 준다.",
+      "용서는 마음을 쓰라림에서 해방시킨다.",
+      "존엄은 부로 측정할 수 없다.",
+      "너그러운 마음에는 다른 사람을 위한 자리가 있다.",
+      "대답하기 전에 귀 기울여라.",
+      "약속은 책임이다.",
+      "지구를 자신의 집처럼 돌보아라.",
+      "너의 성공이 다른 사람에게도 도움이 되게 하라."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -3778,7 +4114,19 @@ window.SL_WISDOM_DATA = {
       "עבוד למען הקבוצה, לא רק למען עצמך.",
       "ניסיון שנכשל עדיף על סירוב לנסות.",
       "גם ברמה הגבוהה ביותר יש עוד מה ללמוד.",
-      "עגל עדין מקבל חלב משתי אימהות."
+      "עגל עדין מקבל חלב משתי אימהות.",
+      "אהבה גדלה כשחולקים אותה.",
+      "טוב לב אינו זקוק לקהל.",
+      "הכרת תודה הופכת ימים רגילים למתנות.",
+      "שלום מתחיל במילה רכה.",
+      "תקווה נותנת לנו אומץ להתחיל מחדש.",
+      "סליחה משחררת את הלב ממרירות.",
+      "כבוד האדם אינו נמדד בעושר.",
+      "בלב נדיב יש מקום לאחרים.",
+      "הקשב לפני שתענה.",
+      "הבטחה היא אחריות.",
+      "שמור על כדור הארץ כמו על ביתך.",
+      "יהי רצון שהצלחתך תועיל גם לאחרים."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -3904,7 +4252,19 @@ window.SL_WISDOM_DATA = {
       "सिर्फ अपने लिए नहीं, टीम के लिए काम करो।",
       "असफल प्रयास, प्रयास करने से इनकार करने से बेहतर है।",
       "सर्वोच्च स्तर पर भी कुछ सीखना बाकी रहता है।",
-      "विनम्र बछड़े को दो माताओं से दूध मिलता है।"
+      "विनम्र बछड़े को दो माताओं से दूध मिलता है।",
+      "प्यार बाँटने से बढ़ता है।",
+      "दयालुता को दर्शकों की ज़रूरत नहीं होती।",
+      "कृतज्ञता साधारण दिनों को उपहार बना देती है।",
+      "शांति एक कोमल शब्द से शुरू होती है।",
+      "आशा हमें फिर से शुरुआत करने का साहस देती है।",
+      "क्षमा हृदय को कड़वाहट से मुक्त करती है।",
+      "गरिमा को धन से नहीं मापा जाता।",
+      "उदार हृदय में दूसरों के लिए जगह होती है।",
+      "उत्तर देने से पहले सुनो।",
+      "वादा एक ज़िम्मेदारी है।",
+      "पृथ्वी की देखभाल अपने घर की तरह करो।",
+      "तुम्हारी सफलता दूसरों के भी काम आए।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -4030,7 +4390,19 @@ window.SL_WISDOM_DATA = {
       "Bekerjalah untuk tim, bukan hanya untuk diri sendiri.",
       "Percobaan yang gagal lebih baik daripada menolak mencoba.",
       "Bahkan di tingkat tertinggi, masih ada hal yang dapat dipelajari.",
-      "Anak sapi yang jinak mendapat susu dari dua induk."
+      "Anak sapi yang jinak mendapat susu dari dua induk.",
+      "Cinta tumbuh ketika dibagikan.",
+      "Kebaikan tidak membutuhkan penonton.",
+      "Rasa syukur mengubah hari biasa menjadi hadiah.",
+      "Kedamaian dimulai dengan kata yang lembut.",
+      "Harapan memberi kita keberanian untuk memulai lagi.",
+      "Memaafkan membebaskan hati dari kepahitan.",
+      "Martabat tidak diukur dengan kekayaan.",
+      "Hati yang murah hati menyediakan ruang bagi orang lain.",
+      "Dengarkan sebelum menjawab.",
+      "Janji adalah tanggung jawab.",
+      "Rawat bumi seperti rumahmu sendiri.",
+      "Biarkan keberhasilanmu bermanfaat bagi orang lain."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -4156,7 +4528,19 @@ window.SL_WISDOM_DATA = {
       "Hãy làm việc vì đội, không chỉ vì bản thân.",
       "Thử mà thất bại vẫn tốt hơn từ chối thử.",
       "Ngay cả ở trình độ cao nhất, vẫn còn điều để học.",
-      "Bê hiền lành được bú sữa từ hai bò mẹ."
+      "Bê hiền lành được bú sữa từ hai bò mẹ.",
+      "Tình yêu lớn lên khi được sẻ chia.",
+      "Lòng tốt không cần khán giả.",
+      "Lòng biết ơn biến những ngày bình thường thành món quà.",
+      "Hòa bình bắt đầu bằng một lời dịu dàng.",
+      "Hy vọng cho chúng ta can đảm để bắt đầu lại.",
+      "Sự tha thứ giải thoát trái tim khỏi cay đắng.",
+      "Phẩm giá không được đo bằng của cải.",
+      "Trái tim rộng lượng luôn có chỗ cho người khác.",
+      "Hãy lắng nghe trước khi trả lời.",
+      "Lời hứa là một trách nhiệm.",
+      "Hãy chăm sóc Trái Đất như ngôi nhà của mình.",
+      "Hãy để thành công của bạn mang lại lợi ích cho người khác."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -4282,7 +4666,19 @@ window.SL_WISDOM_DATA = {
       "Fanya kazi kwa ajili ya timu, si kwa ajili yako tu.",
       "Jaribio lililoshindwa ni bora kuliko kukataa kujaribu.",
       "Hata katika kiwango cha juu kabisa bado kuna jambo la kujifunza.",
-      "Ndama mpole hupata maziwa kutoka kwa mama wawili."
+      "Ndama mpole hupata maziwa kutoka kwa mama wawili.",
+      "Upendo hukua unaposhirikishwa.",
+      "Wema hauhitaji watazamaji.",
+      "Shukrani hugeuza siku za kawaida kuwa zawadi.",
+      "Amani huanza kwa neno la upole.",
+      "Tumaini hutupa ujasiri wa kuanza upya.",
+      "Msamaha huukomboa moyo kutokana na uchungu.",
+      "Hadhi haipimwi kwa mali.",
+      "Moyo mkarimu una nafasi kwa wengine.",
+      "Sikiliza kabla ya kujibu.",
+      "Ahadi ni wajibu.",
+      "Tunza dunia kama nyumba yako.",
+      "Acha mafanikio yako yawanufaishe wengine."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -4408,7 +4804,19 @@ window.SL_WISDOM_DATA = {
       "برای تیم کار کن، نه فقط برای خودت.",
       "تلاش ناموفق بهتر از امتناع از تلاش است.",
       "حتی در بالاترین سطح هم چیزی برای آموختن وجود دارد.",
-      "گوسالهٔ رام از دو مادر شیر می‌گیرد."
+      "گوسالهٔ رام از دو مادر شیر می‌گیرد.",
+      "عشق وقتی با دیگران تقسیم شود، رشد می‌کند.",
+      "مهربانی به تماشاگر نیاز ندارد.",
+      "قدردانی روزهای عادی را به هدیه تبدیل می‌کند.",
+      "صلح با یک واژهٔ مهربانانه آغاز می‌شود.",
+      "امید به ما شهامت شروع دوباره می‌دهد.",
+      "بخشش دل را از تلخی آزاد می‌کند.",
+      "کرامت با ثروت سنجیده نمی‌شود.",
+      "در دل سخاوتمند برای دیگران جا هست.",
+      "پیش از پاسخ دادن گوش کن.",
+      "قول یک مسئولیت است.",
+      "از زمین مانند خانهٔ خود مراقبت کن.",
+      "بگذار موفقیتت به دیگران هم سود برساند."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -4534,7 +4942,19 @@ window.SL_WISDOM_DATA = {
       "صرف اپنے لیے نہیں، ٹیم کے لیے کام کرو۔",
       "ناکام کوشش کوشش سے انکار کرنے سے بہتر ہے۔",
       "اعلیٰ ترین سطح پر بھی کچھ سیکھنا باقی رہتا ہے۔",
-      "نرم مزاج بچھڑا دو ماؤں سے دودھ پیتا ہے۔"
+      "نرم مزاج بچھڑا دو ماؤں سے دودھ پیتا ہے۔",
+      "محبت بانٹنے سے بڑھتی ہے۔",
+      "مہربانی کو تماشائیوں کی ضرورت نہیں ہوتی۔",
+      "شکرگزاری عام دنوں کو تحفوں میں بدل دیتی ہے۔",
+      "امن ایک نرم لفظ سے شروع ہوتا ہے۔",
+      "امید ہمیں دوبارہ آغاز کرنے کا حوصلہ دیتی ہے۔",
+      "معافی دل کو تلخی سے آزاد کرتی ہے۔",
+      "عزت و وقار دولت سے نہیں ناپے جاتے۔",
+      "سخی دل میں دوسروں کے لیے بھی جگہ ہوتی ہے۔",
+      "جواب دینے سے پہلے سنو۔",
+      "وعدہ ایک ذمہ داری ہے۔",
+      "زمین کی اپنے گھر کی طرح دیکھ بھال کرو۔",
+      "اپنی کامیابی کو دوسروں کے لیے بھی فائدہ مند بناؤ۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -4660,7 +5080,19 @@ window.SL_WISDOM_DATA = {
       "শুধু নিজের জন্য নয়, দলের জন্য কাজ করো।",
       "ব্যর্থ চেষ্টা চেষ্টা না করার চেয়ে ভালো।",
       "সর্বোচ্চ স্তরেও শেখার কিছু থাকে।",
-      "শান্ত স্বভাবের বাছুর দুই মায়ের কাছ থেকে দুধ পায়।"
+      "শান্ত স্বভাবের বাছুর দুই মায়ের কাছ থেকে দুধ পায়।",
+      "ভালোবাসা ভাগ করে নিলে বাড়ে।",
+      "দয়ালুতার দর্শকের প্রয়োজন নেই।",
+      "কৃতজ্ঞতা সাধারণ দিনগুলোকে উপহারে পরিণত করে।",
+      "শান্তি শুরু হয় একটি কোমল কথা দিয়ে।",
+      "আশা আমাদের নতুন করে শুরু করার সাহস দেয়।",
+      "ক্ষমা হৃদয়কে তিক্ততা থেকে মুক্ত করে।",
+      "মর্যাদা সম্পদ দিয়ে মাপা যায় না।",
+      "উদার হৃদয়ে অন্যদের জন্য জায়গা থাকে।",
+      "উত্তর দেওয়ার আগে শোনো।",
+      "প্রতিশ্রুতি একটি দায়িত্ব।",
+      "পৃথিবীর যত্ন নাও নিজের বাড়ির মতো।",
+      "তোমার সাফল্য অন্যদেরও উপকার করুক।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -4786,7 +5218,19 @@ window.SL_WISDOM_DATA = {
       "ทำงานเพื่อทีม ไม่ใช่เพียงเพื่อตนเอง",
       "ความพยายามที่ล้มเหลวดีกว่าการปฏิเสธที่จะลอง",
       "แม้ในระดับสูงสุดก็ยังมีสิ่งให้เรียนรู้",
-      "ลูกวัวที่อ่อนโยนได้กินนมจากแม่วัวสองตัว"
+      "ลูกวัวที่อ่อนโยนได้กินนมจากแม่วัวสองตัว",
+      "ความรักเติบโตขึ้นเมื่อเราแบ่งปัน",
+      "ความเมตตาไม่ต้องการผู้ชม",
+      "ความกตัญญูเปลี่ยนวันธรรมดาให้เป็นของขวัญ",
+      "สันติภาพเริ่มต้นด้วยคำพูดที่อ่อนโยน",
+      "ความหวังทำให้เรากล้าที่จะเริ่มต้นใหม่",
+      "การให้อภัยปลดปล่อยหัวใจจากความขมขื่น",
+      "ศักดิ์ศรีไม่ได้วัดด้วยความร่ำรวย",
+      "หัวใจที่เอื้อเฟื้อมีที่ว่างให้ผู้อื่น",
+      "จงฟังก่อนตอบ",
+      "คำสัญญาคือความรับผิดชอบ",
+      "จงดูแลโลกเหมือนบ้านของตนเอง",
+      "ให้ความสำเร็จของคุณเป็นประโยชน์ต่อผู้อื่นด้วย"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -4912,7 +5356,19 @@ window.SL_WISDOM_DATA = {
       "Bekerjalah untuk pasukan, bukan hanya untuk diri sendiri.",
       "Percubaan yang gagal lebih baik daripada enggan mencuba.",
       "Walaupun di peringkat tertinggi, masih ada perkara untuk dipelajari.",
-      "Anak lembu yang jinak mendapat susu daripada dua induk."
+      "Anak lembu yang jinak mendapat susu daripada dua induk.",
+      "Kasih sayang bertambah apabila dikongsi.",
+      "Kebaikan tidak memerlukan penonton.",
+      "Rasa syukur menjadikan hari biasa suatu hadiah.",
+      "Kedamaian bermula dengan kata yang lembut.",
+      "Harapan memberi kita keberanian untuk bermula semula.",
+      "Kemaafan membebaskan hati daripada kepahitan.",
+      "Maruah tidak diukur dengan kekayaan.",
+      "Hati yang pemurah mempunyai ruang untuk orang lain.",
+      "Dengar sebelum menjawab.",
+      "Janji ialah satu tanggungjawab.",
+      "Jagalah bumi seperti rumah sendiri.",
+      "Biarlah kejayaanmu membawa manfaat kepada orang lain."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -5038,7 +5494,19 @@ window.SL_WISDOM_DATA = {
       "Magtrabaho para sa koponan, hindi lamang para sa sarili.",
       "Mas mabuti ang nabigong pagtatangka kaysa tumangging sumubok.",
       "Kahit sa pinakamataas na antas, may matututuhan pa.",
-      "Ang maamong guya ay nakakakuha ng gatas mula sa dalawang ina."
+      "Ang maamong guya ay nakakakuha ng gatas mula sa dalawang ina.",
+      "Lumalago ang pag-ibig kapag ibinabahagi.",
+      "Hindi kailangan ng kabutihan ng mga manonood.",
+      "Ginagawang regalo ng pasasalamat ang mga ordinaryong araw.",
+      "Nagsisimula ang kapayapaan sa isang mahinahong salita.",
+      "Ang pag-asa ay nagbibigay sa atin ng lakas ng loob na magsimulang muli.",
+      "Pinalalaya ng pagpapatawad ang puso mula sa hinanakit.",
+      "Hindi nasusukat sa yaman ang dignidad.",
+      "Ang mapagbigay na puso ay may puwang para sa iba.",
+      "Makinig bago sumagot.",
+      "Ang pangako ay isang pananagutan.",
+      "Alagaan ang mundo na parang sarili mong tahanan.",
+      "Hayaan mong makinabang din ang iba sa iyong tagumpay."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -5164,7 +5632,19 @@ window.SL_WISDOM_DATA = {
       "Arbeid for laget, ikke bare for deg selv.",
       "Et mislykket forsøk er bedre enn å nekte å prøve.",
       "Selv på øverste nivå er det fortsatt noe å lære.",
-      "En mild kalv får melk fra to mødre."
+      "En mild kalv får melk fra to mødre.",
+      "Kjærligheten vokser når den deles.",
+      "Godhet trenger ikke et publikum.",
+      "Takknemlighet gjør vanlige dager til gaver.",
+      "Fred begynner med et vennlig ord.",
+      "Håp gir oss mot til å begynne på nytt.",
+      "Tilgivelse frigjør hjertet fra bitterhet.",
+      "Verdighet måles ikke i rikdom.",
+      "Et sjenerøst hjerte har plass til andre.",
+      "Lytt før du svarer.",
+      "Et løfte er et ansvar.",
+      "Ta vare på jorden som ditt eget hjem.",
+      "La din suksess komme andre til gode."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -5290,7 +5770,19 @@ window.SL_WISDOM_DATA = {
       "Arbejd for holdet, ikke kun for dig selv.",
       "Et mislykket forsøg er bedre end at nægte at prøve.",
       "Selv på højeste niveau er der stadig noget at lære.",
-      "En mild kalv får mælk fra to mødre."
+      "En mild kalv får mælk fra to mødre.",
+      "Kærligheden vokser, når den deles.",
+      "Godhed behøver intet publikum.",
+      "Taknemmelighed gør almindelige dage til gaver.",
+      "Fred begynder med et venligt ord.",
+      "Håb giver os mod til at begynde forfra.",
+      "Tilgivelse befrier hjertet for bitterhed.",
+      "Værdighed måles ikke i rigdom.",
+      "Et gavmildt hjerte har plads til andre.",
+      "Lyt, før du svarer.",
+      "Et løfte er et ansvar.",
+      "Pas på jorden som dit eget hjem.",
+      "Lad din succes komme andre til gode."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -5416,7 +5908,19 @@ window.SL_WISDOM_DATA = {
       "Tee työtä joukkueen eteen, älä vain itsesi vuoksi.",
       "Epäonnistunut yritys on parempi kuin yrittämättä jättäminen.",
       "Korkeimmallakin tasolla on vielä opittavaa.",
-      "Lempeä vasikka saa maitoa kahdelta emolta."
+      "Lempeä vasikka saa maitoa kahdelta emolta.",
+      "Rakkaus kasvaa, kun sitä jaetaan.",
+      "Hyvyys ei tarvitse yleisöä.",
+      "Kiitollisuus muuttaa tavalliset päivät lahjoiksi.",
+      "Rauha alkaa lempeästä sanasta.",
+      "Toivo antaa meille rohkeutta aloittaa uudelleen.",
+      "Anteeksianto vapauttaa sydämen katkeruudesta.",
+      "Ihmisarvoa ei mitata varallisuudella.",
+      "Anteliaassa sydämessä on tilaa muille.",
+      "Kuuntele ennen kuin vastaat.",
+      "Lupaus on vastuu.",
+      "Huolehdi maapallosta kuin omasta kodistasi.",
+      "Anna menestyksesi hyödyttää myös muita."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -5542,7 +6046,19 @@ window.SL_WISDOM_DATA = {
       "Ради за тим, а не само за себе.",
       "Неуспео покушај је бољи од одбијања да покушаш.",
       "Чак и на највишем нивоу има још шта да се научи.",
-      "Кротко теле сиса млеко од две мајке."
+      "Кротко теле сиса млеко од две мајке.",
+      "Љубав расте када је делимо.",
+      "Доброти није потребна публика.",
+      "Захвалност претвара обичне дане у дарове.",
+      "Мир почиње благом речју.",
+      "Нада нам даје храброст да почнемо изнова.",
+      "Опраштање ослобађа срце од горчине.",
+      "Достојанство се не мери богатством.",
+      "У великодушном срцу има места за друге.",
+      "Саслушај пре него што одговориш.",
+      "Обећање је одговорност.",
+      "Чувај Земљу као свој дом.",
+      "Нека твој успех користи и другима."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -5668,7 +6184,19 @@ window.SL_WISDOM_DATA = {
       "Work for the team, not just for yourself.",
       "A failed attempt is better than refusing to try.",
       "Even at the highest level, there is still something to learn.",
-      "A gentle calf gets milk from two mothers."
+      "A gentle calf gets milk from two mothers.",
+      "Love grows when it is shared.",
+      "Kindness needs no audience.",
+      "Gratitude turns ordinary days into gifts.",
+      "Peace begins with a gentle word.",
+      "Hope gives us courage to begin again.",
+      "Forgiveness frees the heart from bitterness.",
+      "Dignity is not measured by wealth.",
+      "A generous heart makes room for others.",
+      "Listen before you answer.",
+      "A promise is a responsibility.",
+      "Care for the earth as your home.",
+      "Let your success benefit others."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -5794,7 +6322,19 @@ window.SL_WISDOM_DATA = {
       "Працюй заради команди, а не лише заради себе.",
       "Невдала спроба краща за відмову спробувати.",
       "Навіть на найвищому рівні завжди є чого навчитися.",
-      "Ласкове теля у двох маток молоко бере."
+      "Ласкове теля у двох маток молоко бере.",
+      "Любов зростає, коли нею діляться.",
+      "Доброта не потребує глядачів.",
+      "Вдячність перетворює звичайні дні на подарунки.",
+      "Мир починається з лагідного слова.",
+      "Надія дає нам сміливість почати знову.",
+      "Прощення звільняє серце від гіркоти.",
+      "Гідність не вимірюється багатством.",
+      "У щедрому серці є місце для інших.",
+      "Вислухай, перш ніж відповісти.",
+      "Обіцянка — це відповідальність.",
+      "Бережи Землю як свій дім.",
+      "Нехай твій успіх приносить користь іншим."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -5920,7 +6460,19 @@ window.SL_WISDOM_DATA = {
       "Работай ради команды, а не только ради себя.",
       "Неудачная попытка лучше отказа попробовать.",
       "Даже на высшем уровне всегда есть чему научиться.",
-      "Ласковый телёнок у двух маток молоко берёт."
+      "Ласковый телёнок у двух маток молоко берёт.",
+      "Любовь растёт, когда ею делятся.",
+      "Доброта не нуждается в зрителях.",
+      "Благодарность превращает обычные дни в подарки.",
+      "Мир начинается с доброго слова.",
+      "Надежда даёт нам смелость начать заново.",
+      "Прощение освобождает сердце от горечи.",
+      "Достоинство не измеряется богатством.",
+      "В щедром сердце есть место для других.",
+      "Выслушай, прежде чем ответить.",
+      "Обещание — это ответственность.",
+      "Береги Землю как свой дом.",
+      "Пусть твой успех приносит пользу другим."
     ]
   }
 };
