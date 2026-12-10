@@ -245,6 +245,62 @@ window.SL_WISDOM_DATA = {
       "original": "Saepius opinione quam re laboramus.",
       "kind": "quote",
       "author": "Seneca · Epistulae morales 13.4"
+    },
+    {
+      "id": 39,
+      "lang": "ja",
+      "original": "身をあさく思、世をふかく思ふ。",
+      "kind": "quote",
+      "author": "Miyamoto Musashi · Dokkōdō 4"
+    },
+    {
+      "id": 40,
+      "lang": "ja",
+      "original": "我事において後悔をせず。",
+      "kind": "quote",
+      "author": "Miyamoto Musashi · Dokkōdō 6"
+    },
+    {
+      "id": 41,
+      "lang": "ja",
+      "original": "善悪に他をねたむ心なし。",
+      "kind": "quote",
+      "author": "Miyamoto Musashi · Dokkōdō 7"
+    },
+    {
+      "id": 42,
+      "lang": "ja",
+      "original": "自他共にうらみかこつ心なし。",
+      "kind": "quote",
+      "author": "Miyamoto Musashi · Dokkōdō 9"
+    },
+    {
+      "id": 43,
+      "lang": "ja",
+      "original": "諸藝にさはる所。",
+      "kind": "quote",
+      "author": "Miyamoto Musashi · The Book of Five Rings · Earth 3"
+    },
+    {
+      "id": 44,
+      "lang": "ja",
+      "original": "諸職の道を知る事。",
+      "kind": "quote",
+      "author": "Miyamoto Musashi · The Book of Five Rings · Earth 4"
+    },
+    {
+      "id": 45,
+      "lang": "ja",
+      "original": "わづかなる事にも氣を付くる事。",
+      "kind": "quote",
+      "author": "Miyamoto Musashi · The Book of Five Rings · Earth 8"
+    },
+    {
+      "id": 46,
+      "lang": "ja",
+      "original": "役に立たぬ事をばせざる事。",
+      "kind": "quote",
+      "author": "Miyamoto Musashi · The Book of Five Rings · Earth 9"
     }
   ],
   "translations": {
@@ -286,7 +342,15 @@ window.SL_WISDOM_DATA = {
       "Kto jest wszędzie, jest nigdzie.",
       "Ubogo żyje nie ten, kto ma mało, lecz ten, kto pragnie więcej.",
       "Ucząc innych, ludzie sami się uczą.",
-      "Częściej cierpimy w wyobraźni niż w rzeczywistości."
+      "Częściej cierpimy w wyobraźni niż w rzeczywistości.",
+      "Myśl mniej o sobie, a głębiej o świecie.",
+      "Nie żałuj swoich czynów.",
+      "Nie zazdrość innym ani w szczęściu, ani w nieszczęściu.",
+      "Nie chowaj urazy do siebie ani do innych.",
+      "Poznawaj różne sztuki.",
+      "Ucz się różnych rzemiosł.",
+      "Zwracaj uwagę nawet na drobiazgi.",
+      "Nie rób niczego bezużytecznego."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -326,7 +390,15 @@ window.SL_WISDOM_DATA = {
       "Wer überall ist, ist nirgends.",
       "Arm ist nicht, wer wenig hat, sondern wer mehr begehrt.",
       "Menschen lernen, während sie lehren.",
-      "Wir leiden häufiger in der Vorstellung als in der Wirklichkeit."
+      "Wir leiden häufiger in der Vorstellung als in der Wirklichkeit.",
+      "Denke wenig an dich selbst und tief über die Welt nach.",
+      "Bereue deine Taten nicht.",
+      "Beneide andere weder im Glück noch im Unglück.",
+      "Hege keinen Groll gegen dich selbst oder andere.",
+      "Erkunde verschiedene Künste.",
+      "Lerne die Wege verschiedener Berufe kennen.",
+      "Achte selbst auf Kleinigkeiten.",
+      "Tu nichts Nutzloses."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -366,7 +438,15 @@ window.SL_WISDOM_DATA = {
       "من كان في كل مكان لم يكن في أي مكان.",
       "الفقير ليس من يملك القليل، بل من يرغب في المزيد.",
       "يتعلم الناس وهم يعلّمون غيرهم.",
-      "نعاني في الخيال أكثر مما نعاني في الواقع."
+      "نعاني في الخيال أكثر مما نعاني في الواقع.",
+      "قلّل التفكير في نفسك وتعمّق في التفكير في العالم.",
+      "لا تندم على أفعالك.",
+      "لا تحسد الآخرين في السراء ولا في الضراء.",
+      "لا تضمر ضغينة لنفسك ولا لغيرك.",
+      "تعرّف على الفنون المختلفة.",
+      "تعلّم طرق المهن المختلفة.",
+      "انتبه حتى إلى الأمور الصغيرة.",
+      "لا تفعل شيئًا عديم الفائدة."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -406,7 +486,15 @@ window.SL_WISDOM_DATA = {
       "Qui est partout n’est nulle part.",
       "Est pauvre non celui qui possède peu, mais celui qui désire davantage.",
       "Les hommes apprennent en enseignant.",
-      "Nous souffrons plus souvent en imagination que dans la réalité."
+      "Nous souffrons plus souvent en imagination que dans la réalité.",
+      "Pense peu à toi-même et profondément au monde.",
+      "Ne regrette pas tes actes.",
+      "N’envie pas les autres, dans le bonheur comme dans le malheur.",
+      "Ne nourris de rancune ni envers toi-même ni envers autrui.",
+      "Explore les différents arts.",
+      "Apprends les voies des divers métiers.",
+      "Prête attention même aux petites choses.",
+      "Ne fais rien d’inutile."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -446,7 +534,15 @@ window.SL_WISDOM_DATA = {
       "Quien está en todas partes no está en ninguna.",
       "No es pobre quien tiene poco, sino quien desea más.",
       "Las personas aprenden al enseñar.",
-      "Sufrimos más a menudo en la imaginación que en la realidad."
+      "Sufrimos más a menudo en la imaginación que en la realidad.",
+      "Piensa poco en ti mismo y profundamente en el mundo.",
+      "No lamentes tus actos.",
+      "No envidies a otros ni en la fortuna ni en la adversidad.",
+      "No guardes rencor hacia ti mismo ni hacia los demás.",
+      "Explora las diversas artes.",
+      "Aprende los caminos de distintos oficios.",
+      "Presta atención incluso a las pequeñas cosas.",
+      "No hagas nada inútil."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -486,7 +582,15 @@ window.SL_WISDOM_DATA = {
       "Chi è dappertutto non è in nessun luogo.",
       "Non è povero chi ha poco, ma chi desidera di più.",
       "Le persone imparano mentre insegnano.",
-      "Soffriamo più spesso nell’immaginazione che nella realtà."
+      "Soffriamo più spesso nell’immaginazione che nella realtà.",
+      "Pensa poco a te stesso e profondamente al mondo.",
+      "Non rimpiangere le tue azioni.",
+      "Non invidiare gli altri né nella buona né nella cattiva sorte.",
+      "Non serbare rancore verso te stesso o gli altri.",
+      "Esplora le diverse arti.",
+      "Impara le vie dei diversi mestieri.",
+      "Presta attenzione anche alle piccole cose.",
+      "Non fare nulla di inutile."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -526,7 +630,15 @@ window.SL_WISDOM_DATA = {
       "Quem está em toda parte não está em lugar algum.",
       "Pobre não é quem tem pouco, mas quem deseja mais.",
       "As pessoas aprendem enquanto ensinam.",
-      "Sofremos mais vezes na imaginação do que na realidade."
+      "Sofremos mais vezes na imaginação do que na realidade.",
+      "Pensa pouco em ti mesmo e profundamente no mundo.",
+      "Não lamentes os teus atos.",
+      "Não invejes os outros na sorte nem na adversidade.",
+      "Não guardes rancor de ti nem dos outros.",
+      "Explora as diversas artes.",
+      "Aprende os caminhos dos diferentes ofícios.",
+      "Presta atenção até às pequenas coisas.",
+      "Não faças nada inútil."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -566,7 +678,15 @@ window.SL_WISDOM_DATA = {
       "Cine este pretutindeni nu este nicăieri.",
       "Sărac nu este cel care are puțin, ci cel care dorește mai mult.",
       "Oamenii învață în timp ce îi învață pe alții.",
-      "Suferim mai adesea în imaginație decât în realitate."
+      "Suferim mai adesea în imaginație decât în realitate.",
+      "Gândește-te mai puțin la tine și mai profund la lume.",
+      "Nu regreta faptele tale.",
+      "Nu-i invidia pe alții nici la bine, nici la rău.",
+      "Nu purta ranchiună nici ție, nici altora.",
+      "Explorează diferite arte.",
+      "Învață căile diferitelor meserii.",
+      "Fii atent chiar și la lucrurile mărunte.",
+      "Nu face nimic inutil."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -606,7 +726,15 @@ window.SL_WISDOM_DATA = {
       "Ով ամենուր է, նա ոչ մի տեղ չէ։",
       "Աղքատ է ոչ թե նա, ով քիչ ունի, այլ նա, ով ավելին է ցանկանում։",
       "Ուրիշներին սովորեցնելով՝ մարդիկ իրենք են սովորում։",
-      "Մենք ավելի հաճախ տառապում ենք երևակայության մեջ, քան իրականում։"
+      "Մենք ավելի հաճախ տառապում ենք երևակայության մեջ, քան իրականում։",
+      "Քիչ մտածիր քո մասին, խորությամբ՝ աշխարհի մասին։",
+      "Մի՛ զղջա քո արարքների համար։",
+      "Մի՛ նախանձիր ուրիշներին ո՛չ հաջողության, ո՛չ դժբախտության մեջ։",
+      "Ո՛չ քո, ո՛չ ուրիշների հանդեպ ոխ մի՛ պահիր։",
+      "Ուսումնասիրիր տարբեր արվեստներ։",
+      "Սովորիր տարբեր արհեստների ուղիները։",
+      "Ուշադրություն դարձրու նույնիսկ մանրուքներին։",
+      "Անօգուտ ոչինչ մի՛ արա։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -646,7 +774,15 @@ window.SL_WISDOM_DATA = {
       "ვინც ყველგანაა, ის არსადაა.",
       "ღარიბი ის კი არ არის, ვისაც ცოტა აქვს, არამედ ის, ვისაც მეტი სურს.",
       "ადამიანები სწავლობენ, როცა სხვებს ასწავლიან.",
-      "უფრო ხშირად წარმოსახვაში ვიტანჯებით, ვიდრე სინამდვილეში."
+      "უფრო ხშირად წარმოსახვაში ვიტანჯებით, ვიდრე სინამდვილეში.",
+      "ნაკლებად იფიქრე საკუთარ თავზე, ღრმად კი სამყაროზე.",
+      "ნუ ინანებ შენს საქციელს.",
+      "ნუ შეგშურდება სხვების არც ბედნიერებაში, არც უბედურებაში.",
+      "ნუ ჩაიდებ გულში წყენას არც საკუთარი თავის, არც სხვების მიმართ.",
+      "შეისწავლე სხვადასხვა ხელოვნება.",
+      "გაეცანი სხვადასხვა ხელობის გზებს.",
+      "ყურადღება მიაქციე წვრილმანებსაც კი.",
+      "ნუ გააკეთებ არაფერს უსარგებლოს."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -686,7 +822,15 @@ window.SL_WISDOM_DATA = {
       "Her yerde olan hiçbir yerde değildir.",
       "Yoksul olan, az şeye sahip olan değil, daha fazlasını arzulayandır.",
       "İnsanlar öğretirken öğrenirler.",
-      "Gerçeklikten çok, hayalimizde acı çekeriz."
+      "Gerçeklikten çok, hayalimizde acı çekeriz.",
+      "Kendini az, dünyayı derinlemesine düşün.",
+      "Yaptıklarından pişman olma.",
+      "İyi günde de kötü günde de başkalarını kıskanma.",
+      "Ne kendine ne başkalarına kin besle.",
+      "Çeşitli sanatları keşfet.",
+      "Farklı mesleklerin yollarını öğren.",
+      "Küçük şeylere bile dikkat et.",
+      "Yararsız hiçbir şey yapma."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -726,7 +870,15 @@ window.SL_WISDOM_DATA = {
       "Όποιος είναι παντού δεν είναι πουθενά.",
       "Φτωχός δεν είναι όποιος έχει λίγα, αλλά όποιος επιθυμεί περισσότερα.",
       "Οι άνθρωποι μαθαίνουν όταν διδάσκουν.",
-      "Υποφέρουμε συχνότερα στη φαντασία μας παρά στην πραγματικότητα."
+      "Υποφέρουμε συχνότερα στη φαντασία μας παρά στην πραγματικότητα.",
+      "Σκέψου λίγο τον εαυτό σου και βαθιά τον κόσμο.",
+      "Μη μετανιώνεις για τις πράξεις σου.",
+      "Μη φθονείς τους άλλους ούτε στην ευτυχία ούτε στη δυστυχία.",
+      "Μην κρατάς μνησικακία ούτε για τον εαυτό σου ούτε για τους άλλους.",
+      "Εξερεύνησε τις διάφορες τέχνες.",
+      "Μάθε τους δρόμους των διαφορετικών επαγγελμάτων.",
+      "Δώσε προσοχή ακόμη και στα μικρά πράγματα.",
+      "Μην κάνεις τίποτα άχρηστο."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -766,7 +918,15 @@ window.SL_WISDOM_DATA = {
       "Wie overal is, is nergens.",
       "Arm is niet wie weinig heeft, maar wie meer verlangt.",
       "Mensen leren terwijl ze lesgeven.",
-      "We lijden vaker in onze verbeelding dan in de werkelijkheid."
+      "We lijden vaker in onze verbeelding dan in de werkelijkheid.",
+      "Denk weinig aan jezelf en diep na over de wereld.",
+      "Heb geen spijt van je daden.",
+      "Benijd anderen niet, in voor- noch tegenspoed.",
+      "Koester geen wrok tegen jezelf of anderen.",
+      "Verken verschillende kunsten.",
+      "Leer de wegen van verschillende beroepen kennen.",
+      "Let zelfs op kleine dingen.",
+      "Doe niets nutteloos."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -806,7 +966,15 @@ window.SL_WISDOM_DATA = {
       "Kdo je všude, není nikde.",
       "Chudý není ten, kdo má málo, ale ten, kdo touží po více.",
       "Lidé se učí, když učí druhé.",
-      "Častěji trpíme v představách než ve skutečnosti."
+      "Častěji trpíme v představách než ve skutečnosti.",
+      "Mysli málo na sebe a hluboce na svět.",
+      "Nelituj svých činů.",
+      "Nezáviď druhým ve štěstí ani v neštěstí.",
+      "Nechovej zášť vůči sobě ani druhým.",
+      "Poznávej různá umění.",
+      "Uč se cestám různých řemesel.",
+      "Všímej si i maličkostí.",
+      "Nedělej nic zbytečného."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -846,7 +1014,15 @@ window.SL_WISDOM_DATA = {
       "Kto je všade, nie je nikde.",
       "Chudobný nie je ten, kto má málo, ale ten, kto túži po viac.",
       "Ľudia sa učia, keď učia iných.",
-      "Častejšie trpíme v predstavách než v skutočnosti."
+      "Častejšie trpíme v predstavách než v skutočnosti.",
+      "Mysli málo na seba a hlboko na svet.",
+      "Neľutuj svoje skutky.",
+      "Nezáviď iným v šťastí ani v nešťastí.",
+      "Neprechovávaj nevôľu voči sebe ani iným.",
+      "Poznávaj rôzne umenia.",
+      "Uč sa cestám rôznych remesiel.",
+      "Všímaj si aj maličkosti.",
+      "Nerob nič zbytočné."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -886,7 +1062,15 @@ window.SL_WISDOM_DATA = {
       "Aki mindenütt van, sehol sincs.",
       "Nem az szegény, akinek kevese van, hanem aki többre vágyik.",
       "Az emberek tanítás közben tanulnak.",
-      "Gyakrabban szenvedünk képzeletünkben, mint a valóságban."
+      "Gyakrabban szenvedünk képzeletünkben, mint a valóságban.",
+      "Keveset gondolj magadra, mélyen gondolkodj a világról.",
+      "Ne bánd meg a tetteidet.",
+      "Ne irigyelj másokat sem jó, sem rossz sorsukban.",
+      "Ne táplálj neheztelést sem magad, sem mások iránt.",
+      "Ismerj meg különféle művészeteket.",
+      "Tanuld meg a különböző mesterségek útjait.",
+      "Ügyelj még az apró dolgokra is.",
+      "Ne tégy semmi haszontalant."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -926,7 +1110,15 @@ window.SL_WISDOM_DATA = {
       "Den som är överallt är ingenstans.",
       "Fattig är inte den som har lite, utan den som vill ha mer.",
       "Människor lär sig medan de undervisar.",
-      "Vi lider oftare i fantasin än i verkligheten."
+      "Vi lider oftare i fantasin än i verkligheten.",
+      "Tänk lite på dig själv och djupt på världen.",
+      "Ångra inte dina handlingar.",
+      "Avundas inte andra, vare sig i medgång eller motgång.",
+      "Hys inget agg mot dig själv eller andra.",
+      "Utforska olika konstarter.",
+      "Lär känna olika yrkens vägar.",
+      "Var uppmärksam även på småsaker.",
+      "Gör ingenting onyttigt."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -966,7 +1158,15 @@ window.SL_WISDOM_DATA = {
       "Който е навсякъде, не е никъде.",
       "Беден е не този, който има малко, а този, който желае повече.",
       "Хората се учат, докато учат другите.",
-      "Страдаме по-често във въображението си, отколкото в действителността."
+      "Страдаме по-често във въображението си, отколкото в действителността.",
+      "Мисли по-малко за себе си и по-дълбоко за света.",
+      "Не съжалявай за постъпките си.",
+      "Не завиждай на другите нито в добро, нито в беда.",
+      "Не таи неприязън към себе си или към другите.",
+      "Опознавай различни изкуства.",
+      "Изучавай пътищата на различните занаяти.",
+      "Обръщай внимание дори на дреболиите.",
+      "Не прави нищо безполезно."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -1006,7 +1206,15 @@ window.SL_WISDOM_DATA = {
       "Hər yerdə olan heç bir yerdə deyil.",
       "Kasıb az şeyi olan deyil, daha çoxunu arzulayandır.",
       "İnsanlar öyrədərkən özləri də öyrənirlər.",
-      "Biz gerçəklikdən daha çox xəyalımızda əzab çəkirik."
+      "Biz gerçəklikdən daha çox xəyalımızda əzab çəkirik.",
+      "Özün haqqında az, dünya haqqında dərindən düşün.",
+      "Əməllərinə görə peşman olma.",
+      "Nə yaxşı, nə pis gündə başqalarına həsəd aparma.",
+      "Nə özünə, nə də başqalarına kin bəsləmə.",
+      "Müxtəlif sənətləri öyrən.",
+      "Fərqli peşələrin yollarını öyrən.",
+      "Kiçik şeylərə belə diqqət yetir.",
+      "Faydasız heç nə etmə."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -1046,7 +1254,15 @@ window.SL_WISDOM_DATA = {
       "无处不在的人，其实无处立足。",
       "贫穷的不是拥有得少的人，而是渴望更多的人。",
       "人在教导他人时也在学习。",
-      "我们在想象中遭受痛苦的次数，比在现实中更多。"
+      "我们在想象中遭受痛苦的次数，比在现实中更多。",
+      "少想自己，深思世间。",
+      "不要为自己的行为后悔。",
+      "无论顺境逆境，都不要嫉妒他人。",
+      "不要怨恨自己，也不要怨恨他人。",
+      "涉猎各种技艺。",
+      "了解不同职业的门道。",
+      "即使是小事也要留心。",
+      "不做无益之事。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -1086,7 +1302,15 @@ window.SL_WISDOM_DATA = {
       "どこにでもいる者は、どこにもいない。",
       "貧しいのは持ち物が少ない者ではなく、さらに多くを欲する者だ。",
       "人は教えることで学ぶ。",
-      "私たちは現実よりも想像の中で苦しむことのほうが多い。"
+      "私たちは現実よりも想像の中で苦しむことのほうが多い。",
+      "身をあさく思、世をふかく思ふ。",
+      "我事において後悔をせず。",
+      "善悪に他をねたむ心なし。",
+      "自他共にうらみかこつ心なし。",
+      "諸藝にさはる所。",
+      "諸職の道を知る事。",
+      "わづかなる事にも氣を付くる事。",
+      "役に立たぬ事をばせざる事。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -1126,7 +1350,15 @@ window.SL_WISDOM_DATA = {
       "어디에나 있는 사람은 어디에도 없다.",
       "가난한 사람은 가진 것이 적은 사람이 아니라 더 많이 원하는 사람이다.",
       "사람은 가르치면서 배운다.",
-      "우리는 현실보다 상상 속에서 더 자주 고통받는다."
+      "우리는 현실보다 상상 속에서 더 자주 고통받는다.",
+      "자신은 작게 생각하고 세상은 깊이 생각하라.",
+      "자신의 행동을 후회하지 마라.",
+      "좋은 일이든 나쁜 일이든 남을 질투하지 마라.",
+      "자신과 남에게 원한을 품지 마라.",
+      "다양한 예술을 탐구하라.",
+      "여러 직업의 길을 배워라.",
+      "작은 일에도 주의를 기울여라.",
+      "쓸모없는 일은 하지 마라."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -1166,7 +1398,15 @@ window.SL_WISDOM_DATA = {
       "מי שנמצא בכל מקום אינו נמצא בשום מקום.",
       "עני אינו מי שיש לו מעט, אלא מי שרוצה יותר.",
       "אנשים לומדים בשעה שהם מלמדים.",
-      "אנו סובלים בדמיון לעיתים קרובות יותר מאשר במציאות."
+      "אנו סובלים בדמיון לעיתים קרובות יותר מאשר במציאות.",
+      "חשוב מעט על עצמך ועמוק על העולם.",
+      "אל תתחרט על מעשיך.",
+      "אל תקנא באחרים, לא בטוב ולא ברע.",
+      "אל תיטור טינה לעצמך או לאחרים.",
+      "חקור אמנויות שונות.",
+      "למד את דרכיהם של מקצועות שונים.",
+      "שים לב אפילו לדברים קטנים.",
+      "אל תעשה דבר חסר תועלת."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -1206,7 +1446,15 @@ window.SL_WISDOM_DATA = {
       "जो हर जगह है, वह कहीं नहीं है।",
       "गरीब वह नहीं जिसके पास कम है, बल्कि वह है जो और अधिक चाहता है।",
       "लोग सिखाते हुए सीखते हैं।",
-      "हम वास्तविकता से अधिक बार कल्पना में कष्ट पाते हैं।"
+      "हम वास्तविकता से अधिक बार कल्पना में कष्ट पाते हैं।",
+      "अपने बारे में कम और संसार के बारे में गहराई से सोचो।",
+      "अपने कर्मों पर पछतावा मत करो।",
+      "सुख या दुःख में दूसरों से ईर्ष्या मत करो।",
+      "न अपने प्रति और न दूसरों के प्रति द्वेष रखो।",
+      "विभिन्न कलाओं को जानो।",
+      "विभिन्न व्यवसायों के तरीके सीखो।",
+      "छोटी बातों पर भी ध्यान दो।",
+      "कोई व्यर्थ काम मत करो।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -1246,7 +1494,15 @@ window.SL_WISDOM_DATA = {
       "Orang yang berada di mana-mana tidak berada di mana pun.",
       "Orang miskin bukanlah yang memiliki sedikit, melainkan yang menginginkan lebih banyak.",
       "Orang belajar ketika mengajar.",
-      "Kita lebih sering menderita dalam bayangan daripada dalam kenyataan."
+      "Kita lebih sering menderita dalam bayangan daripada dalam kenyataan.",
+      "Pikirkan sedikit tentang dirimu dan secara mendalam tentang dunia.",
+      "Jangan menyesali tindakanmu.",
+      "Jangan iri kepada orang lain, baik dalam keberuntungan maupun kemalangan.",
+      "Jangan menyimpan dendam terhadap diri sendiri maupun orang lain.",
+      "Jelajahi berbagai seni.",
+      "Pelajari jalan berbagai profesi.",
+      "Perhatikan bahkan hal-hal kecil.",
+      "Jangan lakukan sesuatu yang sia-sia."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -1286,7 +1542,15 @@ window.SL_WISDOM_DATA = {
       "Người ở khắp nơi thì chẳng ở nơi nào.",
       "Người nghèo không phải là người có ít, mà là người muốn nhiều hơn.",
       "Con người học hỏi khi dạy người khác.",
-      "Ta đau khổ trong tưởng tượng thường xuyên hơn trong thực tế."
+      "Ta đau khổ trong tưởng tượng thường xuyên hơn trong thực tế.",
+      "Hãy nghĩ ít về bản thân và suy ngẫm sâu sắc về thế giới.",
+      "Đừng hối tiếc về hành động của mình.",
+      "Đừng đố kỵ với người khác dù thuận cảnh hay nghịch cảnh.",
+      "Đừng nuôi oán giận với bản thân hay người khác.",
+      "Hãy tìm hiểu nhiều môn nghệ thuật.",
+      "Học hỏi cách làm của các nghề khác nhau.",
+      "Chú ý cả những điều nhỏ nhặt.",
+      "Đừng làm việc vô ích."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -1326,7 +1590,15 @@ window.SL_WISDOM_DATA = {
       "Aliye kila mahali hayupo popote.",
       "Maskini si mwenye vitu vichache, bali anayetaka zaidi.",
       "Watu hujifunza wanapofundisha.",
-      "Tunateseka mara nyingi zaidi katika mawazo kuliko katika uhalisia."
+      "Tunateseka mara nyingi zaidi katika mawazo kuliko katika uhalisia.",
+      "Jifikirie kidogo na ufikirie ulimwengu kwa kina.",
+      "Usijutie matendo yako.",
+      "Usiwaonee wengine wivu katika mema wala mabaya.",
+      "Usijiwekee kinyongo wala kuwawekea wengine.",
+      "Chunguza sanaa mbalimbali.",
+      "Jifunze njia za taaluma mbalimbali.",
+      "Zingatia hata mambo madogo.",
+      "Usifanye jambo lisilo na faida."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -1366,7 +1638,15 @@ window.SL_WISDOM_DATA = {
       "کسی که همه‌جا هست، هیچ‌جا نیست.",
       "فقیر کسی نیست که اندک دارد، بلکه کسی است که بیشتر می‌خواهد.",
       "انسان‌ها هنگام آموزش دادن یاد می‌گیرند.",
-      "ما بیشتر در خیال رنج می‌بریم تا در واقعیت."
+      "ما بیشتر در خیال رنج می‌بریم تا در واقعیت.",
+      "کمتر به خود و عمیق‌تر به جهان بیندیش.",
+      "از اعمال خود پشیمان مباش.",
+      "در خوشی و ناخوشی به دیگران حسد نورز.",
+      "نه از خود و نه از دیگران کینه به دل نگیر.",
+      "هنرهای گوناگون را بشناس.",
+      "راه پیشه‌های گوناگون را بیاموز.",
+      "حتی به امور کوچک توجه کن.",
+      "هیچ کار بیهوده‌ای انجام نده."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -1406,7 +1686,15 @@ window.SL_WISDOM_DATA = {
       "جو ہر جگہ ہے وہ کہیں نہیں ہے۔",
       "غریب وہ نہیں جس کے پاس کم ہے بلکہ وہ ہے جو زیادہ چاہتا ہے۔",
       "لوگ سکھاتے ہوئے خود بھی سیکھتے ہیں۔",
-      "ہم حقیقت کی نسبت تصور میں زیادہ بار تکلیف اٹھاتے ہیں۔"
+      "ہم حقیقت کی نسبت تصور میں زیادہ بار تکلیف اٹھاتے ہیں۔",
+      "اپنے بارے میں کم اور دنیا کے بارے میں گہرائی سے سوچو۔",
+      "اپنے اعمال پر پچھتاوا نہ کرو۔",
+      "خوشی یا مصیبت میں دوسروں سے حسد نہ کرو۔",
+      "نہ اپنے لیے اور نہ دوسروں کے لیے کینہ رکھو۔",
+      "مختلف فنون کو جانو۔",
+      "مختلف پیشوں کے طریقے سیکھو۔",
+      "چھوٹی باتوں پر بھی توجہ دو۔",
+      "کوئی بے فائدہ کام نہ کرو۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -1446,7 +1734,15 @@ window.SL_WISDOM_DATA = {
       "যে সর্বত্র থাকে সে কোথাও থাকে না।",
       "গরিব সে নয় যার অল্প আছে, বরং সে যে আরও বেশি চায়।",
       "শেখাতে শেখাতে মানুষ নিজেও শেখে।",
-      "বাস্তবের চেয়ে কল্পনায় আমরা বেশি বার কষ্ট পাই।"
+      "বাস্তবের চেয়ে কল্পনায় আমরা বেশি বার কষ্ট পাই।",
+      "নিজের কথা কম এবং পৃথিবীর কথা গভীরভাবে ভাবো।",
+      "নিজের কাজের জন্য অনুতাপ করো না।",
+      "সুখে বা দুঃখে অন্যকে ঈর্ষা করো না।",
+      "নিজের বা অন্যের প্রতি ক্ষোভ পুষে রেখো না।",
+      "বিভিন্ন শিল্পকলার সঙ্গে পরিচিত হও।",
+      "বিভিন্ন পেশার পথ শেখো।",
+      "ছোট বিষয়েও মনোযোগ দাও।",
+      "কোনো নিরর্থক কাজ করো না।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -1486,7 +1782,15 @@ window.SL_WISDOM_DATA = {
       "ผู้ที่อยู่ทุกหนแห่งย่อมไม่อยู่ที่ใดเลย",
       "คนจนไม่ใช่คนที่มีน้อย แต่คือคนที่อยากได้มากขึ้น",
       "คนเราเรียนรู้ขณะสอนผู้อื่น",
-      "เราทุกข์ในจินตนาการบ่อยกว่าในความเป็นจริง"
+      "เราทุกข์ในจินตนาการบ่อยกว่าในความเป็นจริง",
+      "คิดถึงตัวเองให้น้อยและคิดถึงโลกให้ลึกซึ้ง",
+      "อย่าเสียใจกับการกระทำของตน",
+      "อย่าอิจฉาผู้อื่นไม่ว่าในยามสุขหรือทุกข์",
+      "อย่าเก็บความขุ่นเคืองต่อตนเองหรือผู้อื่น",
+      "ศึกษาศิลปะแขนงต่าง ๆ",
+      "เรียนรู้วิถีของอาชีพต่าง ๆ",
+      "ใส่ใจแม้แต่เรื่องเล็กน้อย",
+      "อย่าทำสิ่งที่ไร้ประโยชน์"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -1526,7 +1830,15 @@ window.SL_WISDOM_DATA = {
       "Orang yang berada di mana-mana tidak berada di mana pun.",
       "Orang miskin bukan yang memiliki sedikit, tetapi yang menginginkan lebih banyak.",
       "Manusia belajar ketika mengajar.",
-      "Kita lebih kerap menderita dalam bayangan daripada dalam kenyataan."
+      "Kita lebih kerap menderita dalam bayangan daripada dalam kenyataan.",
+      "Fikirkan dirimu sedikit dan renungkan dunia secara mendalam.",
+      "Jangan sesali perbuatanmu.",
+      "Jangan iri terhadap orang lain dalam suka atau duka.",
+      "Jangan simpan dendam terhadap diri sendiri atau orang lain.",
+      "Terokai pelbagai seni.",
+      "Pelajari jalan pelbagai pekerjaan.",
+      "Beri perhatian walaupun pada perkara kecil.",
+      "Jangan lakukan sesuatu yang sia-sia."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -1566,7 +1878,15 @@ window.SL_WISDOM_DATA = {
       "Ang nasa lahat ng lugar ay wala sa anumang lugar.",
       "Hindi mahirap ang may kakaunti, kundi ang naghahangad ng higit pa.",
       "Natututo ang mga tao habang nagtuturo.",
-      "Mas madalas tayong nagdurusa sa imahinasyon kaysa sa realidad."
+      "Mas madalas tayong nagdurusa sa imahinasyon kaysa sa realidad.",
+      "Isipin nang kaunti ang sarili at pag-isipan nang malalim ang mundo.",
+      "Huwag pagsisihan ang iyong mga gawa.",
+      "Huwag mainggit sa iba sa ginhawa man o hirap.",
+      "Huwag magkimkim ng sama ng loob sa sarili o sa iba.",
+      "Tuklasin ang iba't ibang sining.",
+      "Pag-aralan ang mga paraan ng iba't ibang hanapbuhay.",
+      "Bigyang-pansin kahit ang maliliit na bagay.",
+      "Huwag gumawa ng anumang walang kabuluhan."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -1606,7 +1926,15 @@ window.SL_WISDOM_DATA = {
       "Den som er overalt, er ingen steder.",
       "Fattig er ikke den som har lite, men den som ønsker mer.",
       "Mennesker lærer mens de underviser.",
-      "Vi lider oftere i fantasien enn i virkeligheten."
+      "Vi lider oftere i fantasien enn i virkeligheten.",
+      "Tenk lite på deg selv og dypt på verden.",
+      "Angre ikke på handlingene dine.",
+      "Misunn ikke andre, verken i medgang eller motgang.",
+      "Bær ikke nag til deg selv eller andre.",
+      "Utforsk ulike kunstarter.",
+      "Lær veiene til ulike yrker.",
+      "Vær oppmerksom selv på småting.",
+      "Gjør ingenting unyttig."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -1646,7 +1974,15 @@ window.SL_WISDOM_DATA = {
       "Den, der er overalt, er ingen steder.",
       "Fattig er ikke den, der har lidt, men den, der ønsker mere.",
       "Mennesker lærer, mens de underviser.",
-      "Vi lider oftere i fantasien end i virkeligheden."
+      "Vi lider oftere i fantasien end i virkeligheden.",
+      "Tænk lidt på dig selv og dybt over verden.",
+      "Fortryd ikke dine handlinger.",
+      "Misund ikke andre, hverken i medgang eller modgang.",
+      "Bær ikke nag til dig selv eller andre.",
+      "Udforsk forskellige kunstarter.",
+      "Lær forskellige fags veje at kende.",
+      "Vær opmærksom selv på småting.",
+      "Gør intet unyttigt."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -1686,7 +2022,15 @@ window.SL_WISDOM_DATA = {
       "Joka on kaikkialla, ei ole missään.",
       "Köyhä ei ole se, jolla on vähän, vaan se, joka haluaa enemmän.",
       "Ihmiset oppivat opettaessaan.",
-      "Kärsimme useammin mielikuvituksessamme kuin todellisuudessa."
+      "Kärsimme useammin mielikuvituksessamme kuin todellisuudessa.",
+      "Ajattele itseäsi vähän ja maailmaa syvällisesti.",
+      "Älä kadu tekojasi.",
+      "Älä kadehdi muita myötä- äläkä vastoinkäymisissä.",
+      "Älä kanna kaunaa itseäsi tai muita kohtaan.",
+      "Tutustu erilaisiin taiteisiin.",
+      "Opi eri ammattien toimintatavat.",
+      "Kiinnitä huomiota pieniinkin asioihin.",
+      "Älä tee mitään hyödytöntä."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -1726,7 +2070,15 @@ window.SL_WISDOM_DATA = {
       "Ко је свуда, није нигде.",
       "Сиромашан није онај ко мало има, већ онај ко жели више.",
       "Људи уче док подучавају друге.",
-      "Чешће патимо у машти него у стварности."
+      "Чешће патимо у машти него у стварности.",
+      "Мисли мало о себи, а дубоко о свету.",
+      "Не жали због својих поступака.",
+      "Не завиди другима ни у срећи ни у несрећи.",
+      "Не гаји озлојеђеност ни према себи ни према другима.",
+      "Упознај различите уметности.",
+      "Учи путеве различитих заната.",
+      "Обрати пажњу чак и на ситнице.",
+      "Не чини ништа бескорисно."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -1766,7 +2118,15 @@ window.SL_WISDOM_DATA = {
       "He who is everywhere is nowhere.",
       "It is not the man who has little, but the man who desires more, who is poor.",
       "People learn while they teach.",
-      "We suffer more often in imagination than in reality."
+      "We suffer more often in imagination than in reality.",
+      "Think little of yourself and deeply of the world.",
+      "Do not regret your actions.",
+      "Do not envy others, whether in good or bad fortune.",
+      "Harbor resentment neither toward yourself nor toward others.",
+      "Explore the various arts.",
+      "Learn the ways of different professions.",
+      "Pay attention even to small matters.",
+      "Do nothing useless."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -1806,7 +2166,15 @@ window.SL_WISDOM_DATA = {
       "Хто скрізь, той ніде.",
       "Бідний не той, хто мало має, а той, хто прагне більшого.",
       "Навчаючи інших, люди самі вчаться.",
-      "Ми частіше страждаємо в уяві, ніж у дійсності."
+      "Ми частіше страждаємо в уяві, ніж у дійсності.",
+      "Менше думай про себе, глибше — про світ.",
+      "Не шкодуй про свої вчинки.",
+      "Не заздри іншим ні в добрі, ні в біді.",
+      "Не плекай образ ні на себе, ні на інших.",
+      "Пізнавай різні мистецтва.",
+      "Вивчай шляхи різних ремесел.",
+      "Звертай увагу навіть на дрібниці.",
+      "Не роби нічого марного."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -1846,7 +2214,15 @@ window.SL_WISDOM_DATA = {
       "Кто везде, тот нигде.",
       "Беден не тот, кто мало имеет, а тот, кто желает большего.",
       "Обучая других, люди учатся сами.",
-      "Мы чаще страдаем в воображении, чем в действительности."
+      "Мы чаще страдаем в воображении, чем в действительности.",
+      "Меньше думай о себе, глубже — о мире.",
+      "Не сожалей о своих поступках.",
+      "Не завидуй другим ни в добрые, ни в трудные времена.",
+      "Не таи обиды ни на себя, ни на других.",
+      "Познавай различные искусства.",
+      "Изучай пути разных ремёсел.",
+      "Обращай внимание даже на мелочи.",
+      "Не делай ничего бесполезного."
     ]
   }
 };
