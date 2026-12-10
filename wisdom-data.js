@@ -1245,6 +1245,68 @@ window.SL_WISDOM_DATA = {
       "lang": "en",
       "original": "Rest is part of progress.",
       "kind": "aphorism"
+    },
+    {
+      "id": 179,
+      "lang": "en",
+      "original": "Folk belief: a horseshoe brings good luck.",
+      "kind": "omen"
+    },
+    {
+      "id": 180,
+      "lang": "en",
+      "original": "Folk belief: a four-leaf clover brings good luck.",
+      "kind": "omen"
+    },
+    {
+      "id": 181,
+      "lang": "en",
+      "original": "Brevity is the soul of wit.",
+      "kind": "quote",
+      "author": "William Shakespeare · Hamlet, Act II, Scene II"
+    },
+    {
+      "id": 182,
+      "lang": "en",
+      "original": "The course of true love never did run smooth.",
+      "kind": "quote",
+      "author": "William Shakespeare · A Midsummer Night’s Dream, Act I, Scene I"
+    },
+    {
+      "id": 183,
+      "lang": "en",
+      "original": "A watched pot never boils.",
+      "kind": "proverb"
+    },
+    {
+      "id": 184,
+      "lang": "en",
+      "original": "Make hay while the sun shines.",
+      "kind": "proverb"
+    },
+    {
+      "id": 185,
+      "lang": "en",
+      "original": "Many hands make light work.",
+      "kind": "proverb"
+    },
+    {
+      "id": 186,
+      "lang": "en",
+      "original": "Give kindness a place in every day.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 187,
+      "lang": "en",
+      "original": "A boundary can be an act of care.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 188,
+      "lang": "en",
+      "original": "A small step is still progress.",
+      "kind": "aphorism"
     }
   ],
   "translations": {
@@ -1426,7 +1488,17 @@ window.SL_WISDOM_DATA = {
       "Przeprosiny są początkiem naprawy.",
       "Nie zamieniaj bólu w okrucieństwo.",
       "Hojność mierzy się troską, nie ceną.",
-      "Odpoczynek jest częścią postępu."
+      "Odpoczynek jest częścią postępu.",
+      "Ludowe wierzenie: podkowa przynosi szczęście.",
+      "Ludowe wierzenie: czterolistna koniczyna przynosi szczęście.",
+      "Zwięzłość jest duszą dowcipu.",
+      "Droga prawdziwej miłości nigdy nie była gładka.",
+      "Pilnowany garnek nigdy nie wrze.",
+      "Koś siano, póki świeci słońce.",
+      "Wiele rąk ułatwia pracę.",
+      "Każdego dnia znajdź miejsce na dobroć.",
+      "Wyznaczenie granicy może być wyrazem troski.",
+      "Mały krok to także postęp."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -1606,7 +1678,17 @@ window.SL_WISDOM_DATA = {
       "Eine Entschuldigung ist der Anfang der Wiedergutmachung.",
       "Verwandle Schmerz nicht in Grausamkeit.",
       "Großzügigkeit misst sich an Fürsorge, nicht am Preis.",
-      "Erholung ist Teil des Fortschritts."
+      "Erholung ist Teil des Fortschritts.",
+      "Volksglaube: Ein Hufeisen bringt Glück.",
+      "Volksglaube: Ein vierblättriges Kleeblatt bringt Glück.",
+      "Kürze ist die Seele des Witzes.",
+      "Der Weg wahrer Liebe verlief nie glatt.",
+      "Ein beobachteter Topf kocht nie.",
+      "Mach Heu, solange die Sonne scheint.",
+      "Viele Hände machen leichte Arbeit.",
+      "Gib der Güte jeden Tag Raum.",
+      "Eine Grenze zu setzen kann Fürsorge sein.",
+      "Auch ein kleiner Schritt ist Fortschritt."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -1786,7 +1868,17 @@ window.SL_WISDOM_DATA = {
       "الاعتذار بداية الإصلاح.",
       "لا تحوّل الألم إلى قسوة.",
       "يُقاس الكرم بالاهتمام لا بالثمن.",
-      "الراحة جزء من التقدم."
+      "الراحة جزء من التقدم.",
+      "معتقد شعبي: حدوة الحصان تجلب الحظ السعيد.",
+      "معتقد شعبي: البرسيم ذو الأوراق الأربع يجلب الحظ السعيد.",
+      "الإيجاز روح الظرف.",
+      "لم يكن طريق الحب الحقيقي سهلاً قط.",
+      "القدر الذي تراقبه لا يغلي أبداً.",
+      "احصد التبن ما دامت الشمس مشرقة.",
+      "كثرة الأيدي تخفف العمل.",
+      "اجعل للطف مكاناً في كل يوم.",
+      "قد يكون وضع الحدود تعبيراً عن الاهتمام.",
+      "الخطوة الصغيرة تقدم أيضاً."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -1966,7 +2058,17 @@ window.SL_WISDOM_DATA = {
       "Les excuses sont le début de la réparation.",
       "Ne transforme pas la douleur en cruauté.",
       "La générosité se mesure à l’attention, non au prix.",
-      "Le repos fait partie du progrès."
+      "Le repos fait partie du progrès.",
+      "Croyance populaire : un fer à cheval porte bonheur.",
+      "Croyance populaire : un trèfle à quatre feuilles porte bonheur.",
+      "La brièveté est l’âme de l’esprit.",
+      "Le chemin du véritable amour n’a jamais été sans obstacles.",
+      "Une casserole qu’on surveille ne bout jamais.",
+      "Fais les foins tant que le soleil brille.",
+      "De nombreuses mains allègent le travail.",
+      "Fais une place à la bonté chaque jour.",
+      "Poser une limite peut être un acte de bienveillance.",
+      "Un petit pas est aussi un progrès."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -2146,7 +2248,17 @@ window.SL_WISDOM_DATA = {
       "Una disculpa es el comienzo de la reparación.",
       "No conviertas el dolor en crueldad.",
       "La generosidad se mide por el cuidado, no por el precio.",
-      "El descanso es parte del progreso."
+      "El descanso es parte del progreso.",
+      "Creencia popular: una herradura trae buena suerte.",
+      "Creencia popular: un trébol de cuatro hojas trae buena suerte.",
+      "La brevedad es el alma del ingenio.",
+      "El camino del amor verdadero nunca fue fácil.",
+      "Una olla vigilada nunca hierve.",
+      "Haz heno mientras brille el sol.",
+      "Muchas manos alivian el trabajo.",
+      "Haz espacio para la bondad cada día.",
+      "Poner un límite puede ser un acto de cuidado.",
+      "Un pequeño paso también es progreso."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -2326,7 +2438,17 @@ window.SL_WISDOM_DATA = {
       "Le scuse sono l’inizio della riparazione.",
       "Non trasformare il dolore in crudeltà.",
       "La generosità si misura con la cura, non con il prezzo.",
-      "Il riposo fa parte del progresso."
+      "Il riposo fa parte del progresso.",
+      "Credenza popolare: un ferro di cavallo porta fortuna.",
+      "Credenza popolare: un quadrifoglio porta fortuna.",
+      "La brevità è l’anima dell’arguzia.",
+      "Il cammino del vero amore non è mai stato facile.",
+      "Una pentola sorvegliata non bolle mai.",
+      "Fai il fieno finché splende il sole.",
+      "Molte mani alleggeriscono il lavoro.",
+      "Fai spazio alla gentilezza ogni giorno.",
+      "Porre un limite può essere un gesto di cura.",
+      "Anche un piccolo passo è un progresso."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -2506,7 +2628,17 @@ window.SL_WISDOM_DATA = {
       "Um pedido de desculpa é o começo da reparação.",
       "Não transformes a dor em crueldade.",
       "A generosidade mede-se pelo cuidado, não pelo preço.",
-      "O descanso faz parte do progresso."
+      "O descanso faz parte do progresso.",
+      "Crença popular: uma ferradura traz boa sorte.",
+      "Crença popular: um trevo de quatro folhas traz boa sorte.",
+      "A brevidade é a alma da graça.",
+      "O caminho do amor verdadeiro nunca foi fácil.",
+      "Uma panela vigiada nunca ferve.",
+      "Faz feno enquanto o sol brilha.",
+      "Muitas mãos tornam o trabalho mais leve.",
+      "Dá espaço à bondade todos os dias.",
+      "Estabelecer um limite pode ser um ato de cuidado.",
+      "Um pequeno passo também é progresso."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -2686,7 +2818,17 @@ window.SL_WISDOM_DATA = {
       "Scuzele sunt începutul îndreptării.",
       "Nu transforma durerea în cruzime.",
       "Generozitatea se măsoară prin grijă, nu prin preț.",
-      "Odihna face parte din progres."
+      "Odihna face parte din progres.",
+      "Credință populară: potcoava aduce noroc.",
+      "Credință populară: trifoiul cu patru foi aduce noroc.",
+      "Concizia este sufletul spiritului.",
+      "Drumul iubirii adevărate nu a fost niciodată neted.",
+      "Oala supravegheată nu fierbe niciodată.",
+      "Fă fân cât timp strălucește soarele.",
+      "Multe mâini ușurează munca.",
+      "Fă loc bunătății în fiecare zi.",
+      "Stabilirea unei limite poate fi un gest de grijă.",
+      "Un pas mic este tot un progres."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -2866,7 +3008,17 @@ window.SL_WISDOM_DATA = {
       "Ներողություն խնդրելը շտկման սկիզբն է։",
       "Ցավը մի վերածիր դաժանության։",
       "Առատաձեռնությունը չափվում է հոգատարությամբ, ոչ թե գնով։",
-      "Հանգիստը առաջընթացի մաս է։"
+      "Հանգիստը առաջընթացի մաս է։",
+      "Ժողովրդական հավատալիք․ պայտը հաջողություն է բերում։",
+      "Ժողովրդական հավատալիք․ քառատերև երեքնուկը հաջողություն է բերում։",
+      "Հակիրճությունը սրամտության հոգին է։",
+      "Իսկական սիրո ճանապարհը երբեք հարթ չի եղել։",
+      "Անընդհատ հետևած կաթսան երբեք չի եռում։",
+      "Խոտ հնձիր, քանի դեռ արևը շողում է։",
+      "Շատ ձեռքեր թեթևացնում են աշխատանքը։",
+      "Ամեն օր տեղ հատկացրու բարությանը։",
+      "Սահման դնելը կարող է հոգատարության դրսևորում լինել։",
+      "Փոքր քայլն էլ առաջընթաց է։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -3046,7 +3198,17 @@ window.SL_WISDOM_DATA = {
       "ბოდიში გამოსწორების დასაწყისია.",
       "ნუ გადააქცევ ტკივილს სისასტიკედ.",
       "გულუხვობა მზრუნველობით იზომება და არა ფასით.",
-      "დასვენება წინსვლის ნაწილია."
+      "დასვენება წინსვლის ნაწილია.",
+      "ხალხური რწმენა: ნალი იღბალს მოაქვს.",
+      "ხალხური რწმენა: ოთხფოთოლა სამყურა იღბალს მოაქვს.",
+      "ლაკონიურობა მახვილგონიერების სულია.",
+      "ნამდვილი სიყვარულის გზა არასოდეს ყოფილა იოლი.",
+      "ქოთანი, რომელსაც გამუდმებით უყურებ, არ დუღდება.",
+      "თივა დაამზადე, სანამ მზე ანათებს.",
+      "ბევრი ხელი შრომას ამსუბუქებს.",
+      "ყოველდღე დაუთმე ადგილი სიკეთეს.",
+      "საზღვრის დაწესება შეიძლება ზრუნვის გამოხატულება იყოს.",
+      "პატარა ნაბიჯიც წინსვლაა."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -3226,7 +3388,17 @@ window.SL_WISDOM_DATA = {
       "Özür, telafinin başlangıcıdır.",
       "Acıyı zalimliğe dönüştürme.",
       "Cömertlik fiyatla değil, özenle ölçülür.",
-      "Dinlenmek ilerlemenin bir parçasıdır."
+      "Dinlenmek ilerlemenin bir parçasıdır.",
+      "Halk inanışı: At nalı şans getirir.",
+      "Halk inanışı: Dört yapraklı yonca şans getirir.",
+      "Kısalık, nüktedanlığın ruhudur.",
+      "Gerçek aşkın yolu hiçbir zaman pürüzsüz olmadı.",
+      "Başında beklenen tencere bir türlü kaynamaz.",
+      "Güneş varken samanını hazırla.",
+      "Çok el işi hafifletir.",
+      "Her gün iyiliğe yer aç.",
+      "Sınır koymak bir özen göstergesi olabilir.",
+      "Küçük bir adım da ilerlemedir."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -3406,7 +3578,17 @@ window.SL_WISDOM_DATA = {
       "Η συγγνώμη είναι η αρχή της επανόρθωσης.",
       "Μη μετατρέπεις τον πόνο σε σκληρότητα.",
       "Η γενναιοδωρία μετριέται με τη φροντίδα, όχι με την τιμή.",
-      "Η ξεκούραση είναι μέρος της προόδου."
+      "Η ξεκούραση είναι μέρος της προόδου.",
+      "Λαϊκή δοξασία: το πέταλο φέρνει τύχη.",
+      "Λαϊκή δοξασία: το τετράφυλλο τριφύλλι φέρνει τύχη.",
+      "Η συντομία είναι η ψυχή της ευφυολογίας.",
+      "Ο δρόμος της αληθινής αγάπης δεν ήταν ποτέ ομαλός.",
+      "Η κατσαρόλα που παρακολουθείς δεν βράζει ποτέ.",
+      "Φτιάξε σανό όσο λάμπει ο ήλιος.",
+      "Πολλά χέρια κάνουν τη δουλειά ελαφρύτερη.",
+      "Κάνε χώρο για την καλοσύνη κάθε μέρα.",
+      "Το να θέτεις όρια μπορεί να είναι πράξη φροντίδας.",
+      "Ένα μικρό βήμα είναι κι αυτό πρόοδος."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -3586,7 +3768,17 @@ window.SL_WISDOM_DATA = {
       "Een verontschuldiging is het begin van herstel.",
       "Verander pijn niet in wreedheid.",
       "Vrijgevigheid meet je aan zorg, niet aan prijs.",
-      "Rust is onderdeel van vooruitgang."
+      "Rust is onderdeel van vooruitgang.",
+      "Volksgeloof: een hoefijzer brengt geluk.",
+      "Volksgeloof: een klavertjevier brengt geluk.",
+      "Beknoptheid is de ziel van geestigheid.",
+      "Het pad van ware liefde verliep nooit zonder hindernissen.",
+      "Een pan waarop je blijft letten, kookt nooit.",
+      "Maak hooi zolang de zon schijnt.",
+      "Vele handen maken licht werk.",
+      "Maak elke dag ruimte voor vriendelijkheid.",
+      "Een grens stellen kan een daad van zorg zijn.",
+      "Een kleine stap is ook vooruitgang."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -3766,7 +3958,17 @@ window.SL_WISDOM_DATA = {
       "Omluva je začátkem nápravy.",
       "Neproměňuj bolest v krutost.",
       "Štědrost se měří péčí, nikoli cenou.",
-      "Odpočinek je součástí pokroku."
+      "Odpočinek je součástí pokroku.",
+      "Lidová pověra: podkova přináší štěstí.",
+      "Lidová pověra: čtyřlístek přináší štěstí.",
+      "Stručnost je duší vtipu.",
+      "Cesta pravé lásky nikdy nebyla hladká.",
+      "Hlídaný hrnec nikdy nevzkypí.",
+      "Suš seno, dokud svítí slunce.",
+      "Mnoho rukou ulehčuje práci.",
+      "Každý den udělej místo laskavosti.",
+      "Stanovení hranice může být projevem péče.",
+      "I malý krok je pokrok."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -3946,7 +4148,17 @@ window.SL_WISDOM_DATA = {
       "Ospravedlnenie je začiatkom nápravy.",
       "Nepremieňaj bolesť na krutosť.",
       "Štedrosť sa meria starostlivosťou, nie cenou.",
-      "Oddych je súčasťou pokroku."
+      "Oddych je súčasťou pokroku.",
+      "Ľudová povera: podkova prináša šťastie.",
+      "Ľudová povera: štvorlístok prináša šťastie.",
+      "Stručnosť je dušou vtipu.",
+      "Cesta pravej lásky nikdy nebola hladká.",
+      "Sledovaný hrniec nikdy nezovrie.",
+      "Suš seno, kým svieti slnko.",
+      "Veľa rúk uľahčuje prácu.",
+      "Každý deň urob miesto láskavosti.",
+      "Stanovenie hranice môže byť prejavom starostlivosti.",
+      "Aj malý krok je pokrok."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -4126,7 +4338,17 @@ window.SL_WISDOM_DATA = {
       "A bocsánatkérés a jóvátétel kezdete.",
       "Ne változtasd a fájdalmat kegyetlenséggé.",
       "A nagylelkűséget a törődés méri, nem az ár.",
-      "A pihenés a fejlődés része."
+      "A pihenés a fejlődés része.",
+      "Néphit: a patkó szerencsét hoz.",
+      "Néphit: a négylevelű lóhere szerencsét hoz.",
+      "A tömörség a szellemesség lelke.",
+      "Az igaz szerelem útja sosem volt sima.",
+      "A figyelt fazék sosem forr fel.",
+      "Készíts szénát, amíg süt a nap.",
+      "Sok kéz megkönnyíti a munkát.",
+      "Mindennap adj helyet a kedvességnek.",
+      "A határok meghúzása a törődés jele is lehet.",
+      "A kis lépés is haladás."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -4306,7 +4528,17 @@ window.SL_WISDOM_DATA = {
       "En ursäkt är början på gottgörelse.",
       "Förvandla inte smärta till grymhet.",
       "Generositet mäts i omtanke, inte i pris.",
-      "Vila är en del av framstegen."
+      "Vila är en del av framstegen.",
+      "Folktro: en hästsko ger tur.",
+      "Folktro: en fyrklöver ger tur.",
+      "Korthet är kvickhetens själ.",
+      "Den sanna kärlekens väg har aldrig varit jämn.",
+      "En bevakad kastrull kokar aldrig.",
+      "Bärga hö medan solen skiner.",
+      "Många händer gör arbetet lätt.",
+      "Ge vänlighet utrymme varje dag.",
+      "Att sätta en gräns kan vara en omsorgshandling.",
+      "Ett litet steg är också framsteg."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -4486,7 +4718,17 @@ window.SL_WISDOM_DATA = {
       "Извинението е начало на поправянето.",
       "Не превръщай болката в жестокост.",
       "Щедростта се измерва с грижа, а не с цена.",
-      "Почивката е част от напредъка."
+      "Почивката е част от напредъка.",
+      "Народно поверие: подковата носи късмет.",
+      "Народно поверие: четирилистната детелина носи късмет.",
+      "Краткостта е душата на остроумието.",
+      "Пътят на истинската любов никога не е бил гладък.",
+      "Тенджерата, която наблюдаваш, никога не завира.",
+      "Прави сено, докато грее слънцето.",
+      "Много ръце облекчават труда.",
+      "Всеки ден намирай място за добротата.",
+      "Поставянето на граница може да бъде проява на грижа.",
+      "Малката крачка също е напредък."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -4666,7 +4908,17 @@ window.SL_WISDOM_DATA = {
       "Üzr istəmək düzəlişin başlanğıcıdır.",
       "Ağrını qəddarlığa çevirmə.",
       "Səxavət qiymətlə deyil, qayğı ilə ölçülür.",
-      "İstirahət tərəqqinin bir hissəsidir."
+      "İstirahət tərəqqinin bir hissəsidir.",
+      "Xalq inancı: at nalı uğur gətirir.",
+      "Xalq inancı: dördyarpaqlı yonca uğur gətirir.",
+      "Yığcamlıq hazırcavablığın ruhudur.",
+      "Əsl sevginin yolu heç vaxt hamar olmayıb.",
+      "Gözlədiyin qazan heç qaynamır.",
+      "Günəş parlayarkən otunu biç.",
+      "Çox əl işi yüngülləşdirir.",
+      "Hər gün xeyirxahlığa yer ayır.",
+      "Sərhəd qoymaq qayğı ifadəsi ola bilər.",
+      "Kiçik addım da irəliləyişdir."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -4846,7 +5098,17 @@ window.SL_WISDOM_DATA = {
       "道歉是弥补过错的开始。",
       "不要把痛苦变成残忍。",
       "慷慨的价值在于关怀，而非价格。",
-      "休息是进步的一部分。"
+      "休息是进步的一部分。",
+      "民间信仰：马蹄铁能带来好运。",
+      "民间信仰：四叶草能带来好运。",
+      "简洁是机智的灵魂。",
+      "真爱的道路从来不是一帆风顺的。",
+      "盯着锅看，水总也不开。",
+      "趁阳光明媚时晒干草。",
+      "人多力量大。",
+      "每天为善意留出一点空间。",
+      "设立界限也可以是一种关爱。",
+      "小小的一步也是进步。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -5026,7 +5288,17 @@ window.SL_WISDOM_DATA = {
       "謝罪は償いの始まりだ。",
       "痛みを残酷さに変えてはならない。",
       "寛大さは値段ではなく思いやりで測られる。",
-      "休息は前進の一部だ。"
+      "休息は前進の一部だ。",
+      "民間の言い伝え：馬の蹄鉄は幸運をもたらす。",
+      "民間の言い伝え：四つ葉のクローバーは幸運をもたらす。",
+      "簡潔さは機知の魂である。",
+      "真実の愛の道は決して平坦ではなかった。",
+      "見つめている鍋はなかなか沸かない。",
+      "日が照っているうちに干し草を作れ。",
+      "多くの手があれば仕事は楽になる。",
+      "毎日の中に優しさの居場所を作ろう。",
+      "境界線を引くことも思いやりになり得る。",
+      "小さな一歩も前進である。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -5206,7 +5478,17 @@ window.SL_WISDOM_DATA = {
       "사과는 바로잡는 일의 시작이다.",
       "고통을 잔인함으로 바꾸지 마라.",
       "너그러움은 가격이 아니라 배려로 측정된다.",
-      "휴식은 발전의 일부다."
+      "휴식은 발전의 일부다.",
+      "민간 속신: 말굽은 행운을 가져온다.",
+      "민간 속신: 네잎클로버는 행운을 가져온다.",
+      "간결함은 재치의 영혼이다.",
+      "진실한 사랑의 길은 결코 순탄하지 않았다.",
+      "지켜보는 냄비는 좀처럼 끓지 않는다.",
+      "햇빛이 비칠 때 건초를 만들어라.",
+      "손이 많으면 일이 가벼워진다.",
+      "매일 친절을 위한 자리를 마련하라.",
+      "경계를 세우는 것도 배려일 수 있다.",
+      "작은 한 걸음도 발전이다."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -5386,7 +5668,17 @@ window.SL_WISDOM_DATA = {
       "התנצלות היא תחילת התיקון.",
       "אל תהפוך כאב לאכזריות.",
       "נדיבות נמדדת באכפתיות, לא במחיר.",
-      "מנוחה היא חלק מההתקדמות."
+      "מנוחה היא חלק מההתקדמות.",
+      "אמונה עממית: פרסת סוס מביאה מזל טוב.",
+      "אמונה עממית: תלתן בעל ארבעה עלים מביא מזל טוב.",
+      "הקיצור הוא נשמת השנינות.",
+      "דרכה של אהבת אמת מעולם לא הייתה חלקה.",
+      "סיר שמביטים בו אינו רותח לעולם.",
+      "הכן חציר כל עוד השמש זורחת.",
+      "ידיים רבות מקלות את העבודה.",
+      "פנה מקום לטוב לב בכל יום.",
+      "הצבת גבול יכולה להיות מעשה של אכפתיות.",
+      "גם צעד קטן הוא התקדמות."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -5566,7 +5858,17 @@ window.SL_WISDOM_DATA = {
       "माफ़ी माँगना सुधार की शुरुआत है।",
       "दर्द को क्रूरता में मत बदलो।",
       "उदारता की माप परवाह से होती है, कीमत से नहीं।",
-      "विश्राम प्रगति का हिस्सा है।"
+      "विश्राम प्रगति का हिस्सा है।",
+      "लोकमान्यता: घोड़े की नाल सौभाग्य लाती है।",
+      "लोकमान्यता: चार पत्तियों वाला क्लोवर सौभाग्य लाता है।",
+      "संक्षिप्तता वाक्चातुर्य की आत्मा है।",
+      "सच्चे प्रेम की राह कभी आसान नहीं रही।",
+      "जिस बर्तन को देखते रहते हैं, वह कभी नहीं उबलता।",
+      "धूप रहते घास सुखा लो।",
+      "अनेक हाथ काम को आसान बनाते हैं।",
+      "हर दिन दयालुता के लिए जगह बनाओ।",
+      "सीमा तय करना भी परवाह का एक रूप हो सकता है।",
+      "छोटा कदम भी प्रगति है।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -5746,7 +6048,17 @@ window.SL_WISDOM_DATA = {
       "Permintaan maaf adalah awal perbaikan.",
       "Jangan ubah rasa sakit menjadi kekejaman.",
       "Kemurahan hati diukur dari kepedulian, bukan harga.",
-      "Istirahat adalah bagian dari kemajuan."
+      "Istirahat adalah bagian dari kemajuan.",
+      "Kepercayaan rakyat: tapal kuda membawa keberuntungan.",
+      "Kepercayaan rakyat: semanggi berdaun empat membawa keberuntungan.",
+      "Keringkasan adalah jiwa kecerdikan.",
+      "Jalan cinta sejati tidak pernah mulus.",
+      "Panci yang terus diawasi tak kunjung mendidih.",
+      "Buatlah jerami selagi matahari bersinar.",
+      "Banyak tangan meringankan pekerjaan.",
+      "Berilah ruang bagi kebaikan setiap hari.",
+      "Menetapkan batas bisa menjadi bentuk kepedulian.",
+      "Langkah kecil pun merupakan kemajuan."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -5926,7 +6238,17 @@ window.SL_WISDOM_DATA = {
       "Lời xin lỗi là khởi đầu của việc sửa sai.",
       "Đừng biến nỗi đau thành sự tàn nhẫn.",
       "Sự rộng lượng được đo bằng sự quan tâm, không phải giá tiền.",
-      "Nghỉ ngơi là một phần của tiến bộ."
+      "Nghỉ ngơi là một phần của tiến bộ.",
+      "Tín ngưỡng dân gian: móng ngựa mang lại may mắn.",
+      "Tín ngưỡng dân gian: cỏ bốn lá mang lại may mắn.",
+      "Sự ngắn gọn là linh hồn của óc dí dỏm.",
+      "Con đường tình yêu đích thực chưa bao giờ bằng phẳng.",
+      "Nồi nước bị nhìn chằm chằm mãi chẳng sôi.",
+      "Hãy phơi cỏ khô khi trời còn nắng.",
+      "Nhiều bàn tay làm nhẹ công việc.",
+      "Hãy dành chỗ cho lòng tốt mỗi ngày.",
+      "Đặt ra giới hạn cũng có thể là một cách quan tâm.",
+      "Một bước nhỏ vẫn là tiến bộ."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -6106,7 +6428,17 @@ window.SL_WISDOM_DATA = {
       "Kuomba msamaha ni mwanzo wa kurekebisha makosa.",
       "Usigeuze maumivu kuwa ukatili.",
       "Ukarimu hupimwa kwa kujali, si bei.",
-      "Mapumziko ni sehemu ya maendeleo."
+      "Mapumziko ni sehemu ya maendeleo.",
+      "Imani ya jadi: kiatu cha farasi huleta bahati nzuri.",
+      "Imani ya jadi: mmea wa karafuu wenye majani manne huleta bahati nzuri.",
+      "Ufupi ndio roho ya ucheshi wa busara.",
+      "Njia ya upendo wa kweli haijawahi kuwa nyororo.",
+      "Sufuria unayoitazama kila wakati haichemki kamwe.",
+      "Tengeneza nyasi kavu jua linapowaka.",
+      "Mikono mingi hurahisisha kazi.",
+      "Tenga nafasi ya wema kila siku.",
+      "Kuweka mipaka kunaweza kuwa tendo la kujali.",
+      "Hatua ndogo pia ni maendeleo."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -6286,7 +6618,17 @@ window.SL_WISDOM_DATA = {
       "عذرخواهی آغاز جبران است.",
       "درد را به بی‌رحمی تبدیل نکن.",
       "سخاوت با توجه و مراقبت سنجیده می‌شود، نه قیمت.",
-      "استراحت بخشی از پیشرفت است."
+      "استراحت بخشی از پیشرفت است.",
+      "باور عامیانه: نعل اسب خوش‌شانسی می‌آورد.",
+      "باور عامیانه: شبدر چهاربرگ خوش‌شانسی می‌آورد.",
+      "ایجاز جانِ نکته‌سنجی است.",
+      "راه عشق حقیقی هرگز هموار نبوده است.",
+      "دیگی که چشم از آن برنمی‌داری هرگز نمی‌جوشد.",
+      "تا خورشید می‌تابد علف را خشک کن.",
+      "دست‌های بسیار کار را سبک می‌کنند.",
+      "هر روز جایی برای مهربانی باز کن.",
+      "تعیین مرز می‌تواند نشانهٔ مراقبت باشد.",
+      "گامی کوچک نیز پیشرفت است."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -6466,7 +6808,17 @@ window.SL_WISDOM_DATA = {
       "معافی مانگنا اصلاح کی ابتدا ہے۔",
       "درد کو سنگ دلی میں نہ بدلو۔",
       "سخاوت کی پیمائش خیال رکھنے سے ہوتی ہے، قیمت سے نہیں۔",
-      "آرام ترقی کا حصہ ہے۔"
+      "آرام ترقی کا حصہ ہے۔",
+      "لوک عقیدہ: گھوڑے کی نعل خوش قسمتی لاتی ہے۔",
+      "لوک عقیدہ: چار پتوں والا شبدر خوش قسمتی لاتا ہے۔",
+      "اختصار بذلہ سنجی کی روح ہے۔",
+      "سچی محبت کا راستہ کبھی ہموار نہیں رہا۔",
+      "جس دیگچی پر نظر رکھو وہ کبھی نہیں ابلتی۔",
+      "دھوپ میں گھاس سکھا لو۔",
+      "زیادہ ہاتھ کام کو آسان بنا دیتے ہیں۔",
+      "ہر روز مہربانی کے لیے جگہ بناؤ۔",
+      "حد مقرر کرنا بھی خیال رکھنے کا ایک طریقہ ہو سکتا ہے۔",
+      "چھوٹا قدم بھی پیش رفت ہے۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -6646,7 +6998,17 @@ window.SL_WISDOM_DATA = {
       "ক্ষমা চাওয়া সংশোধনের শুরু।",
       "যন্ত্রণাকে নিষ্ঠুরতায় পরিণত কোরো না।",
       "উদারতা যত্ন দিয়ে মাপা হয়, দাম দিয়ে নয়।",
-      "বিশ্রাম অগ্রগতির অংশ।"
+      "বিশ্রাম অগ্রগতির অংশ।",
+      "লোকবিশ্বাস: ঘোড়ার নাল সৌভাগ্য আনে।",
+      "লোকবিশ্বাস: চার পাতার ক্লোভার সৌভাগ্য আনে।",
+      "সংক্ষিপ্ততাই রসিকতার প্রাণ।",
+      "সত্যিকারের ভালোবাসার পথ কখনো মসৃণ ছিল না।",
+      "যে হাঁড়ির দিকে তাকিয়ে থাকো, তা কখনো ফোটে না।",
+      "রোদ থাকতে খড় শুকিয়ে নাও।",
+      "অনেক হাত কাজ হালকা করে।",
+      "প্রতিদিন দয়ার জন্য জায়গা রাখো।",
+      "সীমারেখা নির্ধারণ করাও যত্নের প্রকাশ হতে পারে।",
+      "ছোট পদক্ষেপও অগ্রগতি।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -6826,7 +7188,17 @@ window.SL_WISDOM_DATA = {
       "การขอโทษคือจุดเริ่มต้นของการแก้ไข",
       "อย่าเปลี่ยนความเจ็บปวดให้เป็นความโหดร้าย",
       "ความเอื้อเฟื้อวัดจากความใส่ใจ ไม่ใช่ราคา",
-      "การพักผ่อนเป็นส่วนหนึ่งของความก้าวหน้า"
+      "การพักผ่อนเป็นส่วนหนึ่งของความก้าวหน้า",
+      "ความเชื่อพื้นบ้าน: เกือกม้านำโชคดีมาให้",
+      "ความเชื่อพื้นบ้าน: ใบโคลเวอร์สี่แฉกนำโชคดีมาให้",
+      "ความกระชับคือหัวใจของไหวพริบ",
+      "เส้นทางรักแท้ไม่เคยราบรื่น",
+      "หม้อที่เฝ้ามองอยู่ไม่ยอมเดือดเสียที",
+      "จงตากหญ้าแห้งขณะที่แดดยังส่อง",
+      "หลายมือช่วยให้งานเบาลง",
+      "จงให้พื้นที่แก่ความเมตตาทุกวัน",
+      "การกำหนดขอบเขตก็อาจเป็นการแสดงความใส่ใจ",
+      "ก้าวเล็ก ๆ ก็ยังเป็นความก้าวหน้า"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -7006,7 +7378,17 @@ window.SL_WISDOM_DATA = {
       "Permohonan maaf ialah permulaan pembaikan.",
       "Jangan ubah kesakitan menjadi kekejaman.",
       "Kemurahan hati diukur melalui keprihatinan, bukan harga.",
-      "Rehat ialah sebahagian daripada kemajuan."
+      "Rehat ialah sebahagian daripada kemajuan.",
+      "Kepercayaan rakyat: ladam kuda membawa tuah.",
+      "Kepercayaan rakyat: semanggi berdaun empat membawa tuah.",
+      "Keringkasan ialah jiwa kecerdikan.",
+      "Jalan cinta sejati tidak pernah lancar.",
+      "Periuk yang sentiasa diperhatikan tidak kunjung mendidih.",
+      "Keringkan rumput selagi matahari bersinar.",
+      "Banyak tangan meringankan kerja.",
+      "Berikan ruang kepada kebaikan setiap hari.",
+      "Menetapkan batas boleh menjadi tanda keprihatinan.",
+      "Langkah kecil juga suatu kemajuan."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -7186,7 +7568,17 @@ window.SL_WISDOM_DATA = {
       "Ang paghingi ng tawad ay simula ng pagwawasto.",
       "Huwag gawing kalupitan ang sakit.",
       "Ang pagkabukas-palad ay nasusukat sa malasakit, hindi sa presyo.",
-      "Ang pahinga ay bahagi ng pag-unlad."
+      "Ang pahinga ay bahagi ng pag-unlad.",
+      "Paniniwalang-bayan: nagdadala ng suwerte ang sapatos ng kabayo.",
+      "Paniniwalang-bayan: nagdadala ng suwerte ang klober na may apat na dahon.",
+      "Ang kaiklian ang kaluluwa ng pagpapatawa na may talino.",
+      "Hindi kailanman naging madali ang landas ng tunay na pag-ibig.",
+      "Ang palayok na laging binabantayan ay hindi kumukulo.",
+      "Magpatuyo ng dayami habang sumisikat ang araw.",
+      "Maraming kamay ang nagpapagaan ng gawain.",
+      "Maglaan ng puwang sa kabaitan araw-araw.",
+      "Ang pagtatakda ng hangganan ay maaari ring maging pag-aalaga.",
+      "Ang maliit na hakbang ay pag-unlad din."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -7366,7 +7758,17 @@ window.SL_WISDOM_DATA = {
       "En unnskyldning er begynnelsen på å gjøre opp.",
       "Gjør ikke smerte til grusomhet.",
       "Gavmildhet måles i omtanke, ikke pris.",
-      "Hvile er en del av fremgangen."
+      "Hvile er en del av fremgangen.",
+      "Folketro: en hestesko bringer lykke.",
+      "Folketro: en firkløver bringer lykke.",
+      "Korthet er viddets sjel.",
+      "Den sanne kjærlighetens vei har aldri vært jevn.",
+      "En gryte man passer på, koker aldri.",
+      "Lag høy mens solen skinner.",
+      "Mange hender gjør arbeidet lettere.",
+      "Gi godhet plass hver dag.",
+      "Å sette en grense kan være en omsorgshandling.",
+      "Et lite skritt er også fremgang."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -7546,7 +7948,17 @@ window.SL_WISDOM_DATA = {
       "En undskyldning er begyndelsen på at gøre det godt igen.",
       "Gør ikke smerte til grusomhed.",
       "Gavmildhed måles i omsorg, ikke i pris.",
-      "Hvile er en del af fremskridtet."
+      "Hvile er en del af fremskridtet.",
+      "Folketro: en hestesko bringer held.",
+      "Folketro: en firkløver bringer held.",
+      "Korthed er videts sjæl.",
+      "Den sande kærligheds vej har aldrig været jævn.",
+      "En gryde, man holder øje med, koger aldrig.",
+      "Lav hø, mens solen skinner.",
+      "Mange hænder gør arbejdet lettere.",
+      "Giv venlighed plads hver dag.",
+      "At sætte en grænse kan være en omsorgshandling.",
+      "Et lille skridt er også fremskridt."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -7726,7 +8138,17 @@ window.SL_WISDOM_DATA = {
       "Anteeksipyyntö on hyvityksen alku.",
       "Älä muuta kipua julmuudeksi.",
       "Anteliaisuutta mitataan välittämisellä, ei hinnalla.",
-      "Lepo on osa edistystä."
+      "Lepo on osa edistystä.",
+      "Kansanuskomus: hevosenkenkä tuo onnea.",
+      "Kansanuskomus: neliapila tuo onnea.",
+      "Lyhyys on nokkeluuden sielu.",
+      "Tosirakkauden tie ei ole koskaan ollut tasainen.",
+      "Vahdittu kattila ei koskaan kiehu.",
+      "Tee heinää, kun aurinko paistaa.",
+      "Monet kädet keventävät työtä.",
+      "Tee joka päivä tilaa ystävällisyydelle.",
+      "Rajan asettaminen voi olla välittämisen teko.",
+      "Pienikin askel on edistystä."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -7906,7 +8328,17 @@ window.SL_WISDOM_DATA = {
       "Извињење је почетак исправљања грешке.",
       "Не претварај бол у суровост.",
       "Великодушност се мери бригом, а не ценом.",
-      "Одмор је део напретка."
+      "Одмор је део напретка.",
+      "Народно веровање: потковица доноси срећу.",
+      "Народно веровање: детелина са четири листа доноси срећу.",
+      "Сажетост је душа духовитости.",
+      "Пут праве љубави никада није био гладак.",
+      "Лонац који стално гледаш никада не прокључа.",
+      "Суши сено док сунце сија.",
+      "Много руку олакшава посао.",
+      "Сваког дана направи места за доброту.",
+      "Постављање границе може бити чин бриге.",
+      "И мали корак је напредак."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -8086,7 +8518,17 @@ window.SL_WISDOM_DATA = {
       "An apology is the beginning of repair.",
       "Do not turn pain into cruelty.",
       "Generosity is measured by care, not price.",
-      "Rest is part of progress."
+      "Rest is part of progress.",
+      "Folk belief: a horseshoe brings good luck.",
+      "Folk belief: a four-leaf clover brings good luck.",
+      "Brevity is the soul of wit.",
+      "The course of true love never did run smooth.",
+      "A watched pot never boils.",
+      "Make hay while the sun shines.",
+      "Many hands make light work.",
+      "Give kindness a place in every day.",
+      "A boundary can be an act of care.",
+      "A small step is still progress."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -8266,7 +8708,17 @@ window.SL_WISDOM_DATA = {
       "Вибачення — початок виправлення.",
       "Не перетворюй біль на жорстокість.",
       "Щедрість вимірюється турботою, а не ціною.",
-      "Відпочинок — частина поступу."
+      "Відпочинок — частина поступу.",
+      "Народна прикмета: підкова приносить удачу.",
+      "Народна прикмета: чотирилиста конюшина приносить удачу.",
+      "Стислість — душа дотепності.",
+      "Шлях справжнього кохання ніколи не був гладким.",
+      "Коли пильнуєш горщик, він ніяк не закипить.",
+      "Коси сіно, поки сонце світить.",
+      "Багато рук полегшують працю.",
+      "Знаходь місце для доброти щодня.",
+      "Встановлення меж може бути проявом турботи.",
+      "Маленький крок — теж поступ."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -8446,7 +8898,17 @@ window.SL_WISDOM_DATA = {
       "Извинение — начало исправления.",
       "Не превращай боль в жестокость.",
       "Щедрость измеряется заботой, а не ценой.",
-      "Отдых — часть прогресса."
+      "Отдых — часть прогресса.",
+      "Народная примета: подкова приносит удачу.",
+      "Народная примета: четырёхлистный клевер приносит удачу.",
+      "Краткость — душа остроумия.",
+      "Путь истинной любви никогда не был гладким.",
+      "Когда следишь за кастрюлей, вода никак не закипает.",
+      "Коси сено, пока светит солнце.",
+      "Много рук облегчают работу.",
+      "Находи место для доброты каждый день.",
+      "Установление границ может быть проявлением заботы.",
+      "Маленький шаг — тоже прогресс."
     ]
   }
 };
