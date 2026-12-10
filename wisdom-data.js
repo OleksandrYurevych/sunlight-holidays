@@ -685,6 +685,54 @@ window.SL_WISDOM_DATA = {
       "original": "Judge management by its treatment of shareholders.",
       "kind": "paraphrase",
       "source": "Warren Buffett · Berkshire Hathaway shareholder letter 1991"
+    },
+    {
+      "id": 106,
+      "lang": "en",
+      "original": "There is no effort without error and shortcoming.",
+      "kind": "quote",
+      "author": "Theodore Roosevelt · Citizenship in a Republic (1910)",
+      "sourceUrl": "https://www.trlibrary.com/tr/quotes/citizenship"
+    },
+    {
+      "id": 107,
+      "lang": "en",
+      "original": "The credit belongs to the man who is actually in the arena.",
+      "kind": "quote",
+      "author": "Theodore Roosevelt · Citizenship in a Republic (1910)",
+      "sourceUrl": "https://www.trlibrary.com/tr/quotes/citizenship"
+    },
+    {
+      "id": 108,
+      "lang": "en",
+      "original": "As soon as a man ceases to improve, he goes backward.",
+      "kind": "quote",
+      "author": "Theodore Roosevelt · Letter to Archie Roosevelt",
+      "sourceUrl": "https://www.theodorerooseveltcenter.org/quotes/"
+    },
+    {
+      "id": 109,
+      "lang": "en",
+      "original": "The only thing we have to fear is fear itself.",
+      "kind": "quote",
+      "author": "Franklin D. Roosevelt · First Inaugural Address (1933)",
+      "sourceUrl": "https://www.fdrlibrary.org/a-few-words-from-franklin-roosevelt"
+    },
+    {
+      "id": 110,
+      "lang": "en",
+      "original": "Happiness lies not in the mere possession of money.",
+      "kind": "quote",
+      "author": "Franklin D. Roosevelt · First Inaugural Address (1933)",
+      "sourceUrl": "https://www.parelorentzcenter.org/our-plain-duty/"
+    },
+    {
+      "id": 111,
+      "lang": "en",
+      "original": "The only limit to our realization of tomorrow will be our doubts of today.",
+      "kind": "quote",
+      "author": "Franklin D. Roosevelt · Undelivered Jefferson Day Address (1945)",
+      "sourceUrl": "https://www.presidency.ucsb.edu/documents/undelivered-address-prepared-for-jefferson-day"
     }
   ],
   "translations": {
@@ -793,7 +841,13 @@ window.SL_WISDOM_DATA = {
       "Zachowaj dość gotówki na rzeczywiste zobowiązania.",
       "Akcja oznacza udział w przedsiębiorstwie.",
       "Myśl o przyszłych zyskach, nie o wczorajszej cenie.",
-      "Oceniaj zarząd po stosunku do akcjonariuszy."
+      "Oceniaj zarząd po stosunku do akcjonariuszy.",
+      "Nie ma wysiłku bez błędów i niedociągnięć.",
+      "Zasługa należy do człowieka, który naprawdę jest na arenie.",
+      "Gdy człowiek przestaje się doskonalić, zaczyna się cofać.",
+      "Jedyną rzeczą, której powinniśmy się bać, jest sam strach.",
+      "Szczęście nie polega na samym posiadaniu pieniędzy.",
+      "Jedynym ograniczeniem realizacji naszych jutrzejszych zamierzeń będą dzisiejsze wątpliwości."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -900,7 +954,13 @@ window.SL_WISDOM_DATA = {
       "Halte genügend Bargeld für tatsächliche Verpflichtungen bereit.",
       "Eine Aktie verkörpert einen Unternehmensanteil.",
       "Denke an künftige Gewinne, nicht an den gestrigen Kurs.",
-      "Beurteile die Führung nach ihrem Umgang mit Aktionären."
+      "Beurteile die Führung nach ihrem Umgang mit Aktionären.",
+      "Keine Anstrengung bleibt ohne Fehler und Mängel.",
+      "Die Anerkennung gebührt dem Menschen, der tatsächlich in der Arena steht.",
+      "Sobald ein Mensch aufhört, sich zu verbessern, geht er rückwärts.",
+      "Das Einzige, was wir fürchten müssen, ist die Furcht selbst.",
+      "Glück liegt nicht im bloßen Besitz von Geld.",
+      "Die einzige Grenze für die Verwirklichung unserer Zukunft werden unsere heutigen Zweifel sein."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -1007,7 +1067,13 @@ window.SL_WISDOM_DATA = {
       "احتفظ بسيولة كافية للالتزامات الفعلية.",
       "السهم يمثل حصة في شركة.",
       "فكر في الأرباح المستقبلية لا سعر الأمس.",
-      "قيّم الإدارة من خلال معاملتها للمساهمين."
+      "قيّم الإدارة من خلال معاملتها للمساهمين.",
+      "لا جهد يخلو من الأخطاء والنقائص.",
+      "الفضل لمن يوجد فعلاً في ساحة العمل.",
+      "ما إن يتوقف الإنسان عن تطوير نفسه حتى يبدأ بالتراجع.",
+      "الشيء الوحيد الذي علينا أن نخافه هو الخوف نفسه.",
+      "السعادة لا تكمن في مجرد امتلاك المال.",
+      "العائق الوحيد أمام تحقيق تطلعات الغد هو شكوكنا اليوم."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -1114,7 +1180,13 @@ window.SL_WISDOM_DATA = {
       "Garde assez de liquidités pour les obligations réelles.",
       "Une action représente une part d’entreprise.",
       "Pense aux bénéfices futurs, pas au cours d’hier.",
-      "Juge la direction selon son traitement des actionnaires."
+      "Juge la direction selon son traitement des actionnaires.",
+      "Il n’y a pas d’effort sans erreurs ni insuffisances.",
+      "Le mérite revient à celui qui se trouve réellement dans l’arène.",
+      "Dès qu’un homme cesse de s’améliorer, il recule.",
+      "La seule chose que nous ayons à craindre est la peur elle-même.",
+      "Le bonheur ne réside pas dans la simple possession d’argent.",
+      "La seule limite à la réalisation de nos aspirations de demain sera nos doutes d’aujourd’hui."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -1221,7 +1293,13 @@ window.SL_WISDOM_DATA = {
       "Conserva suficiente efectivo para las obligaciones reales.",
       "Una acción representa una parte de una empresa.",
       "Piensa en los beneficios futuros, no en el precio de ayer.",
-      "Juzga a la dirección por su trato a los accionistas."
+      "Juzga a la dirección por su trato a los accionistas.",
+      "No hay esfuerzo sin errores ni deficiencias.",
+      "El mérito pertenece a quien está realmente en la arena.",
+      "En cuanto una persona deja de mejorar, empieza a retroceder.",
+      "Lo único que debemos temer es al miedo mismo.",
+      "La felicidad no reside en la mera posesión de dinero.",
+      "El único límite para realizar nuestras aspiraciones de mañana serán nuestras dudas de hoy."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -1328,7 +1406,13 @@ window.SL_WISDOM_DATA = {
       "Conserva liquidità sufficiente per gli impegni reali.",
       "Un’azione rappresenta una quota d’impresa.",
       "Pensa agli utili futuri, non al prezzo di ieri.",
-      "Giudica la dirigenza da come tratta gli azionisti."
+      "Giudica la dirigenza da come tratta gli azionisti.",
+      "Non c’è sforzo senza errori e mancanze.",
+      "Il merito spetta a chi si trova realmente nell’arena.",
+      "Non appena una persona smette di migliorarsi, comincia a regredire.",
+      "L’unica cosa che dobbiamo temere è la paura stessa.",
+      "La felicità non consiste nel semplice possesso di denaro.",
+      "L’unico limite alla realizzazione delle aspirazioni di domani saranno i nostri dubbi di oggi."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -1435,7 +1519,13 @@ window.SL_WISDOM_DATA = {
       "Mantém liquidez suficiente para as obrigações reais.",
       "Uma ação representa uma parte de uma empresa.",
       "Pensa nos lucros futuros, não no preço de ontem.",
-      "Avalia a gestão pelo modo como trata os acionistas."
+      "Avalia a gestão pelo modo como trata os acionistas.",
+      "Não há esforço sem erros e falhas.",
+      "O mérito pertence a quem está realmente na arena.",
+      "Assim que uma pessoa deixa de melhorar, começa a regredir.",
+      "A única coisa que devemos temer é o próprio medo.",
+      "A felicidade não reside na mera posse de dinheiro.",
+      "O único limite à realização das aspirações de amanhã serão as nossas dúvidas de hoje."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -1542,7 +1632,13 @@ window.SL_WISDOM_DATA = {
       "Păstrează suficienți bani pentru obligațiile reale.",
       "O acțiune reprezintă o parte dintr-o afacere.",
       "Gândește-te la profiturile viitoare, nu la prețul de ieri.",
-      "Judecă managementul după felul în care tratează acționarii."
+      "Judecă managementul după felul în care tratează acționarii.",
+      "Nu există efort fără greșeli și neajunsuri.",
+      "Meritul îi revine celui care se află cu adevărat în arenă.",
+      "De îndată ce omul încetează să se perfecționeze, începe să dea înapoi.",
+      "Singurul lucru de care trebuie să ne temem este frica însăși.",
+      "Fericirea nu constă în simpla posesie a banilor.",
+      "Singura limită în realizarea aspirațiilor de mâine vor fi îndoielile noastre de astăzi."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -1649,7 +1745,13 @@ window.SL_WISDOM_DATA = {
       "Պահպանիր բավարար կանխիկ միջոցներ իրական պարտավորությունների համար։",
       "Բաժնետոմսը ներկայացնում է բիզնեսի մի բաժին։",
       "Մտածիր ապագա շահույթի, ոչ թե երեկվա գնի մասին։",
-      "Գնահատիր ղեկավարությանը բաժնետերերի հանդեպ վերաբերմունքով։"
+      "Գնահատիր ղեկավարությանը բաժնետերերի հանդեպ վերաբերմունքով։",
+      "Չկա ջանք առանց սխալների ու թերությունների։",
+      "Վաստակը պատկանում է նրան, ով իսկապես ասպարեզում է։",
+      "Հենց մարդը դադարում է կատարելագործվել, սկսում է հետ գնալ։",
+      "Միակ բանը, որից պետք է վախենանք, հենց վախն է։",
+      "Երջանկությունը միայն փող ունենալու մեջ չէ։",
+      "Վաղվա մեր ձգտումների իրականացման միակ սահմանը այսօրվա մեր կասկածները կլինեն։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -1756,7 +1858,13 @@ window.SL_WISDOM_DATA = {
       "რეალური ვალდებულებებისთვის საკმარისი ფული შეინახე.",
       "აქცია ბიზნესის წილს წარმოადგენს.",
       "იფიქრე მომავალ მოგებაზე და არა გუშინდელ ფასზე.",
-      "ხელმძღვანელობა აქციონერებისადმი დამოკიდებულებით შეაფასე."
+      "ხელმძღვანელობა აქციონერებისადმი დამოკიდებულებით შეაფასე.",
+      "არ არსებობს ძალისხმევა შეცდომებისა და ნაკლოვანებების გარეშე.",
+      "დამსახურება მას ეკუთვნის, ვინც ნამდვილად ასპარეზზეა.",
+      "როგორც კი ადამიანი განვითარებას წყვეტს, უკან სვლას იწყებს.",
+      "ერთადერთი, რისიც უნდა გვეშინოდეს, თავად შიშია.",
+      "ბედნიერება მხოლოდ ფულის ფლობაში არ არის.",
+      "ხვალინდელი მიზნების განხორციელების ერთადერთი შემაფერხებელი ჩვენი დღევანდელი ეჭვები იქნება."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -1863,7 +1971,13 @@ window.SL_WISDOM_DATA = {
       "Gerçek yükümlülükler için yeterli nakit bulundur.",
       "Bir hisse işletmenin bir bölümünü temsil eder.",
       "Dünkü fiyatı değil gelecekteki kazançları düşün.",
-      "Yönetimi hissedarlara davranışına göre değerlendir."
+      "Yönetimi hissedarlara davranışına göre değerlendir.",
+      "Hata ve eksiklik olmadan çaba olmaz.",
+      "Takdir, gerçekten arenada bulunan kişiye aittir.",
+      "İnsan kendini geliştirmeyi bırakır bırakmaz gerilemeye başlar.",
+      "Korkmamız gereken tek şey korkunun kendisidir.",
+      "Mutluluk yalnızca para sahibi olmakta değildir.",
+      "Yarını gerçekleştirmemizin tek sınırı bugünkü kuşkularımız olacaktır."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -1970,7 +2084,13 @@ window.SL_WISDOM_DATA = {
       "Κράτα αρκετά μετρητά για πραγματικές υποχρεώσεις.",
       "Μια μετοχή αντιπροσωπεύει μέρος μιας επιχείρησης.",
       "Σκέψου τα μελλοντικά κέρδη, όχι τη χθεσινή τιμή.",
-      "Κρίνε τη διοίκηση από τη στάση της προς τους μετόχους."
+      "Κρίνε τη διοίκηση από τη στάση της προς τους μετόχους.",
+      "Δεν υπάρχει προσπάθεια χωρίς λάθη και ελλείψεις.",
+      "Η αναγνώριση ανήκει σε εκείνον που βρίσκεται πραγματικά στην αρένα.",
+      "Μόλις ο άνθρωπος πάψει να βελτιώνεται, αρχίζει να οπισθοδρομεί.",
+      "Το μόνο που έχουμε να φοβηθούμε είναι ο ίδιος ο φόβος.",
+      "Η ευτυχία δεν βρίσκεται στην απλή κατοχή χρημάτων.",
+      "Το μόνο όριο στην πραγματοποίηση των αυριανών μας προσδοκιών θα είναι οι σημερινές μας αμφιβολίες."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -2077,7 +2197,13 @@ window.SL_WISDOM_DATA = {
       "Houd genoeg geld beschikbaar voor werkelijke verplichtingen.",
       "Een aandeel vertegenwoordigt een deel van een bedrijf.",
       "Denk aan toekomstige winsten, niet aan de koers van gisteren.",
-      "Beoordeel het bestuur op zijn omgang met aandeelhouders."
+      "Beoordeel het bestuur op zijn omgang met aandeelhouders.",
+      "Er is geen inspanning zonder fouten en tekortkomingen.",
+      "De verdienste komt toe aan wie werkelijk in de arena staat.",
+      "Zodra iemand ophoudt zich te verbeteren, gaat hij achteruit.",
+      "Het enige wat we moeten vrezen, is de angst zelf.",
+      "Geluk ligt niet in het loutere bezit van geld.",
+      "Onze twijfels van vandaag zullen de enige grens zijn aan wat we morgen kunnen verwezenlijken."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -2184,7 +2310,13 @@ window.SL_WISDOM_DATA = {
       "Drž dostatek hotovosti na skutečné závazky.",
       "Akcie představuje podíl v podniku.",
       "Mysli na budoucí zisky, ne na včerejší cenu.",
-      "Posuzuj vedení podle jeho vztahu k akcionářům."
+      "Posuzuj vedení podle jeho vztahu k akcionářům.",
+      "Není úsilí bez chyb a nedostatků.",
+      "Zásluha patří tomu, kdo skutečně stojí v aréně.",
+      "Jakmile se člověk přestane zlepšovat, začne ustupovat.",
+      "Jediné, čeho se musíme bát, je strach sám.",
+      "Štěstí nespočívá v pouhém vlastnictví peněz.",
+      "Jedinou hranicí uskutečnění zítřejších plánů budou naše dnešní pochybnosti."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -2291,7 +2423,13 @@ window.SL_WISDOM_DATA = {
       "Drž dostatok hotovosti na skutočné záväzky.",
       "Akcia predstavuje podiel v podniku.",
       "Mysli na budúce zisky, nie na včerajšiu cenu.",
-      "Posudzuj vedenie podľa jeho vzťahu k akcionárom."
+      "Posudzuj vedenie podľa jeho vzťahu k akcionárom.",
+      "Niet úsilia bez chýb a nedostatkov.",
+      "Zásluha patrí tomu, kto skutočne stojí v aréne.",
+      "Len čo sa človek prestane zlepšovať, začne ustupovať.",
+      "Jediné, čoho sa musíme báť, je samotný strach.",
+      "Šťastie nespočíva v samotnom vlastníctve peňazí.",
+      "Jedinou hranicou uskutočnenia zajtrajších plánov budú naše dnešné pochybnosti."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -2398,7 +2536,13 @@ window.SL_WISDOM_DATA = {
       "Tarts elegendő készpénzt a valódi kötelezettségekre.",
       "Egy részvény részesedést jelent egy vállalkozásban.",
       "A jövőbeli nyereségre gondolj, ne a tegnapi árra.",
-      "A vezetést a részvényesekkel való bánásmódja alapján ítéld meg."
+      "A vezetést a részvényesekkel való bánásmódja alapján ítéld meg.",
+      "Nincs erőfeszítés hibák és hiányosságok nélkül.",
+      "Az érdem azé, aki valóban ott áll az arénában.",
+      "Amint az ember abbahagyja a fejlődést, visszafelé kezd haladni.",
+      "Az egyetlen dolog, amitől félnünk kell, maga a félelem.",
+      "A boldogság nem pusztán a pénz birtoklásában rejlik.",
+      "A holnap megvalósításának egyetlen korlátja a mai kételyeink lesznek."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -2505,7 +2649,13 @@ window.SL_WISDOM_DATA = {
       "Behåll tillräckligt med likvida medel för verkliga åtaganden.",
       "En aktie representerar en del av ett företag.",
       "Tänk på framtida vinster, inte gårdagens kurs.",
-      "Bedöm ledningen efter hur den behandlar aktieägarna."
+      "Bedöm ledningen efter hur den behandlar aktieägarna.",
+      "Ingen ansträngning är fri från fel och brister.",
+      "Äran tillkommer den som verkligen står på arenan.",
+      "Så snart en människa slutar utvecklas går hon bakåt.",
+      "Det enda vi behöver frukta är fruktan själv.",
+      "Lycka ligger inte i att bara äga pengar.",
+      "Den enda gränsen för vad vi kan förverkliga i morgon blir våra tvivel i dag."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -2612,7 +2762,13 @@ window.SL_WISDOM_DATA = {
       "Пази достатъчно налични средства за реалните задължения.",
       "Акцията представлява дял от бизнес.",
       "Мисли за бъдещите печалби, не за вчерашната цена.",
-      "Оценявай ръководството по отношението му към акционерите."
+      "Оценявай ръководството по отношението му към акционерите.",
+      "Няма усилие без грешки и недостатъци.",
+      "Заслугата принадлежи на онзи, който действително е на арената.",
+      "Щом човек престане да се усъвършенства, започва да върви назад.",
+      "Единственото, от което трябва да се страхуваме, е самият страх.",
+      "Щастието не се състои просто в притежаването на пари.",
+      "Единствената пречка за осъществяването на утрешните ни стремежи ще бъдат днешните ни съмнения."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -2719,7 +2875,13 @@ window.SL_WISDOM_DATA = {
       "Həqiqi öhdəliklər üçün kifayət qədər nağd vəsait saxla.",
       "Səhm biznesdə bir payı təmsil edir.",
       "Dünənki qiyməti deyil, gələcək mənfəəti düşün.",
-      "Rəhbərliyi səhmdarlara münasibətinə görə qiymətləndir."
+      "Rəhbərliyi səhmdarlara münasibətinə görə qiymətləndir.",
+      "Səhv və nöqsansız səy yoxdur.",
+      "Ləyaqət həqiqətən arenada olan insana məxsusdur.",
+      "İnsan inkişaf etməyi dayandıran kimi geriləməyə başlayır.",
+      "Qorxmalı olduğumuz yeganə şey qorxunun özüdür.",
+      "Xoşbəxtlik sadəcə pula sahib olmaqda deyil.",
+      "Sabahkı arzularımızın gerçəkləşməsinə yeganə maneə bugünkü şübhələrimiz olacaq."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -2826,7 +2988,13 @@ window.SL_WISDOM_DATA = {
       "为实际债务和义务保留足够现金。",
       "股票代表企业的一部分所有权。",
       "关注未来收益，而非昨天的价格。",
-      "根据管理层对待股东的方式评价他们。"
+      "根据管理层对待股东的方式评价他们。",
+      "任何努力都难免有错误和不足。",
+      "功劳属于真正置身竞技场的人。",
+      "人一旦停止进步，就会开始退步。",
+      "我们唯一需要恐惧的就是恐惧本身。",
+      "幸福并不在于仅仅拥有金钱。",
+      "实现明天愿景的唯一限制，将是我们今天的疑虑。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -2933,7 +3101,13 @@ window.SL_WISDOM_DATA = {
       "実際の支払い義務に備えて十分な現金を確保せよ。",
       "株式は事業の持分を表す。",
       "昨日の株価ではなく将来の利益を考えよ。",
-      "株主への接し方で経営陣を評価せよ。"
+      "株主への接し方で経営陣を評価せよ。",
+      "誤りや欠点のない努力はない。",
+      "功績は実際に闘技場に立つ人に帰する。",
+      "人は向上することをやめた途端、後退し始める。",
+      "私たちが恐れるべき唯一のものは、恐怖そのものだ。",
+      "幸福は単にお金を所有することにあるのではない。",
+      "明日の実現を妨げる唯一の限界は、今日の私たちの疑念である。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -3040,7 +3214,13 @@ window.SL_WISDOM_DATA = {
       "실제 의무를 이행할 충분한 현금을 확보하라.",
       "주식은 사업의 일부 소유권을 나타낸다.",
       "어제의 가격보다 미래의 이익을 생각하라.",
-      "주주를 대하는 방식으로 경영진을 평가하라."
+      "주주를 대하는 방식으로 경영진을 평가하라.",
+      "실수와 부족함이 없는 노력은 없다.",
+      "공로는 실제로 경기장에 서 있는 사람에게 돌아간다.",
+      "사람은 발전을 멈추는 순간 퇴보하기 시작한다.",
+      "우리가 두려워해야 할 유일한 것은 두려움 그 자체다.",
+      "행복은 단순히 돈을 소유하는 데 있지 않다.",
+      "내일의 꿈을 실현하는 데 유일한 한계는 오늘의 의심일 것이다."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -3147,7 +3327,13 @@ window.SL_WISDOM_DATA = {
       "שמור די מזומנים להתחייבויות ממשיות.",
       "מניה מייצגת חלק מבעלות על עסק.",
       "חשוב על רווחים עתידיים ולא על מחיר האתמול.",
-      "שפוט את ההנהלה לפי יחסה לבעלי המניות."
+      "שפוט את ההנהלה לפי יחסה לבעלי המניות.",
+      "אין מאמץ בלי טעויות וחסרונות.",
+      "הזכות מגיעה למי שנמצא באמת בזירה.",
+      "ברגע שאדם מפסיק להשתפר, הוא מתחיל לסגת.",
+      "הדבר היחיד שעלינו לפחד ממנו הוא הפחד עצמו.",
+      "האושר אינו טמון בעצם הבעלות על כסף.",
+      "המגבלה היחידה להגשמת שאיפות המחר תהיה ספקותינו היום."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -3254,7 +3440,13 @@ window.SL_WISDOM_DATA = {
       "वास्तविक दायित्वों के लिए पर्याप्त नकदी रखो।",
       "शेयर कारोबार में हिस्सेदारी दर्शाता है।",
       "कल की कीमत नहीं, भविष्य के मुनाफे के बारे में सोचो।",
-      "प्रबंधन का मूल्यांकन शेयरधारकों के प्रति उसके व्यवहार से करो।"
+      "प्रबंधन का मूल्यांकन शेयरधारकों के प्रति उसके व्यवहार से करो।",
+      "कोई भी प्रयास गलतियों और कमियों से मुक्त नहीं होता।",
+      "श्रेय उस व्यक्ति का है जो वास्तव में मैदान में है।",
+      "जैसे ही मनुष्य सुधार करना छोड़ता है, वह पीछे जाने लगता है।",
+      "हमें केवल भय से ही डरना चाहिए।",
+      "सुख केवल धन रखने में नहीं है।",
+      "कल की आकांक्षाओं को साकार करने की एकमात्र सीमा आज के हमारे संदेह होंगे।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -3361,7 +3553,13 @@ window.SL_WISDOM_DATA = {
       "Simpan cukup uang tunai untuk kewajiban nyata.",
       "Saham mewakili bagian kepemilikan bisnis.",
       "Pikirkan laba masa depan, bukan harga kemarin.",
-      "Nilai manajemen dari caranya memperlakukan pemegang saham."
+      "Nilai manajemen dari caranya memperlakukan pemegang saham.",
+      "Tidak ada usaha tanpa kesalahan dan kekurangan.",
+      "Penghargaan layak diberikan kepada orang yang benar-benar berada di arena.",
+      "Begitu seseorang berhenti memperbaiki diri, ia mulai mundur.",
+      "Satu-satunya yang harus kita takuti adalah rasa takut itu sendiri.",
+      "Kebahagiaan tidak terletak pada sekadar memiliki uang.",
+      "Satu-satunya batas untuk mewujudkan cita-cita esok adalah keraguan kita hari ini."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -3468,7 +3666,13 @@ window.SL_WISDOM_DATA = {
       "Giữ đủ tiền mặt cho các nghĩa vụ thực tế.",
       "Cổ phiếu đại diện cho một phần quyền sở hữu doanh nghiệp.",
       "Hãy nghĩ về lợi nhuận tương lai, không phải giá hôm qua.",
-      "Đánh giá ban lãnh đạo qua cách họ đối xử với cổ đông."
+      "Đánh giá ban lãnh đạo qua cách họ đối xử với cổ đông.",
+      "Không có nỗ lực nào không mắc sai lầm và thiếu sót.",
+      "Công lao thuộc về người thực sự có mặt trên đấu trường.",
+      "Khi con người ngừng hoàn thiện mình, họ bắt đầu thụt lùi.",
+      "Điều duy nhất chúng ta phải sợ là chính nỗi sợ hãi.",
+      "Hạnh phúc không nằm ở việc chỉ sở hữu tiền bạc.",
+      "Giới hạn duy nhất cho việc hiện thực hóa ngày mai là những nghi ngờ của chúng ta hôm nay."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -3575,7 +3779,13 @@ window.SL_WISDOM_DATA = {
       "Weka fedha taslimu za kutosha kwa wajibu halisi.",
       "Hisa inawakilisha sehemu ya umiliki wa biashara.",
       "Fikiria faida za baadaye, si bei ya jana.",
-      "Pima uongozi kwa jinsi unavyowatendea wanahisa."
+      "Pima uongozi kwa jinsi unavyowatendea wanahisa.",
+      "Hakuna juhudi zisizo na makosa na mapungufu.",
+      "Sifa zinamstahili mtu aliye uwanjani kweli.",
+      "Mtu anapoacha kujiboresha, huanza kurudi nyuma.",
+      "Kitu pekee tunachopaswa kuogopa ni hofu yenyewe.",
+      "Furaha haiko katika kuwa na pesa tu.",
+      "Kizuizi pekee cha kutimiza matarajio ya kesho kitakuwa mashaka yetu ya leo."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -3682,7 +3892,13 @@ window.SL_WISDOM_DATA = {
       "برای تعهدات واقعی نقدینگی کافی نگه دار.",
       "سهم نمایندهٔ بخشی از مالکیت کسب‌وکار است.",
       "به سود آینده فکر کن نه قیمت دیروز.",
-      "مدیریت را از نحوهٔ رفتارش با سهام‌داران ارزیابی کن."
+      "مدیریت را از نحوهٔ رفتارش با سهام‌داران ارزیابی کن.",
+      "هیچ تلاشی بدون خطا و کاستی نیست.",
+      "شایستگی از آنِ کسی است که واقعاً در میدان حضور دارد.",
+      "همین که انسان از پیشرفت دست بکشد، به عقب بازمی‌گردد.",
+      "تنها چیزی که باید از آن بترسیم، خود ترس است.",
+      "خوشبختی صرفاً در داشتن پول نیست.",
+      "تنها محدودیت تحقق آرزوهای فردا، تردیدهای امروز ما خواهد بود."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -3789,7 +4005,13 @@ window.SL_WISDOM_DATA = {
       "حقیقی ذمہ داریوں کے لیے کافی نقدی رکھو۔",
       "حصہ کاروبار کی جزوی ملکیت ظاہر کرتا ہے۔",
       "کل کی قیمت نہیں، مستقبل کے منافع کا سوچو۔",
-      "انتظامیہ کو حصص داروں سے اس کے رویے سے پرکھو۔"
+      "انتظامیہ کو حصص داروں سے اس کے رویے سے پرکھو۔",
+      "کوئی کوشش غلطیوں اور کوتاہیوں سے خالی نہیں ہوتی۔",
+      "اصل حق دار وہ ہے جو واقعی میدان میں موجود ہو۔",
+      "انسان جیسے ہی اپنی اصلاح چھوڑ دیتا ہے، پیچھے جانے لگتا ہے۔",
+      "ہمیں جس واحد چیز سے ڈرنا چاہیے وہ خود خوف ہے۔",
+      "خوشی محض پیسہ رکھنے میں نہیں ہے۔",
+      "کل کے خوابوں کی تکمیل میں واحد رکاوٹ آج کے ہمارے شکوک ہوں گے۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -3896,7 +4118,13 @@ window.SL_WISDOM_DATA = {
       "প্রকৃত দায় মেটাতে পর্যাপ্ত নগদ রাখো।",
       "শেয়ার ব্যবসার আংশিক মালিকানা নির্দেশ করে।",
       "গতকালের দাম নয়, ভবিষ্যতের লাভ নিয়ে ভাবো।",
-      "শেয়ারহোল্ডারদের সঙ্গে আচরণ দেখে ব্যবস্থাপনাকে বিচার করো।"
+      "শেয়ারহোল্ডারদের সঙ্গে আচরণ দেখে ব্যবস্থাপনাকে বিচার করো।",
+      "ভুল ও ত্রুটি ছাড়া কোনো প্রচেষ্টা হয় না।",
+      "কৃতিত্ব তারই, যে সত্যিই সংগ্রামের ময়দানে রয়েছে।",
+      "মানুষ উন্নতি করা বন্ধ করলেই পিছিয়ে যেতে শুরু করে।",
+      "আমাদের ভয় করার একমাত্র বিষয় হলো ভয় নিজেই।",
+      "সুখ শুধু অর্থের মালিক হওয়ার মধ্যে নেই।",
+      "আগামীকালের স্বপ্ন বাস্তবায়নের একমাত্র সীমা হবে আজকের আমাদের সংশয়।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -4003,7 +4231,13 @@ window.SL_WISDOM_DATA = {
       "เก็บเงินสดให้เพียงพอต่อภาระผูกพันจริง",
       "หุ้นเป็นตัวแทนส่วนหนึ่งของความเป็นเจ้าของธุรกิจ",
       "คิดถึงกำไรในอนาคต ไม่ใช่ราคาเมื่อวาน",
-      "ประเมินผู้บริหารจากการปฏิบัติต่อผู้ถือหุ้น"
+      "ประเมินผู้บริหารจากการปฏิบัติต่อผู้ถือหุ้น",
+      "ไม่มีความพยายามใดปราศจากความผิดพลาดและข้อบกพร่อง",
+      "ความดีความชอบเป็นของผู้ที่อยู่ในสนามจริง ๆ",
+      "ทันทีที่มนุษย์หยุดพัฒนาตนเอง เขาก็เริ่มถอยหลัง",
+      "สิ่งเดียวที่เราต้องกลัวคือความกลัวเอง",
+      "ความสุขไม่ได้อยู่เพียงแค่การมีเงิน",
+      "ข้อจำกัดเดียวในการทำความหวังของวันพรุ่งนี้ให้เป็นจริงคือความสงสัยของเราในวันนี้"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -4110,7 +4344,13 @@ window.SL_WISDOM_DATA = {
       "Simpan wang tunai yang mencukupi untuk obligasi sebenar.",
       "Saham mewakili sebahagian pemilikan perniagaan.",
       "Fikirkan keuntungan masa depan, bukan harga semalam.",
-      "Nilai pengurusan melalui layanannya terhadap pemegang saham."
+      "Nilai pengurusan melalui layanannya terhadap pemegang saham.",
+      "Tiada usaha tanpa kesilapan dan kekurangan.",
+      "Penghargaan milik orang yang benar-benar berada di arena.",
+      "Sebaik sahaja seseorang berhenti memperbaiki diri, dia mula mundur.",
+      "Satu-satunya perkara yang perlu kita takuti ialah ketakutan itu sendiri.",
+      "Kebahagiaan bukan sekadar memiliki wang.",
+      "Satu-satunya batas untuk merealisasikan cita-cita esok ialah keraguan kita hari ini."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -4217,7 +4457,13 @@ window.SL_WISDOM_DATA = {
       "Magtabi ng sapat na salapi para sa tunay na obligasyon.",
       "Ang sapi ay kumakatawan sa bahagi ng pagmamay-ari ng negosyo.",
       "Isipin ang kita sa hinaharap, hindi ang presyo kahapon.",
-      "Suriin ang pamunuan ayon sa pagtrato nito sa mga may-ari ng sapi."
+      "Suriin ang pamunuan ayon sa pagtrato nito sa mga may-ari ng sapi.",
+      "Walang pagsisikap na walang pagkakamali at pagkukulang.",
+      "Ang karangalan ay para sa taong tunay na nasa arena.",
+      "Sa sandaling tumigil ang tao sa pagpapaunlad ng sarili, nagsisimula siyang umurong.",
+      "Ang tanging dapat nating katakutan ay ang takot mismo.",
+      "Ang kaligayahan ay hindi nakasalalay sa pagmamay-ari lamang ng pera.",
+      "Ang tanging hadlang sa pagsasakatuparan ng mga pangarap bukas ay ang ating mga pag-aalinlangan ngayon."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -4324,7 +4570,13 @@ window.SL_WISDOM_DATA = {
       "Behold nok kontanter til reelle forpliktelser.",
       "En aksje representerer en eierandel i en virksomhet.",
       "Tenk på framtidig inntjening, ikke gårsdagens kurs.",
-      "Bedøm ledelsen etter hvordan den behandler aksjonærene."
+      "Bedøm ledelsen etter hvordan den behandler aksjonærene.",
+      "Ingen anstrengelse er uten feil og mangler.",
+      "Æren tilhører den som virkelig står på arenaen.",
+      "Så snart et menneske slutter å forbedre seg, går det bakover.",
+      "Det eneste vi har å frykte, er frykten selv.",
+      "Lykke ligger ikke i bare å eie penger.",
+      "Den eneste grensen for hva vi kan virkeliggjøre i morgen, vil være vår tvil i dag."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -4431,7 +4683,13 @@ window.SL_WISDOM_DATA = {
       "Behold nok kontanter til reelle forpligtelser.",
       "En aktie repræsenterer en ejerandel i en virksomhed.",
       "Tænk på fremtidig indtjening, ikke gårsdagens kurs.",
-      "Bedøm ledelsen efter dens behandling af aktionærerne."
+      "Bedøm ledelsen efter dens behandling af aktionærerne.",
+      "Ingen anstrengelse er uden fejl og mangler.",
+      "Æren tilkommer den, der virkelig står i arenaen.",
+      "Så snart et menneske holder op med at forbedre sig, går det tilbage.",
+      "Det eneste, vi har at frygte, er frygten selv.",
+      "Lykken ligger ikke i blot at eje penge.",
+      "Den eneste grænse for, hvad vi kan virkeliggøre i morgen, vil være vores tvivl i dag."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -4538,7 +4796,13 @@ window.SL_WISDOM_DATA = {
       "Pidä riittävästi käteistä todellisiin velvoitteisiin.",
       "Osake edustaa omistusosuutta yrityksestä.",
       "Ajattele tulevia voittoja, älä eilisen hintaa.",
-      "Arvioi johtoa sen perusteella, miten se kohtelee osakkeenomistajia."
+      "Arvioi johtoa sen perusteella, miten se kohtelee osakkeenomistajia.",
+      "Ei ole ponnistelua ilman virheitä ja puutteita.",
+      "Ansio kuuluu sille, joka todella on areenalla.",
+      "Heti kun ihminen lakkaa kehittämästä itseään, hän alkaa taantua.",
+      "Ainoa asia, jota meidän on pelättävä, on pelko itse.",
+      "Onni ei ole pelkässä rahan omistamisessa.",
+      "Ainoa raja huomisen tavoitteiden toteutumiselle ovat tämän päivän epäilyksemme."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -4645,7 +4909,13 @@ window.SL_WISDOM_DATA = {
       "Чувај довољно готовине за стварне обавезе.",
       "Акција представља власнички удео у предузећу.",
       "Мисли на будућу добит, а не на јучерашњу цену.",
-      "Оцењуј руководство по односу према акционарима."
+      "Оцењуј руководство по односу према акционарима.",
+      "Нема труда без грешака и недостатака.",
+      "Заслуга припада ономе ко је заиста у арени.",
+      "Чим човек престане да се усавршава, почиње да назадује.",
+      "Једино чега треба да се плашимо јесте сам страх.",
+      "Срећа није у пуком поседовању новца.",
+      "Једина препрека остварењу сутрашњих стремљења биће наше данашње сумње."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -4752,7 +5022,13 @@ window.SL_WISDOM_DATA = {
       "Keep enough cash for real obligations.",
       "A share represents part of a business.",
       "Think about future earnings, not yesterday's price.",
-      "Judge management by its treatment of shareholders."
+      "Judge management by its treatment of shareholders.",
+      "There is no effort without error and shortcoming.",
+      "The credit belongs to the man who is actually in the arena.",
+      "As soon as a man ceases to improve, he goes backward.",
+      "The only thing we have to fear is fear itself.",
+      "Happiness lies not in the mere possession of money.",
+      "The only limit to our realization of tomorrow will be our doubts of today."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -4859,7 +5135,13 @@ window.SL_WISDOM_DATA = {
       "Зберігай достатньо коштів для реальних зобов'язань.",
       "Акція представляє частку бізнесу.",
       "Думай про майбутні прибутки, а не вчорашню ціну.",
-      "Оцінюй керівництво за його ставленням до акціонерів."
+      "Оцінюй керівництво за його ставленням до акціонерів.",
+      "Не буває зусиль без помилок і недоліків.",
+      "Заслуга належить тому, хто справді перебуває на арені.",
+      "Щойно людина перестає вдосконалюватися, вона починає рухатися назад.",
+      "Єдине, чого нам слід боятися, — це самого страху.",
+      "Щастя полягає не в самому лише володінні грошима.",
+      "Єдиною перешкодою для здійснення завтрашніх задумів будуть наші сьогоднішні сумніви."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -4966,7 +5248,13 @@ window.SL_WISDOM_DATA = {
       "Сохраняй достаточно денег для реальных обязательств.",
       "Акция представляет собой долю бизнеса.",
       "Думай о будущих доходах, а не вчерашней цене.",
-      "Оценивай руководство по его отношению к акционерам."
+      "Оценивай руководство по его отношению к акционерам.",
+      "Не бывает усилий без ошибок и недостатков.",
+      "Заслуга принадлежит тому, кто действительно находится на арене.",
+      "Как только человек перестаёт совершенствоваться, он начинает двигаться назад.",
+      "Единственное, чего нам следует бояться, — это самого страха.",
+      "Счастье заключается не в одном лишь обладании деньгами.",
+      "Единственной преградой для осуществления завтрашних замыслов станут наши сегодняшние сомнения."
     ]
   }
 };
