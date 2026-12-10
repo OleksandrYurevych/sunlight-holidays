@@ -829,6 +829,56 @@ window.SL_WISDOM_DATA = {
       "kind": "paraphrase",
       "source": "Serena Williams · WTA interview, 2026",
       "sourceUrl": "https://www.wtatennis.com/news/4515467/an-athlete-is-the-best-thing-you-can-be-serena-on-her-return-to-tennis"
+    },
+    {
+      "id": 124,
+      "lang": "uk",
+      "original": "Ласкове теля у двох маток молоко бере.",
+      "kind": "proverb",
+      "author": "Шутова-Чуприна Варвара Іванівна · Учасниця Другої світової війни",
+      "attributions": {
+        "pl": "Shutova-Chupryna Varvara Ivanivna · Uczestniczka II wojny światowej",
+        "de": "Shutova-Chupryna Varvara Ivanivna · Teilnehmerin am Zweiten Weltkrieg",
+        "ar": "Shutova-Chupryna Varvara Ivanivna · مشاركة في الحرب العالمية الثانية",
+        "fr": "Shutova-Chupryna Varvara Ivanivna · Participante à la Seconde Guerre mondiale",
+        "es": "Shutova-Chupryna Varvara Ivanivna · Participante en la Segunda Guerra Mundial",
+        "it": "Shutova-Chupryna Varvara Ivanivna · Partecipante alla Seconda guerra mondiale",
+        "pt": "Shutova-Chupryna Varvara Ivanivna · Participante na Segunda Guerra Mundial",
+        "ro": "Shutova-Chupryna Varvara Ivanivna · Participantă la Al Doilea Război Mondial",
+        "hy": "Shutova-Chupryna Varvara Ivanivna · Երկրորդ համաշխարհային պատերազմի մասնակից",
+        "ka": "Shutova-Chupryna Varvara Ivanivna · მეორე მსოფლიო ომის მონაწილე",
+        "tr": "Shutova-Chupryna Varvara Ivanivna · İkinci Dünya Savaşı katılımcısı",
+        "el": "Shutova-Chupryna Varvara Ivanivna · Συμμετέχουσα στον Β΄ Παγκόσμιο Πόλεμο",
+        "nl": "Shutova-Chupryna Varvara Ivanivna · Deelneemster aan de Tweede Wereldoorlog",
+        "cs": "Shutova-Chupryna Varvara Ivanivna · Účastnice druhé světové války",
+        "sk": "Shutova-Chupryna Varvara Ivanivna · Účastníčka druhej svetovej vojny",
+        "hu": "Shutova-Chupryna Varvara Ivanivna · A második világháború résztvevője",
+        "sv": "Shutova-Chupryna Varvara Ivanivna · Deltagare i andra världskriget",
+        "bg": "Shutova-Chupryna Varvara Ivanivna · Участничка във Втората световна война",
+        "az": "Shutova-Chupryna Varvara Ivanivna · İkinci Dünya müharibəsinin iştirakçısı",
+        "zh-Hans": "Shutova-Chupryna Varvara Ivanivna · 第二次世界大战参与者",
+        "ja": "Shutova-Chupryna Varvara Ivanivna · 第二次世界大戦の参加者",
+        "ko": "Shutova-Chupryna Varvara Ivanivna · 제2차 세계대전 참가자",
+        "he": "Shutova-Chupryna Varvara Ivanivna · משתתפת במלחמת העולם השנייה",
+        "hi": "Shutova-Chupryna Varvara Ivanivna · द्वितीय विश्व युद्ध की प्रतिभागी",
+        "id": "Shutova-Chupryna Varvara Ivanivna · Peserta Perang Dunia II",
+        "vi": "Shutova-Chupryna Varvara Ivanivna · Người tham gia Chiến tranh thế giới thứ hai",
+        "sw": "Shutova-Chupryna Varvara Ivanivna · Mshiriki wa Vita vya Pili vya Dunia",
+        "fa": "Shutova-Chupryna Varvara Ivanivna · شرکت‌کننده در جنگ جهانی دوم",
+        "ur": "Shutova-Chupryna Varvara Ivanivna · دوسری جنگ عظیم کی شریک",
+        "bn": "Shutova-Chupryna Varvara Ivanivna · দ্বিতীয় বিশ্বযুদ্ধের অংশগ্রহণকারী",
+        "th": "Shutova-Chupryna Varvara Ivanivna · ผู้มีส่วนร่วมในสงครามโลกครั้งที่สอง",
+        "ms": "Shutova-Chupryna Varvara Ivanivna · Peserta Perang Dunia Kedua",
+        "fil": "Shutova-Chupryna Varvara Ivanivna · Kalahok sa Ikalawang Digmaang Pandaigdig",
+        "nb": "Shutova-Chupryna Varvara Ivanivna · Deltaker i andre verdenskrig",
+        "da": "Shutova-Chupryna Varvara Ivanivna · Deltager i Anden Verdenskrig",
+        "fi": "Shutova-Chupryna Varvara Ivanivna · Toiseen maailmansotaan osallistunut",
+        "sr": "Shutova-Chupryna Varvara Ivanivna · Учесница Другог светског рата",
+        "en": "Shutova-Chupryna Varvara Ivanivna · World War II participant",
+        "uk": "Шутова-Чуприна Варвара Іванівна · Учасниця Другої світової війни",
+        "ru": "Шутова-Чуприна Варвара Ивановна · Участница Второй мировой войны"
+      },
+      "attributionNote": "Traditional proverb; credited as shared by the named person according to information supplied by the project founder. Biographical details not independently verified."
     }
   ],
   "translations": {
@@ -955,7 +1005,8 @@ window.SL_WISDOM_DATA = {
       "Talent wymaga nauki, wysiłku i skupienia.",
       "Pracuj dla drużyny, nie tylko dla siebie.",
       "Nieudana próba jest lepsza niż rezygnacja z prób.",
-      "Nawet na najwyższym poziomie zawsze można się czegoś nauczyć."
+      "Nawet na najwyższym poziomie zawsze można się czegoś nauczyć.",
+      "Łagodne cielę ssie mleko od dwóch matek."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -1080,7 +1131,8 @@ window.SL_WISDOM_DATA = {
       "Talent braucht Bildung, Einsatz und Konzentration.",
       "Arbeite für das Team, nicht nur für dich selbst.",
       "Ein gescheiterter Versuch ist besser, als es gar nicht zu versuchen.",
-      "Selbst auf höchstem Niveau gibt es noch etwas zu lernen."
+      "Selbst auf höchstem Niveau gibt es noch etwas zu lernen.",
+      "Ein sanftes Kalb bekommt Milch von zwei Müttern."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -1205,7 +1257,8 @@ window.SL_WISDOM_DATA = {
       "تحتاج الموهبة إلى التعليم والجهد والتركيز.",
       "اعمل من أجل الفريق لا من أجل نفسك فقط.",
       "المحاولة الفاشلة أفضل من رفض المحاولة.",
-      "حتى في أعلى المستويات يبقى هناك ما يمكن تعلمه."
+      "حتى في أعلى المستويات يبقى هناك ما يمكن تعلمه.",
+      "العجل الوديع يرضع الحليب من أمّين."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -1330,7 +1383,8 @@ window.SL_WISDOM_DATA = {
       "Le talent demande de la formation, des efforts et de la concentration.",
       "Travaille pour l’équipe, pas seulement pour toi.",
       "Une tentative ratée vaut mieux que le refus d’essayer.",
-      "Même au plus haut niveau, il reste toujours quelque chose à apprendre."
+      "Même au plus haut niveau, il reste toujours quelque chose à apprendre.",
+      "Un veau doux reçoit du lait de deux mères."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -1455,7 +1509,8 @@ window.SL_WISDOM_DATA = {
       "El talento necesita formación, esfuerzo y concentración.",
       "Trabaja para el equipo, no solo para ti.",
       "Un intento fallido es mejor que negarse a intentarlo.",
-      "Incluso al más alto nivel, siempre queda algo por aprender."
+      "Incluso al más alto nivel, siempre queda algo por aprender.",
+      "Un ternero manso recibe leche de dos madres."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -1580,7 +1635,8 @@ window.SL_WISDOM_DATA = {
       "Il talento richiede formazione, impegno e concentrazione.",
       "Lavora per la squadra, non solo per te stesso.",
       "Un tentativo fallito è meglio che rinunciare a provare.",
-      "Anche al massimo livello c’è sempre qualcosa da imparare."
+      "Anche al massimo livello c’è sempre qualcosa da imparare.",
+      "Un vitello mansueto riceve latte da due madri."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -1705,7 +1761,8 @@ window.SL_WISDOM_DATA = {
       "O talento precisa de formação, esforço e concentração.",
       "Trabalha pela equipa, não apenas por ti.",
       "Uma tentativa falhada é melhor do que recusar tentar.",
-      "Mesmo ao mais alto nível, há sempre algo a aprender."
+      "Mesmo ao mais alto nível, há sempre algo a aprender.",
+      "Um bezerro dócil recebe leite de duas mães."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -1830,7 +1887,8 @@ window.SL_WISDOM_DATA = {
       "Talentul are nevoie de educație, efort și concentrare.",
       "Muncește pentru echipă, nu doar pentru tine.",
       "O încercare nereușită este mai bună decât refuzul de a încerca.",
-      "Chiar și la cel mai înalt nivel mai ai ceva de învățat."
+      "Chiar și la cel mai înalt nivel mai ai ceva de învățat.",
+      "Vițelul blând suge lapte de la două mame."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -1955,7 +2013,8 @@ window.SL_WISDOM_DATA = {
       "Տաղանդը կրթություն, ջանք ու կենտրոնացում է պահանջում։",
       "Աշխատիր թիմի համար, ոչ միայն քեզ համար։",
       "Անհաջող փորձն ավելի լավ է, քան փորձելուց հրաժարվելը։",
-      "Նույնիսկ ամենաբարձր մակարդակում դեռ սովորելու բան կա։"
+      "Նույնիսկ ամենաբարձր մակարդակում դեռ սովորելու բան կա։",
+      "Հեզ հորթը երկու մայրից կաթ է ստանում։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -2080,7 +2139,8 @@ window.SL_WISDOM_DATA = {
       "ნიჭს განათლება, ძალისხმევა და კონცენტრაცია სჭირდება.",
       "იმუშავე გუნდისთვის და არა მხოლოდ საკუთარი თავისთვის.",
       "წარუმატებელი მცდელობა სჯობს ცდაზე უარის თქმას.",
-      "უმაღლეს დონეზეც კი ყოველთვის არის რაღაც სასწავლი."
+      "უმაღლეს დონეზეც კი ყოველთვის არის რაღაც სასწავლი.",
+      "თვინიერი ხბო ორი დედისგან იღებს რძეს."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -2205,7 +2265,8 @@ window.SL_WISDOM_DATA = {
       "Yetenek eğitim, çaba ve odaklanma gerektirir.",
       "Sadece kendin için değil, takım için çalış.",
       "Başarısız bir deneme, denemeyi reddetmekten iyidir.",
-      "En üst düzeyde bile öğrenilecek bir şey vardır."
+      "En üst düzeyde bile öğrenilecek bir şey vardır.",
+      "Uysal buzağı iki anadan süt emer."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -2330,7 +2391,8 @@ window.SL_WISDOM_DATA = {
       "Το ταλέντο χρειάζεται εκπαίδευση, προσπάθεια και συγκέντρωση.",
       "Δούλεψε για την ομάδα, όχι μόνο για τον εαυτό σου.",
       "Μια αποτυχημένη προσπάθεια είναι καλύτερη από την άρνηση να προσπαθήσεις.",
-      "Ακόμη και στο υψηλότερο επίπεδο υπάρχει κάτι να μάθεις."
+      "Ακόμη και στο υψηλότερο επίπεδο υπάρχει κάτι να μάθεις.",
+      "Ένα ήμερο μοσχάρι παίρνει γάλα από δύο μητέρες."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -2455,7 +2517,8 @@ window.SL_WISDOM_DATA = {
       "Talent vraagt om opleiding, inspanning en concentratie.",
       "Werk voor het team, niet alleen voor jezelf.",
       "Een mislukte poging is beter dan weigeren het te proberen.",
-      "Zelfs op het hoogste niveau valt er nog iets te leren."
+      "Zelfs op het hoogste niveau valt er nog iets te leren.",
+      "Een zachtaardig kalf krijgt melk van twee moeders."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -2580,7 +2643,8 @@ window.SL_WISDOM_DATA = {
       "Talent potřebuje vzdělání, úsilí a soustředění.",
       "Pracuj pro tým, nejen pro sebe.",
       "Neúspěšný pokus je lepší než odmítnout to zkusit.",
-      "I na nejvyšší úrovni je stále co se učit."
+      "I na nejvyšší úrovni je stále co se učit.",
+      "Mírné tele saje mléko od dvou matek."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -2705,7 +2769,8 @@ window.SL_WISDOM_DATA = {
       "Talent potrebuje vzdelanie, úsilie a sústredenie.",
       "Pracuj pre tím, nielen pre seba.",
       "Neúspešný pokus je lepší ako odmietnuť to skúsiť.",
-      "Aj na najvyššej úrovni sa stále máš čo učiť."
+      "Aj na najvyššej úrovni sa stále máš čo učiť.",
+      "Krotké teľa saje mlieko od dvoch matiek."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -2830,7 +2895,8 @@ window.SL_WISDOM_DATA = {
       "A tehetséghez tanulás, erőfeszítés és összpontosítás kell.",
       "Dolgozz a csapatért, ne csak magadért.",
       "Egy sikertelen próbálkozás jobb, mint meg sem próbálni.",
-      "Még a legmagasabb szinten is van mit tanulni."
+      "Még a legmagasabb szinten is van mit tanulni.",
+      "A szelíd borjú két anyától kap tejet."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -2955,7 +3021,8 @@ window.SL_WISDOM_DATA = {
       "Talang kräver utbildning, ansträngning och fokus.",
       "Arbeta för laget, inte bara för dig själv.",
       "Ett misslyckat försök är bättre än att vägra försöka.",
-      "Även på högsta nivå finns det något att lära."
+      "Även på högsta nivå finns det något att lära.",
+      "En mild kalv får mjölk från två mödrar."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -3080,7 +3147,8 @@ window.SL_WISDOM_DATA = {
       "Талантът изисква образование, усилия и съсредоточеност.",
       "Работи за отбора, а не само за себе си.",
       "Неуспешният опит е по-добър от отказа да опиташ.",
-      "Дори на най-високо ниво винаги има какво да научиш."
+      "Дори на най-високо ниво винаги има какво да научиш.",
+      "Кроткото теле суче мляко от две майки."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -3205,7 +3273,8 @@ window.SL_WISDOM_DATA = {
       "İstedad təhsil, səy və diqqət tələb edir.",
       "Təkcə özün üçün deyil, komanda üçün çalış.",
       "Uğursuz cəhd cəhd etməkdən imtinadan yaxşıdır.",
-      "Ən yüksək səviyyədə belə öyrəniləcək bir şey var."
+      "Ən yüksək səviyyədə belə öyrəniləcək bir şey var.",
+      "Həlim buzov iki anadan süd əmər."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -3330,7 +3399,8 @@ window.SL_WISDOM_DATA = {
       "天赋需要教育、努力和专注。",
       "为团队努力，而不仅仅是为了自己。",
       "尝试失败也比拒绝尝试好。",
-      "即使达到最高水平，也仍有值得学习的东西。"
+      "即使达到最高水平，也仍有值得学习的东西。",
+      "温顺的小牛能从两位母亲那里喝到奶。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -3455,7 +3525,8 @@ window.SL_WISDOM_DATA = {
       "才能には教育と努力と集中力が必要だ。",
       "自分のためだけでなくチームのために努力せよ。",
       "挑戦して失敗する方が、挑戦を拒むよりよい。",
-      "最高のレベルに達しても学ぶべきことはある。"
+      "最高のレベルに達しても学ぶべきことはある。",
+      "おとなしい子牛は二頭の母牛から乳をもらう。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -3580,7 +3651,8 @@ window.SL_WISDOM_DATA = {
       "재능에는 교육과 노력과 집중력이 필요하다.",
       "자신만이 아니라 팀을 위해 노력하라.",
       "실패한 시도도 시도하지 않는 것보다 낫다.",
-      "최고의 수준에서도 배울 것이 남아 있다."
+      "최고의 수준에서도 배울 것이 남아 있다.",
+      "온순한 송아지는 두 어미에게서 젖을 얻는다."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -3705,7 +3777,8 @@ window.SL_WISDOM_DATA = {
       "כישרון דורש השכלה, מאמץ וריכוז.",
       "עבוד למען הקבוצה, לא רק למען עצמך.",
       "ניסיון שנכשל עדיף על סירוב לנסות.",
-      "גם ברמה הגבוהה ביותר יש עוד מה ללמוד."
+      "גם ברמה הגבוהה ביותר יש עוד מה ללמוד.",
+      "עגל עדין מקבל חלב משתי אימהות."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -3830,7 +3903,8 @@ window.SL_WISDOM_DATA = {
       "प्रतिभा को शिक्षा, प्रयास और एकाग्रता चाहिए।",
       "सिर्फ अपने लिए नहीं, टीम के लिए काम करो।",
       "असफल प्रयास, प्रयास करने से इनकार करने से बेहतर है।",
-      "सर्वोच्च स्तर पर भी कुछ सीखना बाकी रहता है।"
+      "सर्वोच्च स्तर पर भी कुछ सीखना बाकी रहता है।",
+      "विनम्र बछड़े को दो माताओं से दूध मिलता है।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -3955,7 +4029,8 @@ window.SL_WISDOM_DATA = {
       "Bakat membutuhkan pendidikan, usaha, dan fokus.",
       "Bekerjalah untuk tim, bukan hanya untuk diri sendiri.",
       "Percobaan yang gagal lebih baik daripada menolak mencoba.",
-      "Bahkan di tingkat tertinggi, masih ada hal yang dapat dipelajari."
+      "Bahkan di tingkat tertinggi, masih ada hal yang dapat dipelajari.",
+      "Anak sapi yang jinak mendapat susu dari dua induk."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -4080,7 +4155,8 @@ window.SL_WISDOM_DATA = {
       "Tài năng cần giáo dục, nỗ lực và tập trung.",
       "Hãy làm việc vì đội, không chỉ vì bản thân.",
       "Thử mà thất bại vẫn tốt hơn từ chối thử.",
-      "Ngay cả ở trình độ cao nhất, vẫn còn điều để học."
+      "Ngay cả ở trình độ cao nhất, vẫn còn điều để học.",
+      "Bê hiền lành được bú sữa từ hai bò mẹ."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -4205,7 +4281,8 @@ window.SL_WISDOM_DATA = {
       "Kipaji kinahitaji elimu, juhudi na umakini.",
       "Fanya kazi kwa ajili ya timu, si kwa ajili yako tu.",
       "Jaribio lililoshindwa ni bora kuliko kukataa kujaribu.",
-      "Hata katika kiwango cha juu kabisa bado kuna jambo la kujifunza."
+      "Hata katika kiwango cha juu kabisa bado kuna jambo la kujifunza.",
+      "Ndama mpole hupata maziwa kutoka kwa mama wawili."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -4330,7 +4407,8 @@ window.SL_WISDOM_DATA = {
       "استعداد به آموزش، تلاش و تمرکز نیاز دارد.",
       "برای تیم کار کن، نه فقط برای خودت.",
       "تلاش ناموفق بهتر از امتناع از تلاش است.",
-      "حتی در بالاترین سطح هم چیزی برای آموختن وجود دارد."
+      "حتی در بالاترین سطح هم چیزی برای آموختن وجود دارد.",
+      "گوسالهٔ رام از دو مادر شیر می‌گیرد."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -4455,7 +4533,8 @@ window.SL_WISDOM_DATA = {
       "صلاحیت کو تعلیم، محنت اور توجہ درکار ہے۔",
       "صرف اپنے لیے نہیں، ٹیم کے لیے کام کرو۔",
       "ناکام کوشش کوشش سے انکار کرنے سے بہتر ہے۔",
-      "اعلیٰ ترین سطح پر بھی کچھ سیکھنا باقی رہتا ہے۔"
+      "اعلیٰ ترین سطح پر بھی کچھ سیکھنا باقی رہتا ہے۔",
+      "نرم مزاج بچھڑا دو ماؤں سے دودھ پیتا ہے۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -4580,7 +4659,8 @@ window.SL_WISDOM_DATA = {
       "প্রতিভার জন্য শিক্ষা, পরিশ্রম ও মনোযোগ দরকার।",
       "শুধু নিজের জন্য নয়, দলের জন্য কাজ করো।",
       "ব্যর্থ চেষ্টা চেষ্টা না করার চেয়ে ভালো।",
-      "সর্বোচ্চ স্তরেও শেখার কিছু থাকে।"
+      "সর্বোচ্চ স্তরেও শেখার কিছু থাকে।",
+      "শান্ত স্বভাবের বাছুর দুই মায়ের কাছ থেকে দুধ পায়।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -4705,7 +4785,8 @@ window.SL_WISDOM_DATA = {
       "พรสวรรค์ต้องอาศัยการศึกษา ความพยายาม และสมาธิ",
       "ทำงานเพื่อทีม ไม่ใช่เพียงเพื่อตนเอง",
       "ความพยายามที่ล้มเหลวดีกว่าการปฏิเสธที่จะลอง",
-      "แม้ในระดับสูงสุดก็ยังมีสิ่งให้เรียนรู้"
+      "แม้ในระดับสูงสุดก็ยังมีสิ่งให้เรียนรู้",
+      "ลูกวัวที่อ่อนโยนได้กินนมจากแม่วัวสองตัว"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -4830,7 +4911,8 @@ window.SL_WISDOM_DATA = {
       "Bakat memerlukan pendidikan, usaha dan tumpuan.",
       "Bekerjalah untuk pasukan, bukan hanya untuk diri sendiri.",
       "Percubaan yang gagal lebih baik daripada enggan mencuba.",
-      "Walaupun di peringkat tertinggi, masih ada perkara untuk dipelajari."
+      "Walaupun di peringkat tertinggi, masih ada perkara untuk dipelajari.",
+      "Anak lembu yang jinak mendapat susu daripada dua induk."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -4955,7 +5037,8 @@ window.SL_WISDOM_DATA = {
       "Ang talento ay nangangailangan ng edukasyon, pagsisikap at pokus.",
       "Magtrabaho para sa koponan, hindi lamang para sa sarili.",
       "Mas mabuti ang nabigong pagtatangka kaysa tumangging sumubok.",
-      "Kahit sa pinakamataas na antas, may matututuhan pa."
+      "Kahit sa pinakamataas na antas, may matututuhan pa.",
+      "Ang maamong guya ay nakakakuha ng gatas mula sa dalawang ina."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -5080,7 +5163,8 @@ window.SL_WISDOM_DATA = {
       "Talent krever utdanning, innsats og konsentrasjon.",
       "Arbeid for laget, ikke bare for deg selv.",
       "Et mislykket forsøk er bedre enn å nekte å prøve.",
-      "Selv på øverste nivå er det fortsatt noe å lære."
+      "Selv på øverste nivå er det fortsatt noe å lære.",
+      "En mild kalv får melk fra to mødre."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -5205,7 +5289,8 @@ window.SL_WISDOM_DATA = {
       "Talent kræver uddannelse, indsats og koncentration.",
       "Arbejd for holdet, ikke kun for dig selv.",
       "Et mislykket forsøg er bedre end at nægte at prøve.",
-      "Selv på højeste niveau er der stadig noget at lære."
+      "Selv på højeste niveau er der stadig noget at lære.",
+      "En mild kalv får mælk fra to mødre."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -5330,7 +5415,8 @@ window.SL_WISDOM_DATA = {
       "Lahjakkuus vaatii koulutusta, ponnistelua ja keskittymistä.",
       "Tee työtä joukkueen eteen, älä vain itsesi vuoksi.",
       "Epäonnistunut yritys on parempi kuin yrittämättä jättäminen.",
-      "Korkeimmallakin tasolla on vielä opittavaa."
+      "Korkeimmallakin tasolla on vielä opittavaa.",
+      "Lempeä vasikka saa maitoa kahdelta emolta."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -5455,7 +5541,8 @@ window.SL_WISDOM_DATA = {
       "Таленат захтева образовање, труд и усредсређеност.",
       "Ради за тим, а не само за себе.",
       "Неуспео покушај је бољи од одбијања да покушаш.",
-      "Чак и на највишем нивоу има још шта да се научи."
+      "Чак и на највишем нивоу има још шта да се научи.",
+      "Кротко теле сиса млеко од две мајке."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -5580,7 +5667,8 @@ window.SL_WISDOM_DATA = {
       "Talent needs education, effort and focus.",
       "Work for the team, not just for yourself.",
       "A failed attempt is better than refusing to try.",
-      "Even at the highest level, there is still something to learn."
+      "Even at the highest level, there is still something to learn.",
+      "A gentle calf gets milk from two mothers."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -5705,7 +5793,8 @@ window.SL_WISDOM_DATA = {
       "Талант потребує освіти, зусиль і зосередженості.",
       "Працюй заради команди, а не лише заради себе.",
       "Невдала спроба краща за відмову спробувати.",
-      "Навіть на найвищому рівні завжди є чого навчитися."
+      "Навіть на найвищому рівні завжди є чого навчитися.",
+      "Ласкове теля у двох маток молоко бере."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -5830,7 +5919,8 @@ window.SL_WISDOM_DATA = {
       "Талант требует образования, усилий и сосредоточенности.",
       "Работай ради команды, а не только ради себя.",
       "Неудачная попытка лучше отказа попробовать.",
-      "Даже на высшем уровне всегда есть чему научиться."
+      "Даже на высшем уровне всегда есть чему научиться.",
+      "Ласковый телёнок у двух маток молоко берёт."
     ]
   }
 };
