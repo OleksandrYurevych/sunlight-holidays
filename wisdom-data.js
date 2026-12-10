@@ -1427,6 +1427,34 @@ window.SL_WISDOM_DATA = {
       "original": "Hat man sein Warum des Lebens, so verträgt man sich fast mit jedem Wie.",
       "kind": "quote",
       "author": "Friedrich Nietzsche · Götzen-Dämmerung, Sprüche und Pfeile, 12"
+    },
+    {
+      "id": 207,
+      "lang": "en",
+      "original": "Make room for what matters by saying no to distractions.",
+      "kind": "reflection",
+      "source": "Steve Jobs · focus"
+    },
+    {
+      "id": 208,
+      "lang": "en",
+      "original": "Invest time in developing yourself.",
+      "kind": "reflection",
+      "source": "Jim Rohn · personal development"
+    },
+    {
+      "id": 209,
+      "lang": "en",
+      "original": "Break a difficult goal into manageable steps.",
+      "kind": "reflection",
+      "source": "Brian Tracy · goal setting"
+    },
+    {
+      "id": 210,
+      "lang": "en",
+      "original": "Treat setbacks as opportunities to learn.",
+      "kind": "reflection",
+      "source": "Jack Ma · learning from setbacks"
     }
   ],
   "translations": {
@@ -1636,7 +1664,11 @@ window.SL_WISDOM_DATA = {
       "Sprawdź swoje założenia, zanim uznasz ograniczenie.",
       "Zrozum biznes, zanim w niego zainwestujesz.",
       "Ucz się na porażkach i zaczynaj od nowa z większym zrozumieniem.",
-      "Kto ma po co żyć, zniesie niemal każde jak."
+      "Kto ma po co żyć, zniesie niemal każde jak.",
+      "Znajduj czas na ważne sprawy, rezygnując z rozpraszaczy.",
+      "Inwestuj czas we własny rozwój.",
+      "Podziel trudny cel na wykonalne kroki.",
+      "Traktuj niepowodzenia jako okazje do nauki."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -1844,7 +1876,11 @@ window.SL_WISDOM_DATA = {
       "Hinterfrage deine Annahmen, bevor du eine Grenze akzeptierst.",
       "Verstehe das Unternehmen, bevor du darin investierst.",
       "Lerne aus Fehlschlägen und beginne mit größerem Verständnis erneut.",
-      "Hat man sein Warum des Lebens, so verträgt man sich fast mit jedem Wie."
+      "Hat man sein Warum des Lebens, so verträgt man sich fast mit jedem Wie.",
+      "Schaffe Raum für Wichtiges, indem du Ablenkungen ablehnst.",
+      "Investiere Zeit in deine eigene Entwicklung.",
+      "Unterteile ein schwieriges Ziel in machbare Schritte.",
+      "Betrachte Rückschläge als Lernchancen."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -2052,7 +2088,11 @@ window.SL_WISDOM_DATA = {
       "راجع افتراضاتك قبل قبول أي قيد.",
       "افهم النشاط التجاري قبل الاستثمار فيه.",
       "تعلم من الفشل وابدأ من جديد بفهم أعمق.",
-      "من يعرف لماذا يعيش يستطيع تحمل أي كيفية تقريباً."
+      "من يعرف لماذا يعيش يستطيع تحمل أي كيفية تقريباً.",
+      "أفسح المجال لما يهم برفض المشتتات.",
+      "استثمر وقتك في تطوير ذاتك.",
+      "قسّم الهدف الصعب إلى خطوات قابلة للتنفيذ.",
+      "اعتبر الانتكاسات فرصاً للتعلم."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -2260,7 +2300,11 @@ window.SL_WISDOM_DATA = {
       "Remets tes hypothèses en question avant d’accepter une limite.",
       "Comprends une entreprise avant d’y investir.",
       "Apprends de tes échecs et recommence avec une meilleure compréhension.",
-      "Celui qui a un pourquoi de vivre peut supporter presque n’importe quel comment."
+      "Celui qui a un pourquoi de vivre peut supporter presque n’importe quel comment.",
+      "Fais de la place à l’essentiel en refusant les distractions.",
+      "Investis du temps dans ton développement personnel.",
+      "Divise un objectif difficile en étapes réalisables.",
+      "Considère les revers comme des occasions d’apprendre."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -2468,7 +2512,11 @@ window.SL_WISDOM_DATA = {
       "Cuestiona tus supuestos antes de aceptar una limitación.",
       "Comprende el negocio antes de invertir en él.",
       "Aprende del fracaso y vuelve a empezar con mayor comprensión.",
-      "Quien tiene un porqué para vivir puede soportar casi cualquier cómo."
+      "Quien tiene un porqué para vivir puede soportar casi cualquier cómo.",
+      "Haz espacio para lo importante rechazando las distracciones.",
+      "Invierte tiempo en tu propio desarrollo.",
+      "Divide una meta difícil en pasos realizables.",
+      "Considera los contratiempos oportunidades para aprender."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -2676,7 +2724,11 @@ window.SL_WISDOM_DATA = {
       "Metti in discussione le tue supposizioni prima di accettare un limite.",
       "Comprendi l’impresa prima di investirvi.",
       "Impara dai fallimenti e ricomincia con maggiore comprensione.",
-      "Chi ha un perché per vivere può sopportare quasi ogni come."
+      "Chi ha un perché per vivere può sopportare quasi ogni come.",
+      "Fai spazio a ciò che conta rinunciando alle distrazioni.",
+      "Investi tempo nella tua crescita personale.",
+      "Suddividi un obiettivo difficile in passi realizzabili.",
+      "Considera gli insuccessi occasioni per imparare."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -2884,7 +2936,11 @@ window.SL_WISDOM_DATA = {
       "Questiona as tuas suposições antes de aceitar uma limitação.",
       "Compreende o negócio antes de investir nele.",
       "Aprende com os fracassos e recomeça com maior compreensão.",
-      "Quem tem um porquê para viver suporta quase qualquer como."
+      "Quem tem um porquê para viver suporta quase qualquer como.",
+      "Abre espaço para o que importa, recusando distrações.",
+      "Investe tempo no teu desenvolvimento pessoal.",
+      "Divide um objetivo difícil em etapas realizáveis.",
+      "Encara os contratempos como oportunidades de aprendizagem."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -3092,7 +3148,11 @@ window.SL_WISDOM_DATA = {
       "Pune-ți la îndoială presupunerile înainte de a accepta o limitare.",
       "Înțelege afacerea înainte de a investi în ea.",
       "Învață din eșecuri și începe din nou cu o înțelegere mai profundă.",
-      "Cine are un de ce pentru a trăi poate îndura aproape orice cum."
+      "Cine are un de ce pentru a trăi poate îndura aproape orice cum.",
+      "Fă loc lucrurilor importante renunțând la distrageri.",
+      "Investește timp în propria dezvoltare.",
+      "Împarte un obiectiv dificil în pași realizabili.",
+      "Privește eșecurile ca oportunități de învățare."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -3300,7 +3360,11 @@ window.SL_WISDOM_DATA = {
       "Կասկածի տակ առ ենթադրություններդ նախքան սահմանափակումն ընդունելը։",
       "Հասկացիր բիզնեսը նախքան դրանում ներդրում կատարելը։",
       "Սովորիր անհաջողություններից և նորից սկսիր ավելի խոր ըմբռնմամբ։",
-      "Ով գիտի, թե ինչու է ապրում, կարող է դիմանալ գրեթե ցանկացած ինչպեսի։"
+      "Ով գիտի, թե ինչու է ապրում, կարող է դիմանալ գրեթե ցանկացած ինչպեսի։",
+      "Տեղ բացիր կարևորի համար՝ հրաժարվելով շեղող զբաղմունքներից։",
+      "Ժամանակ ներդրու սեփական զարգացման մեջ։",
+      "Բարդ նպատակը բաժանիր իրագործելի քայլերի։",
+      "Անհաջողությունները դիտիր որպես սովորելու հնարավորություն։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -3508,7 +3572,11 @@ window.SL_WISDOM_DATA = {
       "შეამოწმე შენი ვარაუდები, სანამ შეზღუდვას მიიღებ.",
       "გაიგე ბიზნესი, სანამ მასში ფულს ჩადებ.",
       "ისწავლე მარცხისგან და თავიდან დაიწყე უფრო ღრმა გაგებით.",
-      "ვინც იცის, რატომ ცხოვრობს, თითქმის ნებისმიერ როგორს გაუძლებს."
+      "ვინც იცის, რატომ ცხოვრობს, თითქმის ნებისმიერ როგორს გაუძლებს.",
+      "მნიშვნელოვანისთვის ადგილი გაათავისუფლე ყურადღების გამფანტავ საკითხებზე უარის თქმით.",
+      "დრო საკუთარ განვითარებაში ჩადე.",
+      "რთული მიზანი შესრულებად ნაბიჯებად დაყავი.",
+      "წარუმატებლობა სწავლის შესაძლებლობად აღიქვი."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -3716,7 +3784,11 @@ window.SL_WISDOM_DATA = {
       "Bir sınırlamayı kabul etmeden önce varsayımlarını sorgula.",
       "Yatırım yapmadan önce işletmeyi anla.",
       "Başarısızlıktan öğren ve daha derin bir anlayışla yeniden başla.",
-      "Yaşamak için bir nedeni olan kişi hemen her nasıla katlanabilir."
+      "Yaşamak için bir nedeni olan kişi hemen her nasıla katlanabilir.",
+      "Dikkat dağıtıcı şeylere hayır diyerek önemli olana yer aç.",
+      "Kendi gelişimine zaman ayır.",
+      "Zor bir hedefi uygulanabilir adımlara böl.",
+      "Aksilikleri öğrenme fırsatı olarak gör."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -3924,7 +3996,11 @@ window.SL_WISDOM_DATA = {
       "Αμφισβήτησε τις υποθέσεις σου πριν αποδεχτείς έναν περιορισμό.",
       "Κατανόησε την επιχείρηση πριν επενδύσεις σε αυτήν.",
       "Μάθε από την αποτυχία και ξεκίνα ξανά με μεγαλύτερη κατανόηση.",
-      "Όποιος έχει ένα γιατί για να ζει μπορεί να αντέξει σχεδόν κάθε πώς."
+      "Όποιος έχει ένα γιατί για να ζει μπορεί να αντέξει σχεδόν κάθε πώς.",
+      "Κάνε χώρο για τα σημαντικά απορρίπτοντας τους περισπασμούς.",
+      "Επένδυσε χρόνο στην προσωπική σου ανάπτυξη.",
+      "Χώρισε έναν δύσκολο στόχο σε εφικτά βήματα.",
+      "Δες τις αποτυχίες ως ευκαιρίες μάθησης."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -4132,7 +4208,11 @@ window.SL_WISDOM_DATA = {
       "Bevraag je aannames voordat je een beperking accepteert.",
       "Begrijp het bedrijf voordat je erin investeert.",
       "Leer van mislukkingen en begin opnieuw met meer inzicht.",
-      "Wie een waarom heeft om te leven, kan bijna elk hoe verdragen."
+      "Wie een waarom heeft om te leven, kan bijna elk hoe verdragen.",
+      "Maak ruimte voor wat belangrijk is door afleidingen te weigeren.",
+      "Investeer tijd in je eigen ontwikkeling.",
+      "Verdeel een moeilijk doel in haalbare stappen.",
+      "Zie tegenslagen als kansen om te leren."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -4340,7 +4420,11 @@ window.SL_WISDOM_DATA = {
       "Zpochybni své předpoklady, než přijmeš omezení.",
       "Porozuměj podniku, než do něj investuješ.",
       "Pouč se z neúspěchu a začni znovu s hlubším porozuměním.",
-      "Kdo má proč žít, snese téměř každé jak."
+      "Kdo má proč žít, snese téměř každé jak.",
+      "Udělej prostor pro důležité věci odmítnutím rozptýlení.",
+      "Investuj čas do vlastního rozvoje.",
+      "Rozděl obtížný cíl na zvládnutelné kroky.",
+      "Vnímej nezdary jako příležitosti k učení."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -4548,7 +4632,11 @@ window.SL_WISDOM_DATA = {
       "Spochybni svoje predpoklady, kým prijmeš obmedzenie.",
       "Pochop podnik, skôr než doň investuješ.",
       "Pouč sa z neúspechu a začni znova s hlbším pochopením.",
-      "Kto má prečo žiť, znesie takmer každé ako."
+      "Kto má prečo žiť, znesie takmer každé ako.",
+      "Urob priestor pre dôležité veci odmietnutím rozptýlení.",
+      "Investuj čas do vlastného rozvoja.",
+      "Rozdeľ náročný cieľ na zvládnuteľné kroky.",
+      "Vnímaj neúspechy ako príležitosti na učenie."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -4756,7 +4844,11 @@ window.SL_WISDOM_DATA = {
       "Kérdőjelezd meg a feltételezéseidet, mielőtt elfogadsz egy korlátot.",
       "Értsd meg a vállalkozást, mielőtt befektetsz.",
       "Tanulj a kudarcból, és kezdd újra nagyobb megértéssel.",
-      "Akinek van miért élnie, szinte minden hogyant elvisel."
+      "Akinek van miért élnie, szinte minden hogyant elvisel.",
+      "Mondj nemet a figyelemelterelésre, hogy helyet teremts a fontos dolgoknak.",
+      "Fektess időt saját fejlődésedbe.",
+      "Bontsd a nehéz célt megvalósítható lépésekre.",
+      "Tekints a kudarcokra tanulási lehetőségként."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -4964,7 +5056,11 @@ window.SL_WISDOM_DATA = {
       "Ifrågasätt dina antaganden innan du accepterar en begränsning.",
       "Förstå företaget innan du investerar i det.",
       "Lär av misslyckanden och börja om med större förståelse.",
-      "Den som har ett varför att leva kan uthärda nästan varje hur."
+      "Den som har ett varför att leva kan uthärda nästan varje hur.",
+      "Gör plats för det viktiga genom att säga nej till distraktioner.",
+      "Investera tid i din egen utveckling.",
+      "Dela upp ett svårt mål i hanterbara steg.",
+      "Se motgångar som möjligheter att lära."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -5172,7 +5268,11 @@ window.SL_WISDOM_DATA = {
       "Поставяй под въпрос предположенията си, преди да приемеш ограничение.",
       "Разбери бизнеса, преди да инвестираш в него.",
       "Учи се от неуспехите и започвай отново с по-дълбоко разбиране.",
-      "Който има защо да живее, може да понесе почти всяко как."
+      "Който има защо да живее, може да понесе почти всяко как.",
+      "Освобождавай място за важното, като отказваш разсейващите занимания.",
+      "Инвестирай време в собственото си развитие.",
+      "Разделяй трудната цел на изпълними стъпки.",
+      "Приемай неуспехите като възможности за учене."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -5380,7 +5480,11 @@ window.SL_WISDOM_DATA = {
       "Məhdudiyyəti qəbul etməzdən əvvəl fərziyyələrini sorğula.",
       "Sərmayə qoymazdan əvvəl biznesi anla.",
       "Uğursuzluqdan öyrən və daha dərindən anlayaraq yenidən başla.",
-      "Yaşamaq üçün səbəbi olan insan demək olar ki, hər cür şəraitə dözə bilər."
+      "Yaşamaq üçün səbəbi olan insan demək olar ki, hər cür şəraitə dözə bilər.",
+      "Diqqəti yayındıran şeylərdən imtina edərək vacib olanlara yer aç.",
+      "Öz inkişafına vaxt ayır.",
+      "Çətin məqsədi həyata keçirilə bilən addımlara böl.",
+      "Uğursuzluqları öyrənmək fürsəti kimi qəbul et."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -5588,7 +5692,11 @@ window.SL_WISDOM_DATA = {
       "接受限制之前，先质疑自己的假设。",
       "投资一家企业之前，先了解它。",
       "从失败中学习，以更深的理解重新开始。",
-      "知道为何而活的人，几乎能承受任何活法。"
+      "知道为何而活的人，几乎能承受任何活法。",
+      "拒绝干扰，为真正重要的事情腾出空间。",
+      "投入时间提升自己。",
+      "把困难的目标分解成可行的步骤。",
+      "把挫折视为学习的机会。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -5796,7 +5904,11 @@ window.SL_WISDOM_DATA = {
       "制約を受け入れる前に、自分の前提を疑おう。",
       "投資する前に、その事業を理解しよう。",
       "失敗から学び、より深い理解を持って再出発しよう。",
-      "生きる理由を持つ者は、ほとんどどんな生き方にも耐えられる。"
+      "生きる理由を持つ者は、ほとんどどんな生き方にも耐えられる。",
+      "気を散らすものを断り、大切なことに時間を使おう。",
+      "自分の成長に時間を投資しよう。",
+      "難しい目標を実行可能な段階に分けよう。",
+      "挫折を学びの機会と捉えよう。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -6004,7 +6116,11 @@ window.SL_WISDOM_DATA = {
       "한계를 받아들이기 전에 자신의 가정을 의심하라.",
       "투자하기 전에 그 사업을 이해하라.",
       "실패에서 배우고 더 깊은 이해를 바탕으로 다시 시작하라.",
-      "살아갈 이유가 있는 사람은 거의 모든 상황을 견딜 수 있다."
+      "살아갈 이유가 있는 사람은 거의 모든 상황을 견딜 수 있다.",
+      "방해 요소를 거절하고 중요한 일에 집중할 여유를 만들어라.",
+      "자기 계발에 시간을 투자하라.",
+      "어려운 목표를 실행 가능한 단계로 나누어라.",
+      "좌절을 배움의 기회로 여겨라."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -6212,7 +6328,11 @@ window.SL_WISDOM_DATA = {
       "בחן את הנחותיך לפני שתקבל מגבלה.",
       "הבן את העסק לפני שתשקיע בו.",
       "למד מכישלון והתחל מחדש מתוך הבנה עמוקה יותר.",
-      "מי שיש לו למה לחיות יכול לשאת כמעט כל איך."
+      "מי שיש לו למה לחיות יכול לשאת כמעט כל איך.",
+      "פנה מקום לדברים החשובים באמצעות ויתור על הסחות דעת.",
+      "השקע זמן בהתפתחות האישית שלך.",
+      "חלק יעד קשה לצעדים בני ביצוע.",
+      "ראה במכשולים הזדמנויות ללמידה."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -6420,7 +6540,11 @@ window.SL_WISDOM_DATA = {
       "किसी सीमा को स्वीकार करने से पहले अपनी धारणाओं पर सवाल करो।",
       "निवेश करने से पहले व्यवसाय को समझो।",
       "असफलता से सीखो और अधिक समझ के साथ फिर शुरू करो।",
-      "जिसके पास जीने का कारण है, वह लगभग हर परिस्थिति सह सकता है।"
+      "जिसके पास जीने का कारण है, वह लगभग हर परिस्थिति सह सकता है।",
+      "ध्यान भटकाने वाली चीजों को छोड़कर महत्वपूर्ण कामों के लिए जगह बनाओ।",
+      "अपने विकास में समय लगाओ।",
+      "कठिन लक्ष्य को छोटे, संभव चरणों में बाँटो।",
+      "असफलताओं को सीखने के अवसर समझो।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -6628,7 +6752,11 @@ window.SL_WISDOM_DATA = {
       "Pertanyakan asumsi sebelum menerima suatu batasan.",
       "Pahami bisnis sebelum berinvestasi di dalamnya.",
       "Belajarlah dari kegagalan dan mulai kembali dengan pemahaman lebih dalam.",
-      "Orang yang memiliki alasan untuk hidup dapat menanggung hampir segala keadaan."
+      "Orang yang memiliki alasan untuk hidup dapat menanggung hampir segala keadaan.",
+      "Sediakan ruang bagi hal penting dengan menolak gangguan.",
+      "Investasikan waktu untuk pengembangan diri.",
+      "Pecah tujuan sulit menjadi langkah yang dapat dilakukan.",
+      "Anggap kemunduran sebagai kesempatan belajar."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -6836,7 +6964,11 @@ window.SL_WISDOM_DATA = {
       "Hãy xem xét lại giả định của mình trước khi chấp nhận một giới hạn.",
       "Hãy hiểu doanh nghiệp trước khi đầu tư vào đó.",
       "Học từ thất bại và bắt đầu lại với hiểu biết sâu sắc hơn.",
-      "Người có lý do để sống có thể chịu đựng gần như mọi hoàn cảnh."
+      "Người có lý do để sống có thể chịu đựng gần như mọi hoàn cảnh.",
+      "Dành chỗ cho điều quan trọng bằng cách từ chối những thứ gây xao nhãng.",
+      "Đầu tư thời gian phát triển bản thân.",
+      "Chia mục tiêu khó thành các bước khả thi.",
+      "Xem thất bại là cơ hội học hỏi."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -7044,7 +7176,11 @@ window.SL_WISDOM_DATA = {
       "Chunguza dhana zako kabla ya kukubali kizuizi.",
       "Ielewe biashara kabla ya kuwekeza ndani yake.",
       "Jifunze kutokana na kushindwa na uanze tena kwa uelewa mkubwa zaidi.",
-      "Mwenye sababu ya kuishi anaweza kustahimili karibu hali yoyote."
+      "Mwenye sababu ya kuishi anaweza kustahimili karibu hali yoyote.",
+      "Tenga nafasi kwa mambo muhimu kwa kukataa vikengeushi.",
+      "Wekeza muda katika kujiendeleza.",
+      "Gawanya lengo gumu katika hatua zinazotekelezeka.",
+      "Chukulia vikwazo kama fursa za kujifunza."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -7252,7 +7388,11 @@ window.SL_WISDOM_DATA = {
       "پیش از پذیرفتن محدودیت، فرض‌های خود را زیر سؤال ببر.",
       "پیش از سرمایه‌گذاری، کسب‌وکار را بشناس.",
       "از شکست بیاموز و با درکی عمیق‌تر دوباره آغاز کن.",
-      "کسی که چرایی زندگی را دارد، تقریباً هر چگونگی را تحمل می‌کند."
+      "کسی که چرایی زندگی را دارد، تقریباً هر چگونگی را تحمل می‌کند.",
+      "با کنار گذاشتن عوامل حواس‌پرتی برای امور مهم جا باز کن.",
+      "برای رشد خود وقت بگذار.",
+      "هدف دشوار را به گام‌های عملی تقسیم کن.",
+      "ناکامی‌ها را فرصت یادگیری بدان."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -7460,7 +7600,11 @@ window.SL_WISDOM_DATA = {
       "کسی حد کو قبول کرنے سے پہلے اپنے مفروضوں پر سوال کرو۔",
       "سرمایہ کاری سے پہلے کاروبار کو سمجھو۔",
       "ناکامی سے سیکھو اور زیادہ سمجھ کے ساتھ دوبارہ آغاز کرو۔",
-      "جس کے پاس جینے کی وجہ ہو وہ تقریباً ہر حالت برداشت کر سکتا ہے۔"
+      "جس کے پاس جینے کی وجہ ہو وہ تقریباً ہر حالت برداشت کر سکتا ہے۔",
+      "توجہ بھٹکانے والی چیزوں کو چھوڑ کر اہم کاموں کے لیے جگہ بناؤ۔",
+      "اپنی ترقی میں وقت لگاؤ۔",
+      "مشکل مقصد کو قابلِ عمل مراحل میں تقسیم کرو۔",
+      "ناکامیوں کو سیکھنے کے مواقع سمجھو۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -7668,7 +7812,11 @@ window.SL_WISDOM_DATA = {
       "সীমাবদ্ধতা মেনে নেওয়ার আগে নিজের অনুমানগুলোকে প্রশ্ন করো।",
       "বিনিয়োগের আগে ব্যবসাটি বুঝে নাও।",
       "ব্যর্থতা থেকে শেখো এবং আরও গভীর উপলব্ধি নিয়ে আবার শুরু করো।",
-      "যার বেঁচে থাকার কারণ আছে, সে প্রায় যেকোনো পরিস্থিতি সহ্য করতে পারে।"
+      "যার বেঁচে থাকার কারণ আছে, সে প্রায় যেকোনো পরিস্থিতি সহ্য করতে পারে।",
+      "মনোযোগ নষ্ট করে এমন বিষয় বাদ দিয়ে গুরুত্বপূর্ণ কাজের জন্য জায়গা তৈরি করো।",
+      "নিজের উন্নয়নে সময় বিনিয়োগ করো।",
+      "কঠিন লক্ষ্যকে বাস্তবায়নযোগ্য ধাপে ভাগ করো।",
+      "ব্যর্থতাকে শেখার সুযোগ হিসেবে দেখো।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -7876,7 +8024,11 @@ window.SL_WISDOM_DATA = {
       "ตั้งคำถามกับสมมติฐานของตนก่อนยอมรับข้อจำกัด",
       "ทำความเข้าใจธุรกิจก่อนลงทุน",
       "เรียนรู้จากความล้มเหลวและเริ่มใหม่ด้วยความเข้าใจที่ลึกซึ้งขึ้น",
-      "ผู้ที่มีเหตุผลในการมีชีวิตอยู่ย่อมอดทนต่อวิถีชีวิตได้แทบทุกรูปแบบ"
+      "ผู้ที่มีเหตุผลในการมีชีวิตอยู่ย่อมอดทนต่อวิถีชีวิตได้แทบทุกรูปแบบ",
+      "ปฏิเสธสิ่งรบกวนเพื่อให้มีพื้นที่สำหรับสิ่งสำคัญ",
+      "ลงทุนเวลาในการพัฒนาตนเอง",
+      "แบ่งเป้าหมายที่ยากเป็นขั้นตอนที่ทำได้",
+      "มองความล้มเหลวเป็นโอกาสในการเรียนรู้"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -8084,7 +8236,11 @@ window.SL_WISDOM_DATA = {
       "Persoalkan andaian sebelum menerima sesuatu batasan.",
       "Fahami perniagaan sebelum melabur di dalamnya.",
       "Belajar daripada kegagalan dan mulakan semula dengan pemahaman lebih mendalam.",
-      "Orang yang mempunyai sebab untuk hidup mampu menanggung hampir apa jua keadaan."
+      "Orang yang mempunyai sebab untuk hidup mampu menanggung hampir apa jua keadaan.",
+      "Beri ruang kepada perkara penting dengan menolak gangguan.",
+      "Laburkan masa untuk pembangunan diri.",
+      "Bahagikan matlamat sukar kepada langkah yang boleh dilaksanakan.",
+      "Anggap kegagalan sebagai peluang belajar."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -8292,7 +8448,11 @@ window.SL_WISDOM_DATA = {
       "Suriin ang iyong mga palagay bago tanggapin ang isang limitasyon.",
       "Unawain ang negosyo bago mamuhunan dito.",
       "Matuto mula sa kabiguan at magsimulang muli nang may mas malalim na pag-unawa.",
-      "Ang may dahilan upang mabuhay ay makatatagal sa halos anumang kalagayan."
+      "Ang may dahilan upang mabuhay ay makatatagal sa halos anumang kalagayan.",
+      "Bigyan ng puwang ang mahalaga sa pamamagitan ng pagtanggi sa mga sagabal.",
+      "Maglaan ng oras sa sariling pag-unlad.",
+      "Hatiin ang mahirap na layunin sa mga hakbang na kayang gawin.",
+      "Ituring ang mga kabiguan bilang pagkakataong matuto."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -8500,7 +8660,11 @@ window.SL_WISDOM_DATA = {
       "Still spørsmål ved antakelsene dine før du godtar en begrensning.",
       "Forstå virksomheten før du investerer i den.",
       "Lær av feil og begynn på nytt med større forståelse.",
-      "Den som har et hvorfor å leve for, kan tåle nesten ethvert hvordan."
+      "Den som har et hvorfor å leve for, kan tåle nesten ethvert hvordan.",
+      "Gjør plass til det viktige ved å si nei til distraksjoner.",
+      "Invester tid i din egen utvikling.",
+      "Del et vanskelig mål opp i gjennomførbare trinn.",
+      "Se motgang som muligheter til å lære."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -8708,7 +8872,11 @@ window.SL_WISDOM_DATA = {
       "Sæt spørgsmålstegn ved dine antagelser, før du accepterer en begrænsning.",
       "Forstå virksomheden, før du investerer i den.",
       "Lær af fiaskoer og begynd igen med større forståelse.",
-      "Den, der har et hvorfor at leve for, kan udholde næsten ethvert hvordan."
+      "Den, der har et hvorfor at leve for, kan udholde næsten ethvert hvordan.",
+      "Gør plads til det vigtige ved at sige nej til distraktioner.",
+      "Invester tid i din egen udvikling.",
+      "Del et svært mål op i overkommelige trin.",
+      "Se modgang som muligheder for at lære."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -8916,7 +9084,11 @@ window.SL_WISDOM_DATA = {
       "Kyseenalaista oletuksesi ennen kuin hyväksyt rajoituksen.",
       "Ymmärrä yrityksen liiketoiminta ennen siihen sijoittamista.",
       "Opi epäonnistumisista ja aloita uudelleen syvemmän ymmärryksen turvin.",
-      "Se, jolla on miksi elää, kestää melkein minkä tahansa miten."
+      "Se, jolla on miksi elää, kestää melkein minkä tahansa miten.",
+      "Tee tilaa tärkeille asioille karsimalla häiriötekijöitä.",
+      "Sijoita aikaa itsesi kehittämiseen.",
+      "Jaa vaikea tavoite toteutettaviin askeliin.",
+      "Pidä vastoinkäymisiä oppimismahdollisuuksina."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -9124,7 +9296,11 @@ window.SL_WISDOM_DATA = {
       "Преиспитај своје претпоставке пре него што прихватиш ограничење.",
       "Разуми пословање пре него што уложиш у њега.",
       "Учи из неуспеха и почни поново с дубљим разумевањем.",
-      "Ко има зашто да живи, може поднети готово свако како."
+      "Ко има зашто да живи, може поднети готово свако како.",
+      "Направи простор за важно одбацујући оно што ти одвлачи пажњу.",
+      "Улажи време у сопствени развој.",
+      "Подели тежак циљ на оствариве кораке.",
+      "Посматрај неуспехе као прилике за учење."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -9332,7 +9508,11 @@ window.SL_WISDOM_DATA = {
       "Question your assumptions before accepting a limitation.",
       "Understand the business before investing in it.",
       "Learn from failure and begin again with greater understanding.",
-      "He who has a why to live can bear almost any how."
+      "He who has a why to live can bear almost any how.",
+      "Make room for what matters by saying no to distractions.",
+      "Invest time in developing yourself.",
+      "Break a difficult goal into manageable steps.",
+      "Treat setbacks as opportunities to learn."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -9540,7 +9720,11 @@ window.SL_WISDOM_DATA = {
       "Перевіряй свої припущення, перш ніж визнавати обмеження.",
       "Розберися в бізнесі, перш ніж вкладати в нього гроші.",
       "Вчися на невдачах і починай знову з більшим розумінням.",
-      "Той, хто знає, навіщо жити, може витримати майже будь-яке як."
+      "Той, хто знає, навіщо жити, може витримати майже будь-яке як.",
+      "Звільняй час для важливого, відмовляючись від того, що відволікає.",
+      "Вкладай час у власний розвиток.",
+      "Розділяй складну мету на здійсненні кроки.",
+      "Сприймай невдачі як можливість навчатися."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -9748,7 +9932,11 @@ window.SL_WISDOM_DATA = {
       "Проверяй свои предположения, прежде чем признавать ограничение.",
       "Разберись в бизнесе, прежде чем вкладывать в него деньги.",
       "Учись на неудачах и начинай снова с большим пониманием.",
-      "Тот, кто знает, зачем жить, может вынести почти любое как."
+      "Тот, кто знает, зачем жить, может вынести почти любое как.",
+      "Освобождай время для важного, отказываясь от отвлекающих дел.",
+      "Вкладывай время в собственное развитие.",
+      "Разделяй сложную цель на выполнимые шаги.",
+      "Воспринимай неудачи как возможность учиться."
     ]
   }
 };
