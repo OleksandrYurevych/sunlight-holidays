@@ -1393,6 +1393,12 @@ window.SL_WISDOM_DATA = {
       "lang": "en",
       "original": "Do not promise what you cannot deliver.",
       "kind": "aphorism"
+    },
+    {
+      "id": 202,
+      "lang": "en",
+      "original": "A person is like a sponge: what they absorb before eighteen largely shapes their later life.",
+      "kind": "aphorism"
     }
   ],
   "translations": {
@@ -1597,7 +1603,8 @@ window.SL_WISDOM_DATA = {
       "Doprowadzaj rozpoczęte sprawy do końca.",
       "Jeśli nie wiesz, nie udawaj, że wiesz.",
       "Myśl, zanim coś powiesz; nie każdą myśl trzeba wypowiadać.",
-      "Nie obiecuj tego, czego nie możesz spełnić."
+      "Nie obiecuj tego, czego nie możesz spełnić.",
+      "Człowiek jest jak gąbka: to, co chłonie przed osiemnastym rokiem życia, w dużej mierze kształtuje jego dalsze życie."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -1800,7 +1807,8 @@ window.SL_WISDOM_DATA = {
       "Bringe zu Ende, was du beginnst.",
       "Wenn du etwas nicht weißt, tu nicht so, als wüsstest du es.",
       "Denke nach, bevor du sprichst; nicht jeder Gedanke muss ausgesprochen werden.",
-      "Versprich nichts, was du nicht halten kannst."
+      "Versprich nichts, was du nicht halten kannst.",
+      "Der Mensch ist wie ein Schwamm: Was er vor seinem achtzehnten Lebensjahr aufnimmt, prägt sein späteres Leben maßgeblich."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -2003,7 +2011,8 @@ window.SL_WISDOM_DATA = {
       "أتمم ما بدأت به.",
       "إذا كنت لا تعلم فلا تتظاهر بالمعرفة.",
       "فكر قبل أن تتكلم، فليس كل ما تفكر فيه يستحق أن يقال.",
-      "لا تعد بما لا تستطيع الوفاء به."
+      "لا تعد بما لا تستطيع الوفاء به.",
+      "الإنسان كالإسفنجة: ما يمتصه قبل سن الثامنة عشرة يشكل حياته اللاحقة إلى حد كبير."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -2206,7 +2215,8 @@ window.SL_WISDOM_DATA = {
       "Termine ce que tu commences.",
       "Si tu ne sais pas, ne prétends pas savoir.",
       "Réfléchis avant de parler ; toute pensée ne mérite pas d’être exprimée.",
-      "Ne promets pas ce que tu ne peux pas tenir."
+      "Ne promets pas ce que tu ne peux pas tenir.",
+      "L’être humain est comme une éponge : ce qu’il absorbe avant dix-huit ans façonne en grande partie sa vie future."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -2409,7 +2419,8 @@ window.SL_WISDOM_DATA = {
       "Termina lo que empiezas.",
       "Si no sabes, no finjas saber.",
       "Piensa antes de hablar; no es necesario expresar cada pensamiento.",
-      "No prometas lo que no puedas cumplir."
+      "No prometas lo que no puedas cumplir.",
+      "El ser humano es como una esponja: lo que absorbe antes de los dieciocho años moldea en gran medida su vida posterior."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -2612,7 +2623,8 @@ window.SL_WISDOM_DATA = {
       "Porta a termine ciò che inizi.",
       "Se non sai, non fingere di sapere.",
       "Pensa prima di parlare; non ogni pensiero va espresso.",
-      "Non promettere ciò che non puoi mantenere."
+      "Non promettere ciò che non puoi mantenere.",
+      "L’essere umano è come una spugna: ciò che assorbe prima dei diciotto anni plasma in gran parte la sua vita futura."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -2815,7 +2827,8 @@ window.SL_WISDOM_DATA = {
       "Termina o que começas.",
       "Se não sabes, não finjas saber.",
       "Pensa antes de falar; nem todo pensamento precisa ser expresso.",
-      "Não prometas o que não podes cumprir."
+      "Não prometas o que não podes cumprir.",
+      "O ser humano é como uma esponja: aquilo que absorve antes dos dezoito anos molda em grande parte a sua vida futura."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -3018,7 +3031,8 @@ window.SL_WISDOM_DATA = {
       "Du la bun sfârșit ceea ce începi.",
       "Dacă nu știi, nu pretinde că știi.",
       "Gândește înainte să vorbești; nu orice gând trebuie rostit.",
-      "Nu promite ceea ce nu poți îndeplini."
+      "Nu promite ceea ce nu poți îndeplini.",
+      "Omul este ca un burete: ceea ce absoarbe înainte de optsprezece ani îi modelează în mare măsură viața ulterioară."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -3221,7 +3235,8 @@ window.SL_WISDOM_DATA = {
       "Ավարտին հասցրու սկսածդ։",
       "Եթե չգիտես, մի ձևացրու, թե գիտես։",
       "Մտածիր խոսելուց առաջ․ ամեն միտք չէ, որ պետք է արտահայտել։",
-      "Մի խոստացիր այն, ինչ չես կարող կատարել։"
+      "Մի խոստացիր այն, ինչ չես կարող կատարել։",
+      "Մարդը սպունգի նման է․ այն, ինչ նա կլանում է մինչև տասնութ տարեկանը, մեծապես ձևավորում է նրա հետագա կյանքը։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -3424,7 +3439,8 @@ window.SL_WISDOM_DATA = {
       "დაწყებული საქმე ბოლომდე მიიყვანე.",
       "თუ არ იცი, ნუ მოაჩვენებ თავს მცოდნედ.",
       "დაფიქრდი, სანამ იტყვი; ყველა აზრის გამოთქმა საჭირო არ არის.",
-      "ნუ დაჰპირდები იმას, რასაც ვერ შეასრულებ."
+      "ნუ დაჰპირდები იმას, რასაც ვერ შეასრულებ.",
+      "ადამიანი ღრუბელს ჰგავს: ის, რასაც თვრამეტ წლამდე ითვისებს, დიდწილად განსაზღვრავს მის შემდგომ ცხოვრებას."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -3627,7 +3643,8 @@ window.SL_WISDOM_DATA = {
       "Başladığın işi bitir.",
       "Bilmiyorsan biliyormuş gibi yapma.",
       "Konuşmadan önce düşün; her düşünceyi dile getirmek gerekmez.",
-      "Tutamayacağın sözler verme."
+      "Tutamayacağın sözler verme.",
+      "İnsan sünger gibidir: on sekiz yaşına kadar özümsedikleri, sonraki yaşamını büyük ölçüde şekillendirir."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -3830,7 +3847,8 @@ window.SL_WISDOM_DATA = {
       "Ολοκλήρωνε ό,τι αρχίζεις.",
       "Αν δεν ξέρεις, μην προσποιείσαι ότι ξέρεις.",
       "Σκέψου πριν μιλήσεις· δεν χρειάζεται να εκφράζεις κάθε σκέψη.",
-      "Μην υπόσχεσαι όσα δεν μπορείς να τηρήσεις."
+      "Μην υπόσχεσαι όσα δεν μπορείς να τηρήσεις.",
+      "Ο άνθρωπος μοιάζει με σφουγγάρι: όσα απορροφά πριν από τα δεκαοκτώ του χρόνια διαμορφώνουν σε μεγάλο βαθμό τη μετέπειτα ζωή του."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -4033,7 +4051,8 @@ window.SL_WISDOM_DATA = {
       "Maak af waaraan je begint.",
       "Als je iets niet weet, doe dan niet alsof.",
       "Denk na voordat je spreekt; niet elke gedachte hoeft uitgesproken te worden.",
-      "Beloof niets wat je niet kunt waarmaken."
+      "Beloof niets wat je niet kunt waarmaken.",
+      "Een mens is als een spons: wat hij vóór zijn achttiende opneemt, vormt in grote mate zijn latere leven."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -4236,7 +4255,8 @@ window.SL_WISDOM_DATA = {
       "Dokonči, co začneš.",
       "Když nevíš, nepředstírej, že víš.",
       "Přemýšlej, než promluvíš; ne každou myšlenku je třeba vyslovit.",
-      "Neslibuj, co nemůžeš splnit."
+      "Neslibuj, co nemůžeš splnit.",
+      "Člověk je jako houba: to, co vstřebá do osmnácti let, do značné míry formuje jeho další život."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -4439,7 +4459,8 @@ window.SL_WISDOM_DATA = {
       "Dokonči, čo začneš.",
       "Ak nevieš, nepredstieraj, že vieš.",
       "Premýšľaj, než prehovoríš; nie každú myšlienku treba vysloviť.",
-      "Nesľubuj, čo nemôžeš splniť."
+      "Nesľubuj, čo nemôžeš splniť.",
+      "Človek je ako špongia: to, čo vstrebá do osemnástich rokov, do veľkej miery formuje jeho ďalší život."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -4642,7 +4663,8 @@ window.SL_WISDOM_DATA = {
       "Fejezd be, amit elkezdtél.",
       "Ha nem tudod, ne tégy úgy, mintha tudnád.",
       "Gondolkodj, mielőtt beszélsz; nem kell minden gondolatot kimondani.",
-      "Ne ígérj olyat, amit nem tudsz teljesíteni."
+      "Ne ígérj olyat, amit nem tudsz teljesíteni.",
+      "Az ember olyan, mint a szivacs: amit tizennyolc éves kora előtt magába szív, nagymértékben alakítja későbbi életét."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -4845,7 +4867,8 @@ window.SL_WISDOM_DATA = {
       "Slutför det du påbörjar.",
       "Om du inte vet, låtsas inte att du vet.",
       "Tänk innan du talar; varje tanke behöver inte uttalas.",
-      "Lova inte sådant du inte kan hålla."
+      "Lova inte sådant du inte kan hålla.",
+      "Människan är som en svamp: det hon tar till sig före arton års ålder formar i hög grad hennes senare liv."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -5048,7 +5071,8 @@ window.SL_WISDOM_DATA = {
       "Довършвай започнатото.",
       "Ако не знаеш, не се преструвай, че знаеш.",
       "Мисли, преди да говориш; не всяка мисъл трябва да бъде изречена.",
-      "Не обещавай нещо, което не можеш да изпълниш."
+      "Не обещавай нещо, което не можеш да изпълниш.",
+      "Човек е като гъба: онова, което попива до осемнадесетгодишна възраст, до голяма степен оформя по-нататъшния му живот."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -5251,7 +5275,8 @@ window.SL_WISDOM_DATA = {
       "Başladığın işi sona çatdır.",
       "Bilmirsənsə, bilirmiş kimi davranma.",
       "Danışmazdan əvvəl düşün; hər fikri söyləmək lazım deyil.",
-      "Yerinə yetirə bilməyəcəyin vədi vermə."
+      "Yerinə yetirə bilməyəcəyin vədi vermə.",
+      "İnsan süngər kimidir: on səkkiz yaşına qədər mənimsədikləri sonrakı həyatını böyük ölçüdə formalaşdırır."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -5454,7 +5479,8 @@ window.SL_WISDOM_DATA = {
       "有始有终。",
       "不知道就不要装懂。",
       "三思而后言，并非每个想法都需要说出来。",
-      "不要许下无法兑现的承诺。"
+      "不要许下无法兑现的承诺。",
+      "人就像海绵：十八岁之前吸收的东西，在很大程度上塑造了此后的人生。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -5657,7 +5683,8 @@ window.SL_WISDOM_DATA = {
       "始めたことは最後までやり遂げよう。",
       "知らないことを知っているふりをしない。",
       "話す前に考えよう。すべての考えを口にする必要はない。",
-      "守れない約束はしない。"
+      "守れない約束はしない。",
+      "人はスポンジのようなものだ。十八歳までに吸収したものが、その後の人生を大きく形作る。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -5860,7 +5887,8 @@ window.SL_WISDOM_DATA = {
       "시작한 일은 끝까지 마쳐라.",
       "모르면 아는 척하지 마라.",
       "말하기 전에 생각하라. 모든 생각을 말할 필요는 없다.",
-      "지킬 수 없는 약속은 하지 마라."
+      "지킬 수 없는 약속은 하지 마라.",
+      "사람은 스펀지와 같다. 열여덟 살 이전에 흡수한 것들이 이후의 삶을 크게 형성한다."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -6063,7 +6091,8 @@ window.SL_WISDOM_DATA = {
       "סיים את מה שהתחלת.",
       "אם אינך יודע, אל תעמיד פנים שאתה יודע.",
       "חשוב לפני שתדבר; לא כל מחשבה חייבת להיאמר.",
-      "אל תבטיח דבר שאינך יכול לקיים."
+      "אל תבטיח דבר שאינך יכול לקיים.",
+      "האדם דומה לספוג: מה שהוא סופג לפני גיל שמונה עשרה מעצב במידה רבה את המשך חייו."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -6266,7 +6295,8 @@ window.SL_WISDOM_DATA = {
       "जो शुरू करो उसे पूरा करो।",
       "यदि नहीं जानते तो जानने का दिखावा मत करो।",
       "बोलने से पहले सोचो; हर विचार कहना जरूरी नहीं है।",
-      "ऐसा वादा मत करो जिसे पूरा न कर सको।"
+      "ऐसा वादा मत करो जिसे पूरा न कर सको।",
+      "मनुष्य स्पंज की तरह है: अठारह वर्ष की आयु से पहले वह जो कुछ ग्रहण करता है, वह काफी हद तक उसके आगे के जीवन को आकार देता है।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -6469,7 +6499,8 @@ window.SL_WISDOM_DATA = {
       "Selesaikan apa yang kamu mulai.",
       "Jika tidak tahu, jangan berpura-pura tahu.",
       "Berpikirlah sebelum berbicara; tidak semua pikiran perlu diucapkan.",
-      "Jangan menjanjikan sesuatu yang tidak dapat kamu tepati."
+      "Jangan menjanjikan sesuatu yang tidak dapat kamu tepati.",
+      "Manusia seperti spons: apa yang diserap sebelum usia delapan belas tahun sangat membentuk kehidupannya kelak."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -6672,7 +6703,8 @@ window.SL_WISDOM_DATA = {
       "Hãy hoàn thành việc đã bắt đầu.",
       "Nếu không biết, đừng giả vờ biết.",
       "Hãy suy nghĩ trước khi nói; không phải ý nghĩ nào cũng cần nói ra.",
-      "Đừng hứa điều mình không thể thực hiện."
+      "Đừng hứa điều mình không thể thực hiện.",
+      "Con người giống như miếng bọt biển: những gì tiếp thu trước tuổi mười tám phần lớn định hình cuộc sống sau này."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -6875,7 +6907,8 @@ window.SL_WISDOM_DATA = {
       "Maliza ulichoanza.",
       "Usipojua, usijifanye unajua.",
       "Fikiri kabla ya kusema; si kila wazo linapaswa kutamkwa.",
-      "Usiahidi jambo usiloweza kutimiza."
+      "Usiahidi jambo usiloweza kutimiza.",
+      "Mtu ni kama sifongo: mambo anayofyonza kabla ya umri wa miaka kumi na minane huunda kwa kiasi kikubwa maisha yake ya baadaye."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -7078,7 +7111,8 @@ window.SL_WISDOM_DATA = {
       "کاری را که آغاز کرده‌ای به پایان برسان.",
       "اگر نمی‌دانی، وانمود نکن که می‌دانی.",
       "پیش از سخن گفتن فکر کن؛ لازم نیست هر فکری را بیان کنی.",
-      "چیزی را که نمی‌توانی انجام دهی وعده نده."
+      "چیزی را که نمی‌توانی انجام دهی وعده نده.",
+      "انسان مانند اسفنج است: آنچه پیش از هجده‌سالگی جذب می‌کند، تا حد زیادی زندگی آینده‌اش را شکل می‌دهد."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -7281,7 +7315,8 @@ window.SL_WISDOM_DATA = {
       "جو شروع کرو اسے مکمل کرو۔",
       "اگر نہیں جانتے تو جاننے کا دکھاوا نہ کرو۔",
       "بولنے سے پہلے سوچو؛ ہر خیال بیان کرنا ضروری نہیں۔",
-      "ایسا وعدہ نہ کرو جو پورا نہ کر سکو۔"
+      "ایسا وعدہ نہ کرو جو پورا نہ کر سکو۔",
+      "انسان اسفنج کی طرح ہے: اٹھارہ سال کی عمر سے پہلے جو کچھ وہ جذب کرتا ہے، وہ بڑی حد تک اس کی آئندہ زندگی کو تشکیل دیتا ہے۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -7484,7 +7519,8 @@ window.SL_WISDOM_DATA = {
       "যা শুরু করো তা শেষ করো।",
       "না জানলে জানার ভান করো না।",
       "বলার আগে ভাবো; সব চিন্তা প্রকাশ করার প্রয়োজন নেই।",
-      "যা রাখতে পারবে না এমন প্রতিশ্রুতি দিও না।"
+      "যা রাখতে পারবে না এমন প্রতিশ্রুতি দিও না।",
+      "মানুষ স্পঞ্জের মতো: আঠারো বছর বয়সের আগে যা কিছু সে আত্মস্থ করে, তা অনেকাংশে তার পরবর্তী জীবনকে গড়ে তোলে।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -7687,7 +7723,8 @@ window.SL_WISDOM_DATA = {
       "ทำสิ่งที่เริ่มไว้ให้เสร็จ",
       "ถ้าไม่รู้ก็อย่าแสร้งทำเป็นรู้",
       "คิดก่อนพูด ไม่จำเป็นต้องพูดทุกสิ่งที่คิด",
-      "อย่าสัญญาในสิ่งที่ทำไม่ได้"
+      "อย่าสัญญาในสิ่งที่ทำไม่ได้",
+      "มนุษย์เปรียบเสมือนฟองน้ำ สิ่งที่ซึมซับก่อนอายุสิบแปดปีมีส่วนอย่างมากในการหล่อหลอมชีวิตในภายหลัง"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -7890,7 +7927,8 @@ window.SL_WISDOM_DATA = {
       "Selesaikan apa yang kamu mulakan.",
       "Jika tidak tahu, jangan berpura-pura tahu.",
       "Fikir sebelum bercakap; tidak semua fikiran perlu diluahkan.",
-      "Jangan berjanji sesuatu yang tidak mampu ditunaikan."
+      "Jangan berjanji sesuatu yang tidak mampu ditunaikan.",
+      "Manusia ibarat span: apa yang diserap sebelum usia lapan belas tahun banyak membentuk kehidupannya kemudian."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -8093,7 +8131,8 @@ window.SL_WISDOM_DATA = {
       "Tapusin ang iyong sinimulan.",
       "Kung hindi mo alam, huwag magkunwaring alam mo.",
       "Mag-isip bago magsalita; hindi kailangang sabihin ang bawat iniisip.",
-      "Huwag mangako ng hindi mo kayang tuparin."
+      "Huwag mangako ng hindi mo kayang tuparin.",
+      "Ang tao ay parang espongha: ang mga bagay na nasisipsip niya bago maglabingwalong taong gulang ay malaking bahagi ng humuhubog sa kanyang buhay sa hinaharap."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -8296,7 +8335,8 @@ window.SL_WISDOM_DATA = {
       "Fullfør det du begynner på.",
       "Hvis du ikke vet, ikke lat som om du vet.",
       "Tenk før du snakker; ikke alle tanker trenger å sies høyt.",
-      "Ikke lov noe du ikke kan holde."
+      "Ikke lov noe du ikke kan holde.",
+      "Mennesket er som en svamp: det man tar til seg før fylte atten år, former i stor grad livet senere."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -8499,7 +8539,8 @@ window.SL_WISDOM_DATA = {
       "Gør det færdigt, du begynder på.",
       "Hvis du ikke ved det, så lad ikke som om du ved det.",
       "Tænk før du taler; ikke alle tanker behøver at blive sagt højt.",
-      "Lov ikke noget, du ikke kan holde."
+      "Lov ikke noget, du ikke kan holde.",
+      "Mennesket er som en svamp: det, man optager før attenårsalderen, former i høj grad ens senere liv."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -8702,7 +8743,8 @@ window.SL_WISDOM_DATA = {
       "Vie aloittamasi asiat loppuun.",
       "Jos et tiedä, älä teeskentele tietäväsi.",
       "Ajattele ennen kuin puhut; jokaista ajatusta ei tarvitse sanoa ääneen.",
-      "Älä lupaa sellaista, mitä et voi pitää."
+      "Älä lupaa sellaista, mitä et voi pitää.",
+      "Ihminen on kuin sieni: se, mitä hän omaksuu ennen kahdeksaatoista ikävuotta, muovaa suurelta osin hänen myöhempää elämäänsä."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -8905,7 +8947,8 @@ window.SL_WISDOM_DATA = {
       "Доврши оно што започнеш.",
       "Ако не знаш, не претварај се да знаш.",
       "Размисли пре него што проговориш; не мораш изрећи сваку мисао.",
-      "Не обећавај оно што не можеш испунити."
+      "Не обећавај оно што не можеш испунити.",
+      "Човек је попут сунђера: оно што упије до осамнаесте године у великој мери обликује његов каснији живот."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -9108,7 +9151,8 @@ window.SL_WISDOM_DATA = {
       "Finish what you start.",
       "If you do not know, do not pretend to know.",
       "Think before you speak; not every thought needs to be spoken.",
-      "Do not promise what you cannot deliver."
+      "Do not promise what you cannot deliver.",
+      "A person is like a sponge: what they absorb before eighteen largely shapes their later life."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -9311,7 +9355,8 @@ window.SL_WISDOM_DATA = {
       "Доводь розпочате до кінця.",
       "Якщо не знаєш, не вдавай, що знаєш.",
       "Думай, перш ніж говорити; не кожну думку треба озвучувати.",
-      "Не обіцяй того, чого не можеш виконати."
+      "Не обіцяй того, чого не можеш виконати.",
+      "Людина подібна до губки: те, що вона вбирає до вісімнадцяти років, значною мірою визначає її подальше життя."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -9514,7 +9559,8 @@ window.SL_WISDOM_DATA = {
       "Доводи начатое до конца.",
       "Не знаешь — не притворяйся, что знаешь.",
       "Думай, что говоришь, но не всегда говори то, что думаешь.",
-      "Не обещай того, чего не можешь выполнить."
+      "Не обещай того, чего не можешь выполнить.",
+      "Человек подобен губке: то, что он впитывает до восемнадцати лет, во многом определяет его дальнейшую жизнь."
     ]
   }
 };
