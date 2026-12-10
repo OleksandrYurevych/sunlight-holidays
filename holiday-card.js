@@ -74,8 +74,8 @@ function draw(translatedName){
  }
  drawText(ctx,body,887,149,565,30,14,'500','#fff3df',{x:cx,serif:true,outline:true});
  if(sender.value.trim()){drawText(ctx,labels[8]||labels[2],1480,38,500,26,16,'500','#ffdf9e',{x:580,serif:true,outline:true});drawText(ctx,sender.value.trim(),1521,86,500,38,15,'700','#fff0cb',{x:580,...gold,outline:true})}
- ctx.save();ctx.shadowColor='#ffcc65';ctx.shadowBlur=18;ctx.fillStyle='#e7ba65';frame(ctx,910,1430,225,225,15);ctx.fill();ctx.restore();
- drawQR(ctx,920,1440);
+ // QR has its own four-module quiet zone. Keep it in the open space above the corner flowers.
+ drawQR(ctx,945,1325);
  drawText(ctx,'Light of the Sun Holidays',1630,28,630,20,15,'500','#ffdf91',{x:580,serif:true});
  }else{
  signatureBackdrop(ctx);
