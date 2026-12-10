@@ -1307,6 +1307,62 @@ window.SL_WISDOM_DATA = {
       "lang": "en",
       "original": "A small step is still progress.",
       "kind": "aphorism"
+    },
+    {
+      "id": 189,
+      "lang": "en",
+      "original": "Listen with the intention of understanding, not merely replying.",
+      "kind": "reflection",
+      "source": "Stephen R. Covey · The 7 Habits of Highly Effective People"
+    },
+    {
+      "id": 190,
+      "lang": "en",
+      "original": "Begin a disagreement by acknowledging what you agree on.",
+      "kind": "reflection",
+      "source": "Dale Carnegie · How to Win Friends and Influence People"
+    },
+    {
+      "id": 191,
+      "lang": "en",
+      "original": "Appreciate people sincerely and specifically.",
+      "kind": "reflection",
+      "source": "Dale Carnegie · How to Win Friends and Influence People"
+    },
+    {
+      "id": 192,
+      "lang": "en",
+      "original": "Turn a definite goal into a written plan.",
+      "kind": "reflection",
+      "source": "Napoleon Hill · Think and Grow Rich"
+    },
+    {
+      "id": 193,
+      "lang": "en",
+      "original": "Do not mistake temporary defeat for permanent failure.",
+      "kind": "reflection",
+      "source": "Napoleon Hill · Think and Grow Rich"
+    },
+    {
+      "id": 194,
+      "lang": "en",
+      "original": "Learn to distinguish assets from liabilities.",
+      "kind": "reflection",
+      "source": "Robert Kiyosaki · Rich Dad Poor Dad"
+    },
+    {
+      "id": 195,
+      "lang": "en",
+      "original": "Develop skills that increase your ability to earn.",
+      "kind": "reflection",
+      "source": "Robert Kiyosaki · Rich Dad Poor Dad"
+    },
+    {
+      "id": 196,
+      "lang": "en",
+      "original": "Build habits that make progress easier tomorrow.",
+      "kind": "reflection",
+      "source": "James Clear · Atomic Habits"
     }
   ],
   "translations": {
@@ -1498,7 +1554,15 @@ window.SL_WISDOM_DATA = {
       "Wiele rąk ułatwia pracę.",
       "Każdego dnia znajdź miejsce na dobroć.",
       "Wyznaczenie granicy może być wyrazem troski.",
-      "Mały krok to także postęp."
+      "Mały krok to także postęp.",
+      "Słuchaj, aby zrozumieć, a nie tylko odpowiedzieć.",
+      "Rozpocznij spór od wskazania tego, w czym się zgadzacie.",
+      "Wyrażaj ludziom szczerą i konkretną wdzięczność.",
+      "Zamień jasno określony cel w pisemny plan.",
+      "Nie myl chwilowej porażki z ostatecznym niepowodzeniem.",
+      "Naucz się odróżniać aktywa od zobowiązań.",
+      "Rozwijaj umiejętności zwiększające twoje możliwości zarobkowe.",
+      "Buduj nawyki, które ułatwią jutrzejsze postępy."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -1688,7 +1752,15 @@ window.SL_WISDOM_DATA = {
       "Viele Hände machen leichte Arbeit.",
       "Gib der Güte jeden Tag Raum.",
       "Eine Grenze zu setzen kann Fürsorge sein.",
-      "Auch ein kleiner Schritt ist Fortschritt."
+      "Auch ein kleiner Schritt ist Fortschritt.",
+      "Höre zu, um zu verstehen, nicht nur um zu antworten.",
+      "Beginne eine Meinungsverschiedenheit damit, Gemeinsamkeiten anzuerkennen.",
+      "Zeige Menschen aufrichtige und konkrete Wertschätzung.",
+      "Mache aus einem klaren Ziel einen schriftlichen Plan.",
+      "Verwechsle eine vorübergehende Niederlage nicht mit endgültigem Scheitern.",
+      "Lerne, Vermögenswerte von Verbindlichkeiten zu unterscheiden.",
+      "Entwickle Fähigkeiten, die deine Verdienstmöglichkeiten verbessern.",
+      "Entwickle Gewohnheiten, die morgen Fortschritte erleichtern."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -1878,7 +1950,15 @@ window.SL_WISDOM_DATA = {
       "كثرة الأيدي تخفف العمل.",
       "اجعل للطف مكاناً في كل يوم.",
       "قد يكون وضع الحدود تعبيراً عن الاهتمام.",
-      "الخطوة الصغيرة تقدم أيضاً."
+      "الخطوة الصغيرة تقدم أيضاً.",
+      "استمع بهدف الفهم لا لمجرد الرد.",
+      "ابدأ الخلاف بالإقرار بما تتفقون عليه.",
+      "عبّر للناس عن تقدير صادق ومحدد.",
+      "حوّل الهدف الواضح إلى خطة مكتوبة.",
+      "لا تخلط بين الهزيمة المؤقتة والفشل النهائي.",
+      "تعلّم التمييز بين الأصول والالتزامات.",
+      "طوّر مهارات تزيد قدرتك على الكسب.",
+      "ابنِ عادات تجعل التقدم غداً أسهل."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -2068,7 +2148,15 @@ window.SL_WISDOM_DATA = {
       "De nombreuses mains allègent le travail.",
       "Fais une place à la bonté chaque jour.",
       "Poser une limite peut être un acte de bienveillance.",
-      "Un petit pas est aussi un progrès."
+      "Un petit pas est aussi un progrès.",
+      "Écoute pour comprendre, pas simplement pour répondre.",
+      "Commence un désaccord en reconnaissant vos points d’accord.",
+      "Exprime aux autres une reconnaissance sincère et précise.",
+      "Transforme un objectif précis en plan écrit.",
+      "Ne confonds pas une défaite temporaire avec un échec définitif.",
+      "Apprends à distinguer les actifs des dettes.",
+      "Développe des compétences qui augmentent ta capacité à gagner de l’argent.",
+      "Cultive des habitudes qui faciliteront tes progrès demain."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -2258,7 +2346,15 @@ window.SL_WISDOM_DATA = {
       "Muchas manos alivian el trabajo.",
       "Haz espacio para la bondad cada día.",
       "Poner un límite puede ser un acto de cuidado.",
-      "Un pequeño paso también es progreso."
+      "Un pequeño paso también es progreso.",
+      "Escucha para comprender, no solo para responder.",
+      "Comienza un desacuerdo reconociendo los puntos en común.",
+      "Expresa a los demás un aprecio sincero y concreto.",
+      "Convierte un objetivo claro en un plan escrito.",
+      "No confundas una derrota temporal con un fracaso definitivo.",
+      "Aprende a distinguir los activos de los pasivos.",
+      "Desarrolla habilidades que aumenten tu capacidad de generar ingresos.",
+      "Cultiva hábitos que faciliten el progreso de mañana."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -2448,7 +2544,15 @@ window.SL_WISDOM_DATA = {
       "Molte mani alleggeriscono il lavoro.",
       "Fai spazio alla gentilezza ogni giorno.",
       "Porre un limite può essere un gesto di cura.",
-      "Anche un piccolo passo è un progresso."
+      "Anche un piccolo passo è un progresso.",
+      "Ascolta per comprendere, non soltanto per rispondere.",
+      "Inizia un disaccordo riconoscendo i punti su cui concordate.",
+      "Esprimi agli altri un apprezzamento sincero e concreto.",
+      "Trasforma un obiettivo preciso in un piano scritto.",
+      "Non confondere una sconfitta temporanea con un fallimento definitivo.",
+      "Impara a distinguere le attività dalle passività.",
+      "Sviluppa competenze che aumentino la tua capacità di guadagnare.",
+      "Coltiva abitudini che rendano più facile progredire domani."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -2638,7 +2742,15 @@ window.SL_WISDOM_DATA = {
       "Muitas mãos tornam o trabalho mais leve.",
       "Dá espaço à bondade todos os dias.",
       "Estabelecer um limite pode ser um ato de cuidado.",
-      "Um pequeno passo também é progresso."
+      "Um pequeno passo também é progresso.",
+      "Escuta para compreender, não apenas para responder.",
+      "Começa uma discordância reconhecendo os pontos em comum.",
+      "Demonstra às pessoas uma apreciação sincera e específica.",
+      "Transforma um objetivo definido num plano escrito.",
+      "Não confundas uma derrota temporária com um fracasso definitivo.",
+      "Aprende a distinguir ativos de passivos.",
+      "Desenvolve competências que aumentem a tua capacidade de ganhar dinheiro.",
+      "Cultiva hábitos que facilitem o progresso de amanhã."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -2828,7 +2940,15 @@ window.SL_WISDOM_DATA = {
       "Multe mâini ușurează munca.",
       "Fă loc bunătății în fiecare zi.",
       "Stabilirea unei limite poate fi un gest de grijă.",
-      "Un pas mic este tot un progres."
+      "Un pas mic este tot un progres.",
+      "Ascultă pentru a înțelege, nu doar pentru a răspunde.",
+      "Începe o dispută recunoscând punctele asupra cărora sunteți de acord.",
+      "Exprimă-le oamenilor o apreciere sinceră și concretă.",
+      "Transformă un obiectiv clar într-un plan scris.",
+      "Nu confunda o înfrângere temporară cu un eșec definitiv.",
+      "Învață să deosebești activele de datorii.",
+      "Dezvoltă abilități care îți sporesc capacitatea de a câștiga bani.",
+      "Formează obiceiuri care vor facilita progresul de mâine."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -3018,7 +3138,15 @@ window.SL_WISDOM_DATA = {
       "Շատ ձեռքեր թեթևացնում են աշխատանքը։",
       "Ամեն օր տեղ հատկացրու բարությանը։",
       "Սահման դնելը կարող է հոգատարության դրսևորում լինել։",
-      "Փոքր քայլն էլ առաջընթաց է։"
+      "Փոքր քայլն էլ առաջընթաց է։",
+      "Լսիր հասկանալու, ոչ թե պարզապես պատասխանելու համար։",
+      "Տարաձայնությունը սկսիր՝ ընդունելով այն հարցերը, որոնց շուրջ համաձայն եք։",
+      "Մարդկանց հանդեպ անկեղծ և կոնկրետ երախտագիտություն արտահայտիր։",
+      "Հստակ նպատակը վերածիր գրավոր ծրագրի։",
+      "Ժամանակավոր պարտությունը մի շփոթիր վերջնական ձախողման հետ։",
+      "Սովորիր տարբերել ակտիվները պարտավորություններից։",
+      "Զարգացրու հմտություններ, որոնք մեծացնում են վաստակելու կարողությունդ։",
+      "Ձևավորիր սովորություններ, որոնք կհեշտացնեն վաղվա առաջընթացը։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -3208,7 +3336,15 @@ window.SL_WISDOM_DATA = {
       "ბევრი ხელი შრომას ამსუბუქებს.",
       "ყოველდღე დაუთმე ადგილი სიკეთეს.",
       "საზღვრის დაწესება შეიძლება ზრუნვის გამოხატულება იყოს.",
-      "პატარა ნაბიჯიც წინსვლაა."
+      "პატარა ნაბიჯიც წინსვლაა.",
+      "მოუსმინე გასაგებად და არა მხოლოდ საპასუხოდ.",
+      "უთანხმოება დაიწყე იმ საკითხების აღიარებით, რომლებშიც თანხმდებით.",
+      "ადამიანებს გულწრფელი და კონკრეტული მადლიერება გამოუხატე.",
+      "მკაფიო მიზანი წერილობით გეგმად აქციე.",
+      "დროებითი მარცხი საბოლოო წარუმატებლობაში არ აგერიოს.",
+      "ისწავლე აქტივებისა და ვალდებულებების გარჩევა.",
+      "განივითარე უნარები, რომლებიც შემოსავლის მიღების შესაძლებლობას ზრდის.",
+      "ჩამოაყალიბე ჩვევები, რომლებიც ხვალ წინსვლას გაგიადვილებს."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -3398,7 +3534,15 @@ window.SL_WISDOM_DATA = {
       "Çok el işi hafifletir.",
       "Her gün iyiliğe yer aç.",
       "Sınır koymak bir özen göstergesi olabilir.",
-      "Küçük bir adım da ilerlemedir."
+      "Küçük bir adım da ilerlemedir.",
+      "Sadece cevap vermek için değil, anlamak için dinle.",
+      "Bir anlaşmazlığa hemfikir olduğunuz noktaları kabul ederek başla.",
+      "İnsanlara içten ve somut takdirini göster.",
+      "Belirli bir hedefi yazılı bir plana dönüştür.",
+      "Geçici yenilgiyi kalıcı başarısızlıkla karıştırma.",
+      "Varlıklarla yükümlülükleri ayırt etmeyi öğren.",
+      "Kazanç elde etme yeteneğini artıran beceriler geliştir.",
+      "Yarın ilerlemeyi kolaylaştıracak alışkanlıklar edin."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -3588,7 +3732,15 @@ window.SL_WISDOM_DATA = {
       "Πολλά χέρια κάνουν τη δουλειά ελαφρύτερη.",
       "Κάνε χώρο για την καλοσύνη κάθε μέρα.",
       "Το να θέτεις όρια μπορεί να είναι πράξη φροντίδας.",
-      "Ένα μικρό βήμα είναι κι αυτό πρόοδος."
+      "Ένα μικρό βήμα είναι κι αυτό πρόοδος.",
+      "Άκου για να καταλάβεις, όχι απλώς για να απαντήσεις.",
+      "Ξεκίνα μια διαφωνία αναγνωρίζοντας τα σημεία στα οποία συμφωνείτε.",
+      "Δείξε στους ανθρώπους ειλικρινή και συγκεκριμένη εκτίμηση.",
+      "Μετέτρεψε έναν σαφή στόχο σε γραπτό σχέδιο.",
+      "Μη συγχέεις μια προσωρινή ήττα με μια οριστική αποτυχία.",
+      "Μάθε να ξεχωρίζεις τα περιουσιακά στοιχεία από τις υποχρεώσεις.",
+      "Ανάπτυξε δεξιότητες που αυξάνουν την ικανότητά σου να κερδίζεις χρήματα.",
+      "Καλλιέργησε συνήθειες που θα διευκολύνουν την αυριανή πρόοδο."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -3778,7 +3930,15 @@ window.SL_WISDOM_DATA = {
       "Vele handen maken licht werk.",
       "Maak elke dag ruimte voor vriendelijkheid.",
       "Een grens stellen kan een daad van zorg zijn.",
-      "Een kleine stap is ook vooruitgang."
+      "Een kleine stap is ook vooruitgang.",
+      "Luister om te begrijpen, niet alleen om te antwoorden.",
+      "Begin een meningsverschil met het erkennen van punten waarover jullie het eens zijn.",
+      "Toon mensen oprechte en concrete waardering.",
+      "Zet een duidelijk doel om in een schriftelijk plan.",
+      "Verwar een tijdelijke nederlaag niet met definitief falen.",
+      "Leer activa van verplichtingen te onderscheiden.",
+      "Ontwikkel vaardigheden die je verdienvermogen vergroten.",
+      "Ontwikkel gewoonten die morgen vooruitgang makkelijker maken."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -3968,7 +4128,15 @@ window.SL_WISDOM_DATA = {
       "Mnoho rukou ulehčuje práci.",
       "Každý den udělej místo laskavosti.",
       "Stanovení hranice může být projevem péče.",
-      "I malý krok je pokrok."
+      "I malý krok je pokrok.",
+      "Naslouchej, abys porozuměl, ne jen odpověděl.",
+      "Začni spor uznáním toho, v čem se shodujete.",
+      "Vyjadřuj lidem upřímné a konkrétní uznání.",
+      "Přeměň jasný cíl v písemný plán.",
+      "Nezaměňuj dočasnou porážku za konečný neúspěch.",
+      "Nauč se rozlišovat aktiva a závazky.",
+      "Rozvíjej dovednosti, které zvyšují tvou schopnost vydělávat.",
+      "Vytvářej návyky, které zítra usnadní pokrok."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -4158,7 +4326,15 @@ window.SL_WISDOM_DATA = {
       "Veľa rúk uľahčuje prácu.",
       "Každý deň urob miesto láskavosti.",
       "Stanovenie hranice môže byť prejavom starostlivosti.",
-      "Aj malý krok je pokrok."
+      "Aj malý krok je pokrok.",
+      "Počúvaj, aby si porozumel, nie iba odpovedal.",
+      "Začni nezhodu uznaním toho, v čom sa zhodujete.",
+      "Vyjadruj ľuďom úprimné a konkrétne uznanie.",
+      "Premeň jasný cieľ na písomný plán.",
+      "Nezamieňaj dočasnú porážku za konečný neúspech.",
+      "Nauč sa rozlišovať aktíva a záväzky.",
+      "Rozvíjaj zručnosti, ktoré zvyšujú tvoju schopnosť zarábať.",
+      "Vytváraj návyky, ktoré zajtra uľahčia pokrok."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -4348,7 +4524,15 @@ window.SL_WISDOM_DATA = {
       "Sok kéz megkönnyíti a munkát.",
       "Mindennap adj helyet a kedvességnek.",
       "A határok meghúzása a törődés jele is lehet.",
-      "A kis lépés is haladás."
+      "A kis lépés is haladás.",
+      "Azért hallgass, hogy megérts, ne csak azért, hogy válaszolj.",
+      "A nézeteltérést kezdd azzal, amiben egyetértetek.",
+      "Fejezd ki az emberek iránti őszinte és konkrét megbecsülésedet.",
+      "Alakítsd a világos célt írásos tervvé.",
+      "Ne téveszd össze az átmeneti vereséget a végleges kudarccal.",
+      "Tanuld meg megkülönböztetni az eszközöket a kötelezettségektől.",
+      "Fejlessz olyan készségeket, amelyek növelik a keresőképességedet.",
+      "Alakíts ki olyan szokásokat, amelyek holnap megkönnyítik a haladást."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -4538,7 +4722,15 @@ window.SL_WISDOM_DATA = {
       "Många händer gör arbetet lätt.",
       "Ge vänlighet utrymme varje dag.",
       "Att sätta en gräns kan vara en omsorgshandling.",
-      "Ett litet steg är också framsteg."
+      "Ett litet steg är också framsteg.",
+      "Lyssna för att förstå, inte bara för att svara.",
+      "Inled en meningsskiljaktighet med att erkänna det ni är överens om.",
+      "Visa människor uppriktig och konkret uppskattning.",
+      "Omvandla ett tydligt mål till en skriftlig plan.",
+      "Förväxla inte ett tillfälligt nederlag med ett slutgiltigt misslyckande.",
+      "Lär dig skilja tillgångar från skulder.",
+      "Utveckla färdigheter som ökar din förmåga att tjäna pengar.",
+      "Bygg vanor som gör morgondagens framsteg lättare."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -4728,7 +4920,15 @@ window.SL_WISDOM_DATA = {
       "Много ръце облекчават труда.",
       "Всеки ден намирай място за добротата.",
       "Поставянето на граница може да бъде проява на грижа.",
-      "Малката крачка също е напредък."
+      "Малката крачка също е напредък.",
+      "Слушай, за да разбереш, а не просто да отговориш.",
+      "Започни спора, като признаеш в какво сте съгласни.",
+      "Изразявай искрена и конкретна признателност към хората.",
+      "Превърни ясната цел в писмен план.",
+      "Не бъркай временното поражение с окончателния провал.",
+      "Научи се да различаваш активите от задълженията.",
+      "Развивай умения, които увеличават способността ти да печелиш.",
+      "Изграждай навици, които утре ще улеснят напредъка."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -4918,7 +5118,15 @@ window.SL_WISDOM_DATA = {
       "Çox əl işi yüngülləşdirir.",
       "Hər gün xeyirxahlığa yer ayır.",
       "Sərhəd qoymaq qayğı ifadəsi ola bilər.",
-      "Kiçik addım da irəliləyişdir."
+      "Kiçik addım da irəliləyişdir.",
+      "Sadəcə cavab vermək üçün deyil, anlamaq üçün dinlə.",
+      "Fikir ayrılığına razılaşdığınız məqamları qəbul etməklə başla.",
+      "İnsanlara səmimi və konkret minnətdarlıq bildir.",
+      "Aydın məqsədi yazılı plana çevir.",
+      "Müvəqqəti məğlubiyyəti son uğursuzluqla qarışdırma.",
+      "Aktivləri öhdəliklərdən fərqləndirməyi öyrən.",
+      "Qazanc əldə etmək bacarığını artıran vərdiş və bacarıqları inkişaf etdir.",
+      "Sabah irəliləyişi asanlaşdıran vərdişlər formalaşdır."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -5108,7 +5316,15 @@ window.SL_WISDOM_DATA = {
       "人多力量大。",
       "每天为善意留出一点空间。",
       "设立界限也可以是一种关爱。",
-      "小小的一步也是进步。"
+      "小小的一步也是进步。",
+      "倾听是为了理解，而不只是为了回应。",
+      "发生分歧时，先承认彼此的共同点。",
+      "向他人表达真诚而具体的欣赏。",
+      "把明确的目标变成书面计划。",
+      "不要把暂时的挫折当作永久的失败。",
+      "学会区分资产和负债。",
+      "培养能提高赚钱能力的技能。",
+      "养成让明天更容易进步的习惯。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -5298,7 +5514,15 @@ window.SL_WISDOM_DATA = {
       "多くの手があれば仕事は楽になる。",
       "毎日の中に優しさの居場所を作ろう。",
       "境界線を引くことも思いやりになり得る。",
-      "小さな一歩も前進である。"
+      "小さな一歩も前進である。",
+      "ただ返事をするためでなく、理解するために耳を傾けよう。",
+      "意見が食い違うときは、まず一致する点を認めよう。",
+      "人に対して心からの具体的な感謝を伝えよう。",
+      "明確な目標を文章にした計画へと変えよう。",
+      "一時的な敗北を決定的な失敗と混同してはいけない。",
+      "資産と負債を区別できるようになろう。",
+      "収入を得る力を高める技能を磨こう。",
+      "明日の進歩を容易にする習慣を身につけよう。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -5488,7 +5712,15 @@ window.SL_WISDOM_DATA = {
       "손이 많으면 일이 가벼워진다.",
       "매일 친절을 위한 자리를 마련하라.",
       "경계를 세우는 것도 배려일 수 있다.",
-      "작은 한 걸음도 발전이다."
+      "작은 한 걸음도 발전이다.",
+      "단순히 대답하기 위해서가 아니라 이해하기 위해 들어라.",
+      "의견이 다를 때는 먼저 서로 동의하는 점을 인정하라.",
+      "사람들에게 진심 어린 구체적인 감사를 표현하라.",
+      "명확한 목표를 서면 계획으로 바꾸어라.",
+      "일시적인 패배를 영원한 실패로 착각하지 마라.",
+      "자산과 부채를 구별하는 법을 배워라.",
+      "수입을 얻는 능력을 높여 주는 기술을 개발하라.",
+      "내일의 발전을 더 쉽게 만드는 습관을 길러라."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -5678,7 +5910,15 @@ window.SL_WISDOM_DATA = {
       "ידיים רבות מקלות את העבודה.",
       "פנה מקום לטוב לב בכל יום.",
       "הצבת גבול יכולה להיות מעשה של אכפתיות.",
-      "גם צעד קטן הוא התקדמות."
+      "גם צעד קטן הוא התקדמות.",
+      "הקשב כדי להבין, לא רק כדי להשיב.",
+      "פתח מחלוקת בהכרה בנקודות שעליהן אתם מסכימים.",
+      "הבע כלפי אנשים הערכה כנה וממוקדת.",
+      "הפוך מטרה ברורה לתוכנית כתובה.",
+      "אל תבלבל בין מפלה זמנית לכישלון סופי.",
+      "למד להבחין בין נכסים להתחייבויות.",
+      "פתח מיומנויות שמגדילות את יכולת ההשתכרות שלך.",
+      "בנה הרגלים שיקלו על ההתקדמות מחר."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -5868,7 +6108,15 @@ window.SL_WISDOM_DATA = {
       "अनेक हाथ काम को आसान बनाते हैं।",
       "हर दिन दयालुता के लिए जगह बनाओ।",
       "सीमा तय करना भी परवाह का एक रूप हो सकता है।",
-      "छोटा कदम भी प्रगति है।"
+      "छोटा कदम भी प्रगति है।",
+      "सिर्फ जवाब देने के लिए नहीं, समझने के लिए सुनो।",
+      "असहमति की शुरुआत उन बातों को स्वीकार करके करो जिन पर आप सहमत हैं।",
+      "लोगों के प्रति सच्ची और विशिष्ट सराहना व्यक्त करो।",
+      "स्पष्ट लक्ष्य को लिखित योजना में बदलो।",
+      "अस्थायी हार को स्थायी असफलता मत समझो।",
+      "संपत्तियों और देनदारियों में अंतर करना सीखो।",
+      "ऐसे कौशल विकसित करो जो कमाने की क्षमता बढ़ाएँ।",
+      "ऐसी आदतें बनाओ जो कल की प्रगति आसान करें।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -6058,7 +6306,15 @@ window.SL_WISDOM_DATA = {
       "Banyak tangan meringankan pekerjaan.",
       "Berilah ruang bagi kebaikan setiap hari.",
       "Menetapkan batas bisa menjadi bentuk kepedulian.",
-      "Langkah kecil pun merupakan kemajuan."
+      "Langkah kecil pun merupakan kemajuan.",
+      "Dengarkan untuk memahami, bukan sekadar menjawab.",
+      "Mulailah perbedaan pendapat dengan mengakui hal yang kalian sepakati.",
+      "Ungkapkan penghargaan yang tulus dan konkret kepada orang lain.",
+      "Ubah tujuan yang jelas menjadi rencana tertulis.",
+      "Jangan samakan kekalahan sementara dengan kegagalan permanen.",
+      "Belajarlah membedakan aset dan kewajiban.",
+      "Kembangkan keterampilan yang meningkatkan kemampuanmu memperoleh penghasilan.",
+      "Bangun kebiasaan yang memudahkan kemajuan esok hari."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -6248,7 +6504,15 @@ window.SL_WISDOM_DATA = {
       "Nhiều bàn tay làm nhẹ công việc.",
       "Hãy dành chỗ cho lòng tốt mỗi ngày.",
       "Đặt ra giới hạn cũng có thể là một cách quan tâm.",
-      "Một bước nhỏ vẫn là tiến bộ."
+      "Một bước nhỏ vẫn là tiến bộ.",
+      "Hãy lắng nghe để thấu hiểu, chứ không chỉ để đáp lời.",
+      "Hãy bắt đầu bất đồng bằng cách thừa nhận những điểm hai bên đồng ý.",
+      "Hãy bày tỏ sự trân trọng chân thành và cụ thể với mọi người.",
+      "Biến mục tiêu rõ ràng thành kế hoạch bằng văn bản.",
+      "Đừng nhầm thất bại tạm thời với thất bại vĩnh viễn.",
+      "Học cách phân biệt tài sản và nợ phải trả.",
+      "Phát triển kỹ năng giúp nâng cao khả năng kiếm tiền.",
+      "Xây dựng thói quen giúp ngày mai tiến bộ dễ dàng hơn."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -6438,7 +6702,15 @@ window.SL_WISDOM_DATA = {
       "Mikono mingi hurahisisha kazi.",
       "Tenga nafasi ya wema kila siku.",
       "Kuweka mipaka kunaweza kuwa tendo la kujali.",
-      "Hatua ndogo pia ni maendeleo."
+      "Hatua ndogo pia ni maendeleo.",
+      "Sikiliza ili kuelewa, si kujibu tu.",
+      "Anza kutatua tofauti za maoni kwa kutambua mambo mnayokubaliana.",
+      "Waonyeshe watu shukrani za dhati na mahususi.",
+      "Geuza lengo lililo wazi kuwa mpango ulioandikwa.",
+      "Usichanganye kushindwa kwa muda na kushindwa kabisa.",
+      "Jifunze kutofautisha mali na madeni.",
+      "Kuza ujuzi unaoongeza uwezo wako wa kupata kipato.",
+      "Jenga mazoea yatakayorahisisha maendeleo ya kesho."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -6628,7 +6900,15 @@ window.SL_WISDOM_DATA = {
       "دست‌های بسیار کار را سبک می‌کنند.",
       "هر روز جایی برای مهربانی باز کن.",
       "تعیین مرز می‌تواند نشانهٔ مراقبت باشد.",
-      "گامی کوچک نیز پیشرفت است."
+      "گامی کوچک نیز پیشرفت است.",
+      "گوش کن تا بفهمی، نه فقط برای پاسخ دادن.",
+      "اختلاف نظر را با پذیرفتن نکات مشترک آغاز کن.",
+      "قدردانی صادقانه و مشخص خود را به دیگران ابراز کن.",
+      "هدف روشنت را به برنامه‌ای مکتوب تبدیل کن.",
+      "شکست موقت را با ناکامی همیشگی اشتباه نگیر.",
+      "تمایز میان دارایی‌ها و بدهی‌ها را بیاموز.",
+      "مهارت‌هایی پرورش بده که توان درآمدزایی‌ات را افزایش دهند.",
+      "عادت‌هایی بساز که پیشرفت فردا را آسان‌تر کنند."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -6818,7 +7098,15 @@ window.SL_WISDOM_DATA = {
       "زیادہ ہاتھ کام کو آسان بنا دیتے ہیں۔",
       "ہر روز مہربانی کے لیے جگہ بناؤ۔",
       "حد مقرر کرنا بھی خیال رکھنے کا ایک طریقہ ہو سکتا ہے۔",
-      "چھوٹا قدم بھی پیش رفت ہے۔"
+      "چھوٹا قدم بھی پیش رفت ہے۔",
+      "صرف جواب دینے کے لیے نہیں بلکہ سمجھنے کے لیے سنو۔",
+      "اختلاف کی ابتدا ان باتوں کو تسلیم کرنے سے کرو جن پر اتفاق ہے۔",
+      "لوگوں کی خلوص اور واضح انداز میں قدر کرو۔",
+      "واضح مقصد کو تحریری منصوبے میں بدلو۔",
+      "عارضی شکست کو مستقل ناکامی نہ سمجھو۔",
+      "اثاثوں اور واجبات میں فرق کرنا سیکھو۔",
+      "ایسی مہارتیں پیدا کرو جو کمانے کی صلاحیت بڑھائیں۔",
+      "ایسی عادتیں بناؤ جو کل کی ترقی آسان کریں۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -7008,7 +7296,15 @@ window.SL_WISDOM_DATA = {
       "অনেক হাত কাজ হালকা করে।",
       "প্রতিদিন দয়ার জন্য জায়গা রাখো।",
       "সীমারেখা নির্ধারণ করাও যত্নের প্রকাশ হতে পারে।",
-      "ছোট পদক্ষেপও অগ্রগতি।"
+      "ছোট পদক্ষেপও অগ্রগতি।",
+      "শুধু উত্তর দেওয়ার জন্য নয়, বোঝার জন্য শোনো।",
+      "মতবিরোধের শুরুতে যে বিষয়গুলোতে একমত সেগুলো স্বীকার করো।",
+      "মানুষের প্রতি আন্তরিক ও সুনির্দিষ্ট প্রশংসা প্রকাশ করো।",
+      "সুস্পষ্ট লক্ষ্যকে লিখিত পরিকল্পনায় পরিণত করো।",
+      "সাময়িক পরাজয়কে চূড়ান্ত ব্যর্থতা ভেবো না।",
+      "সম্পদ ও দায়ের পার্থক্য শিখে নাও।",
+      "এমন দক্ষতা গড়ে তোলো যা আয়ের ক্ষমতা বাড়ায়।",
+      "এমন অভ্যাস গড়ে তোলো যা আগামীকালের অগ্রগতি সহজ করে।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -7198,7 +7494,15 @@ window.SL_WISDOM_DATA = {
       "หลายมือช่วยให้งานเบาลง",
       "จงให้พื้นที่แก่ความเมตตาทุกวัน",
       "การกำหนดขอบเขตก็อาจเป็นการแสดงความใส่ใจ",
-      "ก้าวเล็ก ๆ ก็ยังเป็นความก้าวหน้า"
+      "ก้าวเล็ก ๆ ก็ยังเป็นความก้าวหน้า",
+      "จงฟังเพื่อเข้าใจ ไม่ใช่เพียงเพื่อโต้ตอบ",
+      "เริ่มต้นความเห็นต่างด้วยการยอมรับสิ่งที่เห็นตรงกัน",
+      "แสดงความชื่นชมผู้อื่นอย่างจริงใจและเจาะจง",
+      "เปลี่ยนเป้าหมายที่ชัดเจนให้เป็นแผนที่เขียนไว้",
+      "อย่าสับสนระหว่างความพ่ายแพ้ชั่วคราวกับความล้มเหลวถาวร",
+      "เรียนรู้ที่จะแยกแยะสินทรัพย์ออกจากหนี้สิน",
+      "พัฒนาทักษะที่เพิ่มความสามารถในการหารายได้",
+      "สร้างนิสัยที่ทำให้ความก้าวหน้าในวันพรุ่งนี้ง่ายขึ้น"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -7388,7 +7692,15 @@ window.SL_WISDOM_DATA = {
       "Banyak tangan meringankan kerja.",
       "Berikan ruang kepada kebaikan setiap hari.",
       "Menetapkan batas boleh menjadi tanda keprihatinan.",
-      "Langkah kecil juga suatu kemajuan."
+      "Langkah kecil juga suatu kemajuan.",
+      "Dengar untuk memahami, bukan sekadar menjawab.",
+      "Mulakan perselisihan dengan mengakui perkara yang dipersetujui bersama.",
+      "Nyatakan penghargaan yang ikhlas dan khusus kepada orang lain.",
+      "Tukarkan matlamat yang jelas kepada pelan bertulis.",
+      "Jangan kelirukan kekalahan sementara dengan kegagalan kekal.",
+      "Belajar membezakan aset daripada liabiliti.",
+      "Kembangkan kemahiran yang meningkatkan keupayaan menjana pendapatan.",
+      "Bina tabiat yang memudahkan kemajuan pada hari esok."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -7578,7 +7890,15 @@ window.SL_WISDOM_DATA = {
       "Maraming kamay ang nagpapagaan ng gawain.",
       "Maglaan ng puwang sa kabaitan araw-araw.",
       "Ang pagtatakda ng hangganan ay maaari ring maging pag-aalaga.",
-      "Ang maliit na hakbang ay pag-unlad din."
+      "Ang maliit na hakbang ay pag-unlad din.",
+      "Makinig upang umunawa, hindi lamang upang sumagot.",
+      "Simulan ang hindi pagkakasundo sa pagkilala sa mga bagay na pinagkakasunduan ninyo.",
+      "Magpahayag ng taos-puso at tiyak na pagpapahalaga sa mga tao.",
+      "Gawing nakasulat na plano ang malinaw na layunin.",
+      "Huwag ipagkamali ang pansamantalang pagkatalo sa permanenteng kabiguan.",
+      "Matutong makilala ang pagkakaiba ng mga ari-arian at pananagutan.",
+      "Paunlarin ang mga kasanayang nagpapataas ng kakayahan mong kumita.",
+      "Bumuo ng mga kaugaliang magpapadali sa pag-unlad bukas."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -7768,7 +8088,15 @@ window.SL_WISDOM_DATA = {
       "Mange hender gjør arbeidet lettere.",
       "Gi godhet plass hver dag.",
       "Å sette en grense kan være en omsorgshandling.",
-      "Et lite skritt er også fremgang."
+      "Et lite skritt er også fremgang.",
+      "Lytt for å forstå, ikke bare for å svare.",
+      "Begynn en uenighet med å anerkjenne det dere er enige om.",
+      "Vis mennesker oppriktig og konkret anerkjennelse.",
+      "Gjør et tydelig mål om til en skriftlig plan.",
+      "Ikke forveksle et midlertidig nederlag med et endelig nederlag.",
+      "Lær å skille eiendeler fra forpliktelser.",
+      "Utvikle ferdigheter som øker evnen din til å tjene penger.",
+      "Bygg vaner som gjør morgendagens fremgang enklere."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -7958,7 +8286,15 @@ window.SL_WISDOM_DATA = {
       "Mange hænder gør arbejdet lettere.",
       "Giv venlighed plads hver dag.",
       "At sætte en grænse kan være en omsorgshandling.",
-      "Et lille skridt er også fremskridt."
+      "Et lille skridt er også fremskridt.",
+      "Lyt for at forstå, ikke blot for at svare.",
+      "Indled en uenighed med at anerkende det, I er enige om.",
+      "Vis mennesker oprigtig og konkret påskønnelse.",
+      "Omsæt et klart mål til en skriftlig plan.",
+      "Forveksl ikke et midlertidigt nederlag med en endelig fiasko.",
+      "Lær at skelne aktiver fra forpligtelser.",
+      "Udvikl færdigheder, der øger din evne til at tjene penge.",
+      "Opbyg vaner, der gør morgendagens fremskridt lettere."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -8148,7 +8484,15 @@ window.SL_WISDOM_DATA = {
       "Monet kädet keventävät työtä.",
       "Tee joka päivä tilaa ystävällisyydelle.",
       "Rajan asettaminen voi olla välittämisen teko.",
-      "Pienikin askel on edistystä."
+      "Pienikin askel on edistystä.",
+      "Kuuntele ymmärtääksesi, älä vain vastataksesi.",
+      "Aloita erimielisyys tunnustamalla asiat, joista olette samaa mieltä.",
+      "Osoita ihmisille aitoa ja täsmällistä arvostusta.",
+      "Muuta selkeä tavoite kirjalliseksi suunnitelmaksi.",
+      "Älä sekoita tilapäistä tappiota lopulliseen epäonnistumiseen.",
+      "Opi erottamaan varat veloista.",
+      "Kehitä taitoja, jotka parantavat ansaintakykyäsi.",
+      "Rakenna tapoja, jotka helpottavat huomista edistymistä."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -8338,7 +8682,15 @@ window.SL_WISDOM_DATA = {
       "Много руку олакшава посао.",
       "Сваког дана направи места за доброту.",
       "Постављање границе може бити чин бриге.",
-      "И мали корак је напредак."
+      "И мали корак је напредак.",
+      "Слушај да би разумео, а не само да би одговорио.",
+      "Започни неслагање признавањем онога у чему се слажете.",
+      "Изражавај људима искрену и конкретну захвалност.",
+      "Претвори јасан циљ у писани план.",
+      "Не мешај привремени пораз са коначним неуспехом.",
+      "Научи да разликујеш имовину од обавеза.",
+      "Развијај вештине које повећавају твоју способност зарађивања.",
+      "Стварај навике које ће сутра олакшати напредак."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -8528,7 +8880,15 @@ window.SL_WISDOM_DATA = {
       "Many hands make light work.",
       "Give kindness a place in every day.",
       "A boundary can be an act of care.",
-      "A small step is still progress."
+      "A small step is still progress.",
+      "Listen with the intention of understanding, not merely replying.",
+      "Begin a disagreement by acknowledging what you agree on.",
+      "Appreciate people sincerely and specifically.",
+      "Turn a definite goal into a written plan.",
+      "Do not mistake temporary defeat for permanent failure.",
+      "Learn to distinguish assets from liabilities.",
+      "Develop skills that increase your ability to earn.",
+      "Build habits that make progress easier tomorrow."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -8718,7 +9078,15 @@ window.SL_WISDOM_DATA = {
       "Багато рук полегшують працю.",
       "Знаходь місце для доброти щодня.",
       "Встановлення меж може бути проявом турботи.",
-      "Маленький крок — теж поступ."
+      "Маленький крок — теж поступ.",
+      "Слухай, щоб зрозуміти, а не просто відповісти.",
+      "Починай суперечку з визнання того, у чому ви згодні.",
+      "Висловлюй людям щиру й конкретну вдячність.",
+      "Перетвори чітку мету на письмовий план.",
+      "Не плутай тимчасову поразку з остаточною невдачею.",
+      "Навчися розрізняти активи й зобов’язання.",
+      "Розвивай навички, що підвищують твою здатність заробляти.",
+      "Формуй звички, які полегшать завтрашній поступ."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -8908,7 +9276,15 @@ window.SL_WISDOM_DATA = {
       "Много рук облегчают работу.",
       "Находи место для доброты каждый день.",
       "Установление границ может быть проявлением заботы.",
-      "Маленький шаг — тоже прогресс."
+      "Маленький шаг — тоже прогресс.",
+      "Слушай, чтобы понять, а не просто ответить.",
+      "Начинай спор с признания того, в чём вы согласны.",
+      "Выражай людям искреннюю и конкретную признательность.",
+      "Преврати ясную цель в письменный план.",
+      "Не путай временное поражение с окончательной неудачей.",
+      "Научись различать активы и обязательства.",
+      "Развивай навыки, повышающие твою способность зарабатывать.",
+      "Формируй привычки, которые облегчат завтрашний прогресс."
     ]
   }
 };
