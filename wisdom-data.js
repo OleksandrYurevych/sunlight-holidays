@@ -1455,6 +1455,46 @@ window.SL_WISDOM_DATA = {
       "original": "Treat setbacks as opportunities to learn.",
       "kind": "reflection",
       "source": "Jack Ma · learning from setbacks"
+    },
+    {
+      "id": 211,
+      "lang": "en",
+      "original": "Save a portion of your income consistently.",
+      "kind": "reflection",
+      "source": "Bodo Schäfer · financial discipline"
+    },
+    {
+      "id": 212,
+      "lang": "en",
+      "original": "Focus your energy on what you can change.",
+      "kind": "reflection",
+      "source": "Tony Robbins · personal agency"
+    },
+    {
+      "id": 213,
+      "lang": "en",
+      "original": "Observe carefully before revealing your intentions.",
+      "kind": "reflection",
+      "source": "Robert Greene · strategic observation"
+    },
+    {
+      "id": 214,
+      "lang": "en",
+      "original": "Cultivate thoughts that support constructive action.",
+      "kind": "reflection",
+      "source": "Joseph Murphy · constructive thinking"
+    },
+    {
+      "id": 215,
+      "lang": "en",
+      "original": "Let your conduct speak for your character.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 216,
+      "lang": "en",
+      "original": "Keep a confidence entrusted to you.",
+      "kind": "aphorism"
     }
   ],
   "translations": {
@@ -1668,7 +1708,13 @@ window.SL_WISDOM_DATA = {
       "Znajduj czas na ważne sprawy, rezygnując z rozpraszaczy.",
       "Inwestuj czas we własny rozwój.",
       "Podziel trudny cel na wykonalne kroki.",
-      "Traktuj niepowodzenia jako okazje do nauki."
+      "Traktuj niepowodzenia jako okazje do nauki.",
+      "Regularnie odkładaj część swoich dochodów.",
+      "Skup energię na tym, co możesz zmienić.",
+      "Uważnie obserwuj, zanim ujawnisz swoje zamiary.",
+      "Pielęgnuj myśli sprzyjające konstruktywnym działaniom.",
+      "Niech twoje czyny świadczą o twoim charakterze.",
+      "Dochowuj powierzonych ci tajemnic."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -1880,7 +1926,13 @@ window.SL_WISDOM_DATA = {
       "Schaffe Raum für Wichtiges, indem du Ablenkungen ablehnst.",
       "Investiere Zeit in deine eigene Entwicklung.",
       "Unterteile ein schwieriges Ziel in machbare Schritte.",
-      "Betrachte Rückschläge als Lernchancen."
+      "Betrachte Rückschläge als Lernchancen.",
+      "Spare regelmäßig einen Teil deines Einkommens.",
+      "Richte deine Energie auf das, was du ändern kannst.",
+      "Beobachte aufmerksam, bevor du deine Absichten offenlegst.",
+      "Pflege Gedanken, die konstruktives Handeln fördern.",
+      "Lass dein Handeln für deinen Charakter sprechen.",
+      "Bewahre die dir anvertrauten Geheimnisse."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -2092,7 +2144,13 @@ window.SL_WISDOM_DATA = {
       "أفسح المجال لما يهم برفض المشتتات.",
       "استثمر وقتك في تطوير ذاتك.",
       "قسّم الهدف الصعب إلى خطوات قابلة للتنفيذ.",
-      "اعتبر الانتكاسات فرصاً للتعلم."
+      "اعتبر الانتكاسات فرصاً للتعلم.",
+      "ادخر جزءاً من دخلك بانتظام.",
+      "ركز طاقتك على ما يمكنك تغييره.",
+      "راقب بعناية قبل الكشف عن نواياك.",
+      "نمّ الأفكار التي تدعم العمل البناء.",
+      "دع أفعالك تعبر عن أخلاقك.",
+      "احفظ الأسرار التي اؤتمنت عليها."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -2304,7 +2362,13 @@ window.SL_WISDOM_DATA = {
       "Fais de la place à l’essentiel en refusant les distractions.",
       "Investis du temps dans ton développement personnel.",
       "Divise un objectif difficile en étapes réalisables.",
-      "Considère les revers comme des occasions d’apprendre."
+      "Considère les revers comme des occasions d’apprendre.",
+      "Épargne régulièrement une partie de tes revenus.",
+      "Concentre ton énergie sur ce que tu peux changer.",
+      "Observe attentivement avant de révéler tes intentions.",
+      "Cultive des pensées qui favorisent des actions constructives.",
+      "Laisse tes actes témoigner de ton caractère.",
+      "Garde les secrets qui te sont confiés."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -2516,7 +2580,13 @@ window.SL_WISDOM_DATA = {
       "Haz espacio para lo importante rechazando las distracciones.",
       "Invierte tiempo en tu propio desarrollo.",
       "Divide una meta difícil en pasos realizables.",
-      "Considera los contratiempos oportunidades para aprender."
+      "Considera los contratiempos oportunidades para aprender.",
+      "Ahorra regularmente una parte de tus ingresos.",
+      "Concentra tu energía en lo que puedes cambiar.",
+      "Observa atentamente antes de revelar tus intenciones.",
+      "Cultiva pensamientos que favorezcan acciones constructivas.",
+      "Deja que tus actos hablen de tu carácter.",
+      "Guarda los secretos que te confían."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -2728,7 +2798,13 @@ window.SL_WISDOM_DATA = {
       "Fai spazio a ciò che conta rinunciando alle distrazioni.",
       "Investi tempo nella tua crescita personale.",
       "Suddividi un obiettivo difficile in passi realizzabili.",
-      "Considera gli insuccessi occasioni per imparare."
+      "Considera gli insuccessi occasioni per imparare.",
+      "Risparmia regolarmente una parte del tuo reddito.",
+      "Concentra le tue energie su ciò che puoi cambiare.",
+      "Osserva attentamente prima di rivelare le tue intenzioni.",
+      "Coltiva pensieri che favoriscano azioni costruttive.",
+      "Lascia che le tue azioni parlino del tuo carattere.",
+      "Custodisci i segreti che ti vengono affidati."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -2940,7 +3016,13 @@ window.SL_WISDOM_DATA = {
       "Abre espaço para o que importa, recusando distrações.",
       "Investe tempo no teu desenvolvimento pessoal.",
       "Divide um objetivo difícil em etapas realizáveis.",
-      "Encara os contratempos como oportunidades de aprendizagem."
+      "Encara os contratempos como oportunidades de aprendizagem.",
+      "Poupa regularmente uma parte do teu rendimento.",
+      "Concentra a tua energia naquilo que podes mudar.",
+      "Observa atentamente antes de revelar as tuas intenções.",
+      "Cultiva pensamentos que favoreçam ações construtivas.",
+      "Deixa que os teus atos revelem o teu caráter.",
+      "Guarda os segredos que te confiam."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -3152,7 +3234,13 @@ window.SL_WISDOM_DATA = {
       "Fă loc lucrurilor importante renunțând la distrageri.",
       "Investește timp în propria dezvoltare.",
       "Împarte un obiectiv dificil în pași realizabili.",
-      "Privește eșecurile ca oportunități de învățare."
+      "Privește eșecurile ca oportunități de învățare.",
+      "Economisește regulat o parte din veniturile tale.",
+      "Concentrează-ți energia asupra lucrurilor pe care le poți schimba.",
+      "Observă cu atenție înainte de a-ți dezvălui intențiile.",
+      "Cultivă gânduri care susțin acțiuni constructive.",
+      "Lasă faptele tale să vorbească despre caracterul tău.",
+      "Păstrează secretele care ți-au fost încredințate."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -3364,7 +3452,13 @@ window.SL_WISDOM_DATA = {
       "Տեղ բացիր կարևորի համար՝ հրաժարվելով շեղող զբաղմունքներից։",
       "Ժամանակ ներդրու սեփական զարգացման մեջ։",
       "Բարդ նպատակը բաժանիր իրագործելի քայլերի։",
-      "Անհաջողությունները դիտիր որպես սովորելու հնարավորություն։"
+      "Անհաջողությունները դիտիր որպես սովորելու հնարավորություն։",
+      "Պարբերաբար խնայիր եկամտիդ մի մասը։",
+      "Ուժերդ կենտրոնացրու այն բանի վրա, ինչը կարող ես փոխել։",
+      "Ուշադիր դիտարկիր նախքան մտադրություններդ բացահայտելը։",
+      "Զարգացրու կառուցողական գործողություններին նպաստող մտքեր։",
+      "Թող արարքներդ խոսեն բնավորությանդ մասին։",
+      "Պահպանիր քեզ վստահված գաղտնիքները։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -3576,7 +3670,13 @@ window.SL_WISDOM_DATA = {
       "მნიშვნელოვანისთვის ადგილი გაათავისუფლე ყურადღების გამფანტავ საკითხებზე უარის თქმით.",
       "დრო საკუთარ განვითარებაში ჩადე.",
       "რთული მიზანი შესრულებად ნაბიჯებად დაყავი.",
-      "წარუმატებლობა სწავლის შესაძლებლობად აღიქვი."
+      "წარუმატებლობა სწავლის შესაძლებლობად აღიქვი.",
+      "რეგულარულად გადადე შენი შემოსავლის ნაწილი.",
+      "ენერგია მიმართე იმისკენ, რისი შეცვლაც შეგიძლია.",
+      "ყურადღებით დააკვირდი, სანამ განზრახვებს გაამხელ.",
+      "განავითარე აზრები, რომლებიც კონსტრუქციულ მოქმედებას უწყობს ხელს.",
+      "შენს ხასიათზე შენმა საქციელმა ილაპარაკოს.",
+      "შეინახე შენთვის მინდობილი საიდუმლოებები."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -3788,7 +3888,13 @@ window.SL_WISDOM_DATA = {
       "Dikkat dağıtıcı şeylere hayır diyerek önemli olana yer aç.",
       "Kendi gelişimine zaman ayır.",
       "Zor bir hedefi uygulanabilir adımlara böl.",
-      "Aksilikleri öğrenme fırsatı olarak gör."
+      "Aksilikleri öğrenme fırsatı olarak gör.",
+      "Gelirinin bir kısmını düzenli olarak biriktir.",
+      "Enerjini değiştirebileceğin şeylere yönelt.",
+      "Niyetlerini açıklamadan önce dikkatle gözlemle.",
+      "Yapıcı eylemleri destekleyen düşünceler geliştir.",
+      "Karakterini davranışların göstersin.",
+      "Sana emanet edilen sırları sakla."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -4000,7 +4106,13 @@ window.SL_WISDOM_DATA = {
       "Κάνε χώρο για τα σημαντικά απορρίπτοντας τους περισπασμούς.",
       "Επένδυσε χρόνο στην προσωπική σου ανάπτυξη.",
       "Χώρισε έναν δύσκολο στόχο σε εφικτά βήματα.",
-      "Δες τις αποτυχίες ως ευκαιρίες μάθησης."
+      "Δες τις αποτυχίες ως ευκαιρίες μάθησης.",
+      "Αποταμίευε τακτικά ένα μέρος του εισοδήματός σου.",
+      "Εστίασε την ενέργειά σου σε όσα μπορείς να αλλάξεις.",
+      "Παρατήρησε προσεκτικά πριν αποκαλύψεις τις προθέσεις σου.",
+      "Καλλιέργησε σκέψεις που ενθαρρύνουν εποικοδομητικές πράξεις.",
+      "Άφησε τις πράξεις σου να μιλούν για τον χαρακτήρα σου.",
+      "Φύλαγε τα μυστικά που σου εμπιστεύονται."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -4212,7 +4324,13 @@ window.SL_WISDOM_DATA = {
       "Maak ruimte voor wat belangrijk is door afleidingen te weigeren.",
       "Investeer tijd in je eigen ontwikkeling.",
       "Verdeel een moeilijk doel in haalbare stappen.",
-      "Zie tegenslagen als kansen om te leren."
+      "Zie tegenslagen als kansen om te leren.",
+      "Spaar regelmatig een deel van je inkomen.",
+      "Richt je energie op wat je kunt veranderen.",
+      "Observeer aandachtig voordat je je bedoelingen onthult.",
+      "Koester gedachten die constructief handelen bevorderen.",
+      "Laat je daden voor je karakter spreken.",
+      "Bewaar de geheimen die je zijn toevertrouwd."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -4424,7 +4542,13 @@ window.SL_WISDOM_DATA = {
       "Udělej prostor pro důležité věci odmítnutím rozptýlení.",
       "Investuj čas do vlastního rozvoje.",
       "Rozděl obtížný cíl na zvládnutelné kroky.",
-      "Vnímej nezdary jako příležitosti k učení."
+      "Vnímej nezdary jako příležitosti k učení.",
+      "Pravidelně odkládej část svého příjmu.",
+      "Soustřeď energii na to, co můžeš změnit.",
+      "Pozorně pozoruj, než odhalíš své záměry.",
+      "Rozvíjej myšlenky podporující konstruktivní jednání.",
+      "Nech své činy vypovídat o tvém charakteru.",
+      "Zachovávej svěřená tajemství."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -4636,7 +4760,13 @@ window.SL_WISDOM_DATA = {
       "Urob priestor pre dôležité veci odmietnutím rozptýlení.",
       "Investuj čas do vlastného rozvoja.",
       "Rozdeľ náročný cieľ na zvládnuteľné kroky.",
-      "Vnímaj neúspechy ako príležitosti na učenie."
+      "Vnímaj neúspechy ako príležitosti na učenie.",
+      "Pravidelne si odkladaj časť príjmu.",
+      "Sústreď energiu na to, čo môžeš zmeniť.",
+      "Pozorne pozoruj, kým odhalíš svoje zámery.",
+      "Rozvíjaj myšlienky podporujúce konštruktívne konanie.",
+      "Nech tvoje skutky hovoria o tvojom charaktere.",
+      "Zachovávaj zverené tajomstvá."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -4848,7 +4978,13 @@ window.SL_WISDOM_DATA = {
       "Mondj nemet a figyelemelterelésre, hogy helyet teremts a fontos dolgoknak.",
       "Fektess időt saját fejlődésedbe.",
       "Bontsd a nehéz célt megvalósítható lépésekre.",
-      "Tekints a kudarcokra tanulási lehetőségként."
+      "Tekints a kudarcokra tanulási lehetőségként.",
+      "Rendszeresen tedd félre jövedelmed egy részét.",
+      "Arra fordítsd az energiádat, amin változtatni tudsz.",
+      "Figyelj alaposan, mielőtt felfeded a szándékaidat.",
+      "Ápolj olyan gondolatokat, amelyek építő cselekvésre ösztönöznek.",
+      "Hagyd, hogy tetteid beszéljenek a jellemedről.",
+      "Őrizd meg a rád bízott titkokat."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -5060,7 +5196,13 @@ window.SL_WISDOM_DATA = {
       "Gör plats för det viktiga genom att säga nej till distraktioner.",
       "Investera tid i din egen utveckling.",
       "Dela upp ett svårt mål i hanterbara steg.",
-      "Se motgångar som möjligheter att lära."
+      "Se motgångar som möjligheter att lära.",
+      "Spara regelbundet en del av din inkomst.",
+      "Rikta din energi mot det du kan förändra.",
+      "Observera noggrant innan du avslöjar dina avsikter.",
+      "Odla tankar som främjar konstruktivt handlande.",
+      "Låt dina handlingar tala för din karaktär.",
+      "Bevara de hemligheter som anförtros dig."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -5272,7 +5414,13 @@ window.SL_WISDOM_DATA = {
       "Освобождавай място за важното, като отказваш разсейващите занимания.",
       "Инвестирай време в собственото си развитие.",
       "Разделяй трудната цел на изпълними стъпки.",
-      "Приемай неуспехите като възможности за учене."
+      "Приемай неуспехите като възможности за учене.",
+      "Редовно спестявай част от доходите си.",
+      "Насочвай енергията си към това, което можеш да промениш.",
+      "Наблюдавай внимателно, преди да разкриеш намеренията си.",
+      "Развивай мисли, които насърчават градивни действия.",
+      "Нека постъпките ти говорят за характера ти.",
+      "Пази поверените ти тайни."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -5484,7 +5632,13 @@ window.SL_WISDOM_DATA = {
       "Diqqəti yayındıran şeylərdən imtina edərək vacib olanlara yer aç.",
       "Öz inkişafına vaxt ayır.",
       "Çətin məqsədi həyata keçirilə bilən addımlara böl.",
-      "Uğursuzluqları öyrənmək fürsəti kimi qəbul et."
+      "Uğursuzluqları öyrənmək fürsəti kimi qəbul et.",
+      "Gəlirinin bir hissəsini müntəzəm olaraq yığ.",
+      "Enerjini dəyişə biləcəyin şeylərə yönəlt.",
+      "Niyyətlərini açıqlamazdan əvvəl diqqətlə müşahidə et.",
+      "Konstruktiv hərəkətləri dəstəkləyən düşüncələr formalaşdır.",
+      "Qoy əməllərin xarakterindən xəbər versin.",
+      "Sənə etibar edilən sirləri qoru."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -5696,7 +5850,13 @@ window.SL_WISDOM_DATA = {
       "拒绝干扰，为真正重要的事情腾出空间。",
       "投入时间提升自己。",
       "把困难的目标分解成可行的步骤。",
-      "把挫折视为学习的机会。"
+      "把挫折视为学习的机会。",
+      "定期储蓄一部分收入。",
+      "把精力集中在你能改变的事情上。",
+      "透露意图之前，先仔细观察。",
+      "培养有助于采取建设性行动的思维。",
+      "让你的行动体现你的品格。",
+      "保守他人托付给你的秘密。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -5908,7 +6068,13 @@ window.SL_WISDOM_DATA = {
       "気を散らすものを断り、大切なことに時間を使おう。",
       "自分の成長に時間を投資しよう。",
       "難しい目標を実行可能な段階に分けよう。",
-      "挫折を学びの機会と捉えよう。"
+      "挫折を学びの機会と捉えよう。",
+      "収入の一部を継続的に貯蓄しよう。",
+      "変えられることに力を注ごう。",
+      "自分の意図を明かす前によく観察しよう。",
+      "建設的な行動につながる考え方を育てよう。",
+      "自分の人柄は行動で示そう。",
+      "打ち明けられた秘密は守ろう。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -6120,7 +6286,13 @@ window.SL_WISDOM_DATA = {
       "방해 요소를 거절하고 중요한 일에 집중할 여유를 만들어라.",
       "자기 계발에 시간을 투자하라.",
       "어려운 목표를 실행 가능한 단계로 나누어라.",
-      "좌절을 배움의 기회로 여겨라."
+      "좌절을 배움의 기회로 여겨라.",
+      "수입의 일부를 꾸준히 저축하라.",
+      "바꿀 수 있는 일에 에너지를 집중하라.",
+      "의도를 드러내기 전에 주의 깊게 관찰하라.",
+      "건설적인 행동을 돕는 생각을 길러라.",
+      "행동으로 자신의 인품을 보여라.",
+      "맡겨진 비밀을 지켜라."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -6332,7 +6504,13 @@ window.SL_WISDOM_DATA = {
       "פנה מקום לדברים החשובים באמצעות ויתור על הסחות דעת.",
       "השקע זמן בהתפתחות האישית שלך.",
       "חלק יעד קשה לצעדים בני ביצוע.",
-      "ראה במכשולים הזדמנויות ללמידה."
+      "ראה במכשולים הזדמנויות ללמידה.",
+      "חסוך חלק מהכנסתך באופן קבוע.",
+      "מקד את האנרגיה שלך במה שביכולתך לשנות.",
+      "התבונן היטב לפני שתחשוף את כוונותיך.",
+      "טפח מחשבות המעודדות פעולה בונה.",
+      "תן למעשיך להעיד על אופייך.",
+      "שמור על הסודות שהופקדו בידיך."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -6544,7 +6722,13 @@ window.SL_WISDOM_DATA = {
       "ध्यान भटकाने वाली चीजों को छोड़कर महत्वपूर्ण कामों के लिए जगह बनाओ।",
       "अपने विकास में समय लगाओ।",
       "कठिन लक्ष्य को छोटे, संभव चरणों में बाँटो।",
-      "असफलताओं को सीखने के अवसर समझो।"
+      "असफलताओं को सीखने के अवसर समझो।",
+      "अपनी आय का एक हिस्सा नियमित रूप से बचाओ।",
+      "अपनी ऊर्जा उस पर लगाओ जिसे तुम बदल सकते हो।",
+      "अपने इरादे प्रकट करने से पहले ध्यान से देखो।",
+      "ऐसे विचार विकसित करो जो रचनात्मक कार्यों को बढ़ावा दें।",
+      "अपने कर्मों से अपने चरित्र का परिचय दो।",
+      "तुम्हें सौंपे गए रहस्यों को सुरक्षित रखो।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -6756,7 +6940,13 @@ window.SL_WISDOM_DATA = {
       "Sediakan ruang bagi hal penting dengan menolak gangguan.",
       "Investasikan waktu untuk pengembangan diri.",
       "Pecah tujuan sulit menjadi langkah yang dapat dilakukan.",
-      "Anggap kemunduran sebagai kesempatan belajar."
+      "Anggap kemunduran sebagai kesempatan belajar.",
+      "Sisihkan sebagian penghasilanmu secara teratur.",
+      "Fokuskan energimu pada hal yang dapat kamu ubah.",
+      "Amati dengan cermat sebelum mengungkapkan niatmu.",
+      "Kembangkan pikiran yang mendukung tindakan konstruktif.",
+      "Biarkan tindakanmu mencerminkan karaktermu.",
+      "Jagalah rahasia yang dipercayakan kepadamu."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -6968,7 +7158,13 @@ window.SL_WISDOM_DATA = {
       "Dành chỗ cho điều quan trọng bằng cách từ chối những thứ gây xao nhãng.",
       "Đầu tư thời gian phát triển bản thân.",
       "Chia mục tiêu khó thành các bước khả thi.",
-      "Xem thất bại là cơ hội học hỏi."
+      "Xem thất bại là cơ hội học hỏi.",
+      "Hãy đều đặn tiết kiệm một phần thu nhập.",
+      "Tập trung năng lượng vào những điều mình có thể thay đổi.",
+      "Quan sát kỹ trước khi tiết lộ ý định của mình.",
+      "Nuôi dưỡng những suy nghĩ thúc đẩy hành động mang tính xây dựng.",
+      "Hãy để hành động thể hiện nhân cách của bạn.",
+      "Giữ kín những bí mật được người khác tin tưởng chia sẻ."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -7180,7 +7376,13 @@ window.SL_WISDOM_DATA = {
       "Tenga nafasi kwa mambo muhimu kwa kukataa vikengeushi.",
       "Wekeza muda katika kujiendeleza.",
       "Gawanya lengo gumu katika hatua zinazotekelezeka.",
-      "Chukulia vikwazo kama fursa za kujifunza."
+      "Chukulia vikwazo kama fursa za kujifunza.",
+      "Weka akiba ya sehemu ya mapato yako mara kwa mara.",
+      "Elekeza nguvu zako kwenye mambo unayoweza kubadilisha.",
+      "Chunguza kwa makini kabla ya kufichua nia zako.",
+      "Kuza mawazo yanayounga mkono vitendo vya kujenga.",
+      "Acha matendo yako yaonyeshe tabia yako.",
+      "Tunza siri ulizokabidhiwa."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -7392,7 +7594,13 @@ window.SL_WISDOM_DATA = {
       "با کنار گذاشتن عوامل حواس‌پرتی برای امور مهم جا باز کن.",
       "برای رشد خود وقت بگذار.",
       "هدف دشوار را به گام‌های عملی تقسیم کن.",
-      "ناکامی‌ها را فرصت یادگیری بدان."
+      "ناکامی‌ها را فرصت یادگیری بدان.",
+      "بخشی از درآمدت را به‌طور منظم پس‌انداز کن.",
+      "انرژی‌ات را بر آنچه می‌توانی تغییر دهی متمرکز کن.",
+      "پیش از آشکار کردن نیت‌هایت، با دقت مشاهده کن.",
+      "افکاری پرورش بده که به اقدامات سازنده کمک کنند.",
+      "بگذار رفتار تو گویای شخصیتت باشد.",
+      "رازهایی را که به تو سپرده‌اند حفظ کن."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -7604,7 +7812,13 @@ window.SL_WISDOM_DATA = {
       "توجہ بھٹکانے والی چیزوں کو چھوڑ کر اہم کاموں کے لیے جگہ بناؤ۔",
       "اپنی ترقی میں وقت لگاؤ۔",
       "مشکل مقصد کو قابلِ عمل مراحل میں تقسیم کرو۔",
-      "ناکامیوں کو سیکھنے کے مواقع سمجھو۔"
+      "ناکامیوں کو سیکھنے کے مواقع سمجھو۔",
+      "اپنی آمدنی کا ایک حصہ باقاعدگی سے بچاؤ۔",
+      "اپنی توانائی ان چیزوں پر لگاؤ جنہیں بدل سکتے ہو۔",
+      "اپنے ارادے ظاہر کرنے سے پہلے غور سے مشاہدہ کرو۔",
+      "ایسے خیالات پروان چڑھاؤ جو تعمیری عمل کو فروغ دیں۔",
+      "اپنے کردار کا اظہار اپنے اعمال سے کرو۔",
+      "تمہیں سونپے گئے رازوں کی حفاظت کرو۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -7816,7 +8030,13 @@ window.SL_WISDOM_DATA = {
       "মনোযোগ নষ্ট করে এমন বিষয় বাদ দিয়ে গুরুত্বপূর্ণ কাজের জন্য জায়গা তৈরি করো।",
       "নিজের উন্নয়নে সময় বিনিয়োগ করো।",
       "কঠিন লক্ষ্যকে বাস্তবায়নযোগ্য ধাপে ভাগ করো।",
-      "ব্যর্থতাকে শেখার সুযোগ হিসেবে দেখো।"
+      "ব্যর্থতাকে শেখার সুযোগ হিসেবে দেখো।",
+      "আয়ের একটি অংশ নিয়মিত সঞ্চয় করো।",
+      "যা পরিবর্তন করতে পারো তাতেই শক্তি ব্যয় করো।",
+      "নিজের উদ্দেশ্য প্রকাশের আগে মনোযোগ দিয়ে পর্যবেক্ষণ করো।",
+      "গঠনমূলক কাজে সহায়ক চিন্তাভাবনা গড়ে তোলো।",
+      "তোমার কাজই তোমার চরিত্রের পরিচয় দিক।",
+      "তোমার কাছে গচ্ছিত গোপন কথা রক্ষা করো।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -8028,7 +8248,13 @@ window.SL_WISDOM_DATA = {
       "ปฏิเสธสิ่งรบกวนเพื่อให้มีพื้นที่สำหรับสิ่งสำคัญ",
       "ลงทุนเวลาในการพัฒนาตนเอง",
       "แบ่งเป้าหมายที่ยากเป็นขั้นตอนที่ทำได้",
-      "มองความล้มเหลวเป็นโอกาสในการเรียนรู้"
+      "มองความล้มเหลวเป็นโอกาสในการเรียนรู้",
+      "ออมรายได้ส่วนหนึ่งอย่างสม่ำเสมอ",
+      "ทุ่มเทพลังให้กับสิ่งที่เปลี่ยนแปลงได้",
+      "สังเกตอย่างรอบคอบก่อนเปิดเผยเจตนาของตน",
+      "ปลูกฝังความคิดที่ส่งเสริมการกระทำอย่างสร้างสรรค์",
+      "ให้การกระทำสะท้อนตัวตนของคุณ",
+      "รักษาความลับที่ผู้อื่นไว้วางใจบอกคุณ"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -8240,7 +8466,13 @@ window.SL_WISDOM_DATA = {
       "Beri ruang kepada perkara penting dengan menolak gangguan.",
       "Laburkan masa untuk pembangunan diri.",
       "Bahagikan matlamat sukar kepada langkah yang boleh dilaksanakan.",
-      "Anggap kegagalan sebagai peluang belajar."
+      "Anggap kegagalan sebagai peluang belajar.",
+      "Simpan sebahagian pendapatanmu secara tetap.",
+      "Tumpukan tenaga pada perkara yang boleh kamu ubah.",
+      "Perhatikan dengan teliti sebelum mendedahkan niatmu.",
+      "Pupuk pemikiran yang menyokong tindakan membina.",
+      "Biarkan tindakanmu mencerminkan peribadimu.",
+      "Simpan rahsia yang diamanahkan kepadamu."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -8452,7 +8684,13 @@ window.SL_WISDOM_DATA = {
       "Bigyan ng puwang ang mahalaga sa pamamagitan ng pagtanggi sa mga sagabal.",
       "Maglaan ng oras sa sariling pag-unlad.",
       "Hatiin ang mahirap na layunin sa mga hakbang na kayang gawin.",
-      "Ituring ang mga kabiguan bilang pagkakataong matuto."
+      "Ituring ang mga kabiguan bilang pagkakataong matuto.",
+      "Regular na magtabi ng bahagi ng iyong kita.",
+      "Ituon ang iyong lakas sa mga bagay na kaya mong baguhin.",
+      "Magmasid nang mabuti bago ihayag ang iyong mga layunin.",
+      "Linangin ang mga kaisipang sumusuporta sa makabuluhang pagkilos.",
+      "Hayaang ipakita ng iyong mga gawa ang iyong pagkatao.",
+      "Ingatan ang mga lihim na ipinagkatiwala sa iyo."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -8664,7 +8902,13 @@ window.SL_WISDOM_DATA = {
       "Gjør plass til det viktige ved å si nei til distraksjoner.",
       "Invester tid i din egen utvikling.",
       "Del et vanskelig mål opp i gjennomførbare trinn.",
-      "Se motgang som muligheter til å lære."
+      "Se motgang som muligheter til å lære.",
+      "Spar jevnlig en del av inntekten din.",
+      "Rett energien mot det du kan forandre.",
+      "Observer nøye før du avslører hensiktene dine.",
+      "Dyrk tanker som fremmer konstruktiv handling.",
+      "La handlingene dine vitne om karakteren din.",
+      "Bevar hemmelighetene du blir betrodd."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -8876,7 +9120,13 @@ window.SL_WISDOM_DATA = {
       "Gør plads til det vigtige ved at sige nej til distraktioner.",
       "Invester tid i din egen udvikling.",
       "Del et svært mål op i overkommelige trin.",
-      "Se modgang som muligheder for at lære."
+      "Se modgang som muligheder for at lære.",
+      "Spar regelmæssigt en del af din indkomst.",
+      "Ret din energi mod det, du kan ændre.",
+      "Observer omhyggeligt, før du afslører dine hensigter.",
+      "Dyrk tanker, der fremmer konstruktiv handling.",
+      "Lad dine handlinger tale for din karakter.",
+      "Bevar de hemmeligheder, du får betroet."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -9088,7 +9338,13 @@ window.SL_WISDOM_DATA = {
       "Tee tilaa tärkeille asioille karsimalla häiriötekijöitä.",
       "Sijoita aikaa itsesi kehittämiseen.",
       "Jaa vaikea tavoite toteutettaviin askeliin.",
-      "Pidä vastoinkäymisiä oppimismahdollisuuksina."
+      "Pidä vastoinkäymisiä oppimismahdollisuuksina.",
+      "Säästä säännöllisesti osa tuloistasi.",
+      "Kohdista energiasi siihen, mitä voit muuttaa.",
+      "Tarkkaile huolellisesti ennen kuin paljastat aikeesi.",
+      "Vaali rakentavaa toimintaa tukevia ajatuksia.",
+      "Anna tekojesi kertoa luonteestasi.",
+      "Pidä sinulle uskotut salaisuudet."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -9300,7 +9556,13 @@ window.SL_WISDOM_DATA = {
       "Направи простор за важно одбацујући оно што ти одвлачи пажњу.",
       "Улажи време у сопствени развој.",
       "Подели тежак циљ на оствариве кораке.",
-      "Посматрај неуспехе као прилике за учење."
+      "Посматрај неуспехе као прилике за учење.",
+      "Редовно одвајај део својих прихода.",
+      "Усмери енергију на оно што можеш променити.",
+      "Пажљиво посматрај пре него што откријеш своје намере.",
+      "Развијај мисли које подстичу конструктивно деловање.",
+      "Нека твоји поступци говоре о твом карактеру.",
+      "Чувај тајне које су ти поверене."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -9512,7 +9774,13 @@ window.SL_WISDOM_DATA = {
       "Make room for what matters by saying no to distractions.",
       "Invest time in developing yourself.",
       "Break a difficult goal into manageable steps.",
-      "Treat setbacks as opportunities to learn."
+      "Treat setbacks as opportunities to learn.",
+      "Save a portion of your income consistently.",
+      "Focus your energy on what you can change.",
+      "Observe carefully before revealing your intentions.",
+      "Cultivate thoughts that support constructive action.",
+      "Let your conduct speak for your character.",
+      "Keep a confidence entrusted to you."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -9724,7 +9992,13 @@ window.SL_WISDOM_DATA = {
       "Звільняй час для важливого, відмовляючись від того, що відволікає.",
       "Вкладай час у власний розвиток.",
       "Розділяй складну мету на здійсненні кроки.",
-      "Сприймай невдачі як можливість навчатися."
+      "Сприймай невдачі як можливість навчатися.",
+      "Регулярно відкладай частину свого доходу.",
+      "Спрямовуй енергію на те, що можеш змінити.",
+      "Уважно спостерігай, перш ніж розкривати свої наміри.",
+      "Розвивай думки, які спонукають до конструктивних дій.",
+      "Нехай твої вчинки свідчать про твій характер.",
+      "Зберігай довірені тобі таємниці."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -9936,7 +10210,13 @@ window.SL_WISDOM_DATA = {
       "Освобождай время для важного, отказываясь от отвлекающих дел.",
       "Вкладывай время в собственное развитие.",
       "Разделяй сложную цель на выполнимые шаги.",
-      "Воспринимай неудачи как возможность учиться."
+      "Воспринимай неудачи как возможность учиться.",
+      "Регулярно откладывай часть своего дохода.",
+      "Направляй свою энергию на то, что можешь изменить.",
+      "Внимательно наблюдай, прежде чем раскрывать свои намерения.",
+      "Развивай мысли, которые побуждают к созидательным действиям.",
+      "Пусть твои поступки говорят о твоём характере.",
+      "Храни доверенные тебе тайны."
     ]
   }
 };
