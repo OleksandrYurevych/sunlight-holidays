@@ -1,0 +1,25 @@
+{
+  "id": "./wisdom.html",
+  "name": "Wisdom — Light of the Sun",
+  "short_name": "Wisdom",
+  "description": "Proverbs, sayings and inspirational images — Light of the Sun",
+  "start_url": "./wisdom.html",
+  "scope": "./wisdom.html",
+  "display": "standalone",
+  "background_color": "#15121e",
+  "theme_color": "#15121e",
+  "icons": [
+    {
+      "src": "./wisdom-icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./wisdom-icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
