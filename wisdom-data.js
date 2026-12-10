@@ -301,6 +301,86 @@ window.SL_WISDOM_DATA = {
       "original": "役に立たぬ事をばせざる事。",
       "kind": "quote",
       "author": "Miyamoto Musashi · The Book of Five Rings · Earth 9"
+    },
+    {
+      "id": 47,
+      "lang": "en",
+      "original": "Accept reality as it is.",
+      "kind": "paraphrase",
+      "source": "Miyamoto Musashi · Dokkōdō 1"
+    },
+    {
+      "id": 48,
+      "lang": "en",
+      "original": "Do not make pleasure your only goal.",
+      "kind": "paraphrase",
+      "source": "Miyamoto Musashi · Dokkōdō 2"
+    },
+    {
+      "id": 49,
+      "lang": "en",
+      "original": "Know yourself and understand your opponent.",
+      "kind": "paraphrase",
+      "source": "Sun Tzu · The Art of War, III"
+    },
+    {
+      "id": 50,
+      "lang": "en",
+      "original": "The finest victory avoids a fight.",
+      "kind": "paraphrase",
+      "source": "Sun Tzu · The Art of War, III"
+    },
+    {
+      "id": 51,
+      "lang": "en",
+      "original": "Preparation comes before action.",
+      "kind": "paraphrase",
+      "source": "Sun Tzu · The Art of War, IV"
+    },
+    {
+      "id": 52,
+      "lang": "en",
+      "original": "Our judgments shape our distress.",
+      "kind": "paraphrase",
+      "source": "Epictetus · Enchiridion 5"
+    },
+    {
+      "id": 53,
+      "lang": "en",
+      "original": "Wish for events to happen as they do.",
+      "kind": "paraphrase",
+      "source": "Epictetus · Enchiridion 8"
+    },
+    {
+      "id": 54,
+      "lang": "en",
+      "original": "The best revenge is not to become like the wrongdoer.",
+      "kind": "paraphrase",
+      "source": "Marcus Aurelius · Meditations 6.6"
+    },
+    {
+      "id": 55,
+      "lang": "en",
+      "original": "Do what is right, even when it is difficult.",
+      "kind": "aphorism"
+    },
+    {
+      "id": 56,
+      "lang": "en",
+      "original": "A drop of water wears away a stone.",
+      "kind": "proverb"
+    },
+    {
+      "id": 57,
+      "lang": "en",
+      "original": "No pain, no gain.",
+      "kind": "proverb"
+    },
+    {
+      "id": 58,
+      "lang": "en",
+      "original": "A word spoken cannot be recalled.",
+      "kind": "proverb"
     }
   ],
   "translations": {
@@ -350,7 +430,19 @@ window.SL_WISDOM_DATA = {
       "Poznawaj różne sztuki.",
       "Ucz się różnych rzemiosł.",
       "Zwracaj uwagę nawet na drobiazgi.",
-      "Nie rób niczego bezużytecznego."
+      "Nie rób niczego bezużytecznego.",
+      "Przyjmuj rzeczywistość taką, jaka jest.",
+      "Nie czyń przyjemności swoim jedynym celem.",
+      "Poznaj siebie i zrozum przeciwnika.",
+      "Najlepsze zwycięstwo nie wymaga walki.",
+      "Przygotowanie poprzedza działanie.",
+      "Nasze osądy kształtują nasze cierpienie.",
+      "Pragnij, by wydarzenia przebiegały tak, jak przebiegają.",
+      "Najlepsza zemsta to nie upodobnić się do krzywdziciela.",
+      "Czyń to, co słuszne, nawet gdy jest to trudne.",
+      "Kropla drąży skałę.",
+      "Bez wysiłku nie ma osiągnięć.",
+      "Wypowiedzianego słowa nie cofniesz."
     ],
     "de": [
       "Ohne Weide und Schneeball gibt es keine Ukraine.",
@@ -398,7 +490,19 @@ window.SL_WISDOM_DATA = {
       "Erkunde verschiedene Künste.",
       "Lerne die Wege verschiedener Berufe kennen.",
       "Achte selbst auf Kleinigkeiten.",
-      "Tu nichts Nutzloses."
+      "Tu nichts Nutzloses.",
+      "Nimm die Wirklichkeit an, wie sie ist.",
+      "Mach das Vergnügen nicht zu deinem einzigen Ziel.",
+      "Erkenne dich selbst und verstehe deinen Gegner.",
+      "Der beste Sieg erfordert keinen Kampf.",
+      "Vor dem Handeln kommt die Vorbereitung.",
+      "Unsere Urteile prägen unser Leiden.",
+      "Wünsche dir, dass die Dinge so geschehen, wie sie geschehen.",
+      "Die beste Rache ist, dem Täter nicht ähnlich zu werden.",
+      "Tu das Richtige, auch wenn es schwierig ist.",
+      "Steter Tropfen höhlt den Stein.",
+      "Ohne Mühe kein Erfolg.",
+      "Ein gesprochenes Wort lässt sich nicht zurückholen."
     ],
     "ar": [
       "لا أوكرانيا بلا صفصاف ولا شجيرات الويبرنوم.",
@@ -446,7 +550,19 @@ window.SL_WISDOM_DATA = {
       "تعرّف على الفنون المختلفة.",
       "تعلّم طرق المهن المختلفة.",
       "انتبه حتى إلى الأمور الصغيرة.",
-      "لا تفعل شيئًا عديم الفائدة."
+      "لا تفعل شيئًا عديم الفائدة.",
+      "تقبّل الواقع كما هو.",
+      "لا تجعل المتعة هدفك الوحيد.",
+      "اعرف نفسك وافهم خصمك.",
+      "أفضل انتصار لا يحتاج إلى قتال.",
+      "الاستعداد يسبق العمل.",
+      "أحكامنا تشكّل معاناتنا.",
+      "تمنّ أن تجري الأحداث كما تجري.",
+      "أفضل انتقام ألا تصبح مثل من أساء إليك.",
+      "افعل الصواب حتى إن كان صعبًا.",
+      "قطرة الماء تنحت الصخر.",
+      "لا إنجاز بلا جهد.",
+      "الكلمة المنطوقة لا يمكن استرجاعها."
     ],
     "fr": [
       "Sans saule ni viorne, il n’y a pas d’Ukraine.",
@@ -494,7 +610,19 @@ window.SL_WISDOM_DATA = {
       "Explore les différents arts.",
       "Apprends les voies des divers métiers.",
       "Prête attention même aux petites choses.",
-      "Ne fais rien d’inutile."
+      "Ne fais rien d’inutile.",
+      "Accepte la réalité telle qu’elle est.",
+      "Ne fais pas du plaisir ton seul objectif.",
+      "Connais-toi et comprends ton adversaire.",
+      "La plus belle victoire ne nécessite pas de combat.",
+      "La préparation précède l’action.",
+      "Nos jugements façonnent notre souffrance.",
+      "Souhaite que les événements se produisent tels qu’ils se produisent.",
+      "La meilleure vengeance est de ne pas ressembler à celui qui t’a fait du tort.",
+      "Fais ce qui est juste, même quand c’est difficile.",
+      "La goutte d’eau creuse la pierre.",
+      "Sans effort, pas de réussite.",
+      "Une parole prononcée ne se reprend pas."
     ],
     "es": [
       "Sin sauce ni viburno no hay Ucrania.",
@@ -542,7 +670,19 @@ window.SL_WISDOM_DATA = {
       "Explora las diversas artes.",
       "Aprende los caminos de distintos oficios.",
       "Presta atención incluso a las pequeñas cosas.",
-      "No hagas nada inútil."
+      "No hagas nada inútil.",
+      "Acepta la realidad tal como es.",
+      "No hagas del placer tu único objetivo.",
+      "Conócete y comprende a tu adversario.",
+      "La mejor victoria no requiere lucha.",
+      "La preparación precede a la acción.",
+      "Nuestros juicios dan forma a nuestro sufrimiento.",
+      "Desea que los acontecimientos ocurran tal como ocurren.",
+      "La mejor venganza es no parecerte a quien te hizo daño.",
+      "Haz lo correcto, aunque sea difícil.",
+      "La gota de agua horada la piedra.",
+      "Sin esfuerzo no hay logros.",
+      "La palabra pronunciada no se puede recuperar."
     ],
     "it": [
       "Senza salice e viburno non c’è Ucraina.",
@@ -590,7 +730,19 @@ window.SL_WISDOM_DATA = {
       "Esplora le diverse arti.",
       "Impara le vie dei diversi mestieri.",
       "Presta attenzione anche alle piccole cose.",
-      "Non fare nulla di inutile."
+      "Non fare nulla di inutile.",
+      "Accetta la realtà così com’è.",
+      "Non fare del piacere il tuo unico obiettivo.",
+      "Conosci te stesso e comprendi il tuo avversario.",
+      "La vittoria migliore non richiede combattimento.",
+      "La preparazione precede l’azione.",
+      "I nostri giudizi plasmano la nostra sofferenza.",
+      "Desidera che gli eventi accadano così come accadono.",
+      "La migliore vendetta è non diventare come chi ti ha fatto del male.",
+      "Fa’ ciò che è giusto, anche quando è difficile.",
+      "La goccia scava la pietra.",
+      "Senza fatica non ci sono risultati.",
+      "Una parola pronunciata non si può ritirare."
     ],
     "pt": [
       "Sem salgueiro e viburno não há Ucrânia.",
@@ -638,7 +790,19 @@ window.SL_WISDOM_DATA = {
       "Explora as diversas artes.",
       "Aprende os caminhos dos diferentes ofícios.",
       "Presta atenção até às pequenas coisas.",
-      "Não faças nada inútil."
+      "Não faças nada inútil.",
+      "Aceita a realidade tal como é.",
+      "Não faças do prazer o teu único objetivo.",
+      "Conhece-te e compreende o teu adversário.",
+      "A melhor vitória não exige luta.",
+      "A preparação precede a ação.",
+      "Os nossos juízos moldam o nosso sofrimento.",
+      "Deseja que os acontecimentos ocorram como ocorrem.",
+      "A melhor vingança é não te tornares igual a quem te fez mal.",
+      "Faz o que é certo, mesmo quando é difícil.",
+      "Água mole em pedra dura tanto bate até que fura.",
+      "Sem esforço não há conquistas.",
+      "Uma palavra dita não pode ser recuperada."
     ],
     "ro": [
       "Fără salcie și călin nu există Ucraina.",
@@ -686,7 +850,19 @@ window.SL_WISDOM_DATA = {
       "Explorează diferite arte.",
       "Învață căile diferitelor meserii.",
       "Fii atent chiar și la lucrurile mărunte.",
-      "Nu face nimic inutil."
+      "Nu face nimic inutil.",
+      "Acceptă realitatea așa cum este.",
+      "Nu face din plăcere singurul tău scop.",
+      "Cunoaște-te și înțelege-ți adversarul.",
+      "Cea mai bună victorie nu cere luptă.",
+      "Pregătirea precedă acțiunea.",
+      "Judecățile noastre ne modelează suferința.",
+      "Dorește ca evenimentele să se petreacă așa cum se petrec.",
+      "Cea mai bună răzbunare este să nu devii asemenea celui care ți-a făcut rău.",
+      "Fă ceea ce este drept, chiar când este greu.",
+      "Picătura de apă găurește piatra.",
+      "Fără efort nu există realizări.",
+      "Cuvântul rostit nu mai poate fi luat înapoi."
     ],
     "hy": [
       "Առանց ուռենու և բռնչենու Ուկրաինա չկա։",
@@ -734,7 +910,19 @@ window.SL_WISDOM_DATA = {
       "Ուսումնասիրիր տարբեր արվեստներ։",
       "Սովորիր տարբեր արհեստների ուղիները։",
       "Ուշադրություն դարձրու նույնիսկ մանրուքներին։",
-      "Անօգուտ ոչինչ մի՛ արա։"
+      "Անօգուտ ոչինչ մի՛ արա։",
+      "Ընդունիր իրականությունն այնպիսին, ինչպիսին կա։",
+      "Հաճույքը մի՛ դարձրու քո միակ նպատակը։",
+      "Ճանաչիր քեզ և հասկացիր հակառակորդիդ։",
+      "Լավագույն հաղթանակը պայքար չի պահանջում։",
+      "Նախապատրաստությունը նախորդում է գործողությանը։",
+      "Մեր դատողություններն են ձևավորում մեր տառապանքը։",
+      "Ցանկացիր, որ իրադարձություններն ընթանան այնպես, ինչպես ընթանում են։",
+      "Լավագույն վրեժն այն է, որ չնմանվես քեզ վիրավորողին։",
+      "Արա այն, ինչ ճիշտ է, նույնիսկ երբ դժվար է։",
+      "Ջրի կաթիլը մաշում է քարը։",
+      "Առանց ջանքի ձեռքբերում չկա։",
+      "Ասված խոսքը հետ չես բերի։"
     ],
     "ka": [
       "ტირიფისა და ძახველის გარეშე უკრაინა არ არსებობს.",
@@ -782,7 +970,19 @@ window.SL_WISDOM_DATA = {
       "შეისწავლე სხვადასხვა ხელოვნება.",
       "გაეცანი სხვადასხვა ხელობის გზებს.",
       "ყურადღება მიაქციე წვრილმანებსაც კი.",
-      "ნუ გააკეთებ არაფერს უსარგებლოს."
+      "ნუ გააკეთებ არაფერს უსარგებლოს.",
+      "მიიღე რეალობა ისეთი, როგორიც არის.",
+      "სიამოვნება ერთადერთ მიზნად ნუ გაიხდი.",
+      "შეიცანი საკუთარი თავი და გაუგე მოწინააღმდეგეს.",
+      "საუკეთესო გამარჯვებას ბრძოლა არ სჭირდება.",
+      "მომზადება მოქმედებას წინ უსწრებს.",
+      "ჩვენი მსჯელობა აყალიბებს ჩვენს ტანჯვას.",
+      "ისურვე, რომ მოვლენები ისე განვითარდეს, როგორც ვითარდება.",
+      "საუკეთესო შურისძიება ისაა, რომ მჩაგვრელს არ დაემსგავსო.",
+      "გააკეთე ის, რაც სწორია, მაშინაც კი, როცა რთულია.",
+      "წყლის წვეთი ქვას ხვრეტს.",
+      "ძალისხმევის გარეშე მიღწევა არ არსებობს.",
+      "ნათქვამ სიტყვას უკან ვერ დააბრუნებ."
     ],
     "tr": [
       "Söğüt ve kartopu olmadan Ukrayna olmaz.",
@@ -830,7 +1030,19 @@ window.SL_WISDOM_DATA = {
       "Çeşitli sanatları keşfet.",
       "Farklı mesleklerin yollarını öğren.",
       "Küçük şeylere bile dikkat et.",
-      "Yararsız hiçbir şey yapma."
+      "Yararsız hiçbir şey yapma.",
+      "Gerçeği olduğu gibi kabul et.",
+      "Zevki tek amacın yapma.",
+      "Kendini tanı ve rakibini anla.",
+      "En iyi zafer mücadele gerektirmez.",
+      "Hazırlık eylemden önce gelir.",
+      "Yargılarımız acımızı şekillendirir.",
+      "Olayların olduğu gibi gerçekleşmesini dile.",
+      "En iyi intikam, sana kötülük edene benzememektir.",
+      "Zor olsa bile doğru olanı yap.",
+      "Damlaya damlaya taş delinir.",
+      "Emek olmadan başarı olmaz.",
+      "Söylenen söz geri alınamaz."
     ],
     "el": [
       "Χωρίς ιτιά και βιβούρνο δεν υπάρχει Ουκρανία.",
@@ -878,7 +1090,19 @@ window.SL_WISDOM_DATA = {
       "Εξερεύνησε τις διάφορες τέχνες.",
       "Μάθε τους δρόμους των διαφορετικών επαγγελμάτων.",
       "Δώσε προσοχή ακόμη και στα μικρά πράγματα.",
-      "Μην κάνεις τίποτα άχρηστο."
+      "Μην κάνεις τίποτα άχρηστο.",
+      "Αποδέξου την πραγματικότητα όπως είναι.",
+      "Μην κάνεις την απόλαυση μοναδικό σου στόχο.",
+      "Γνώρισε τον εαυτό σου και κατάλαβε τον αντίπαλό σου.",
+      "Η καλύτερη νίκη δεν απαιτεί μάχη.",
+      "Η προετοιμασία προηγείται της δράσης.",
+      "Οι κρίσεις μας διαμορφώνουν τη δυσφορία μας.",
+      "Ευχήσου τα γεγονότα να συμβαίνουν όπως συμβαίνουν.",
+      "Η καλύτερη εκδίκηση είναι να μη γίνεις σαν αυτόν που σε αδίκησε.",
+      "Κάνε το σωστό, ακόμη κι όταν είναι δύσκολο.",
+      "Η σταγόνα του νερού φθείρει την πέτρα.",
+      "Χωρίς προσπάθεια δεν υπάρχουν επιτεύγματα.",
+      "Ο λόγος που ειπώθηκε δεν παίρνεται πίσω."
     ],
     "nl": [
       "Zonder wilg en Gelderse roos is er geen Oekraïne.",
@@ -926,7 +1150,19 @@ window.SL_WISDOM_DATA = {
       "Verken verschillende kunsten.",
       "Leer de wegen van verschillende beroepen kennen.",
       "Let zelfs op kleine dingen.",
-      "Doe niets nutteloos."
+      "Doe niets nutteloos.",
+      "Aanvaard de werkelijkheid zoals ze is.",
+      "Maak plezier niet je enige doel.",
+      "Ken jezelf en begrijp je tegenstander.",
+      "De beste overwinning vereist geen strijd.",
+      "Voorbereiding gaat vooraf aan actie.",
+      "Onze oordelen vormen ons lijden.",
+      "Wens dat gebeurtenissen verlopen zoals ze verlopen.",
+      "De beste wraak is niet te worden als degene die je kwaad deed.",
+      "Doe wat juist is, ook als het moeilijk is.",
+      "Een druppel water holt de steen uit.",
+      "Zonder inspanning geen resultaat.",
+      "Een gesproken woord kun je niet terugnemen."
     ],
     "cs": [
       "Bez vrby a kaliny není Ukrajiny.",
@@ -974,7 +1210,19 @@ window.SL_WISDOM_DATA = {
       "Poznávej různá umění.",
       "Uč se cestám různých řemesel.",
       "Všímej si i maličkostí.",
-      "Nedělej nic zbytečného."
+      "Nedělej nic zbytečného.",
+      "Přijímej skutečnost takovou, jaká je.",
+      "Nedělej z potěšení svůj jediný cíl.",
+      "Poznej sebe a pochop svého protivníka.",
+      "Nejlepší vítězství nevyžaduje boj.",
+      "Příprava předchází jednání.",
+      "Naše úsudky utvářejí naše trápení.",
+      "Přej si, aby se věci děly tak, jak se dějí.",
+      "Nejlepší pomsta je nepodobat se tomu, kdo ti ublížil.",
+      "Dělej, co je správné, i když je to těžké.",
+      "Kapka vody hloubí kámen.",
+      "Bez úsilí není úspěchu.",
+      "Vyřčené slovo nelze vzít zpět."
     ],
     "sk": [
       "Bez vŕby a kaliny niet Ukrajiny.",
@@ -1022,7 +1270,19 @@ window.SL_WISDOM_DATA = {
       "Poznávaj rôzne umenia.",
       "Uč sa cestám rôznych remesiel.",
       "Všímaj si aj maličkosti.",
-      "Nerob nič zbytočné."
+      "Nerob nič zbytočné.",
+      "Prijímaj skutočnosť takú, aká je.",
+      "Nerob z potešenia svoj jediný cieľ.",
+      "Spoznaj seba a pochop svojho protivníka.",
+      "Najlepšie víťazstvo si nevyžaduje boj.",
+      "Príprava predchádza konaniu.",
+      "Naše úsudky formujú naše trápenie.",
+      "Želaj si, aby sa udalosti diali tak, ako sa dejú.",
+      "Najlepšia pomsta je nepodobať sa tomu, kto ti ublížil.",
+      "Rob, čo je správne, aj keď je to ťažké.",
+      "Kvapka vody vyhlbuje kameň.",
+      "Bez úsilia niet úspechu.",
+      "Vyslovené slovo nemožno vziať späť."
     ],
     "hu": [
       "Fűz és bangita nélkül nincs Ukrajna.",
@@ -1070,7 +1330,19 @@ window.SL_WISDOM_DATA = {
       "Ismerj meg különféle művészeteket.",
       "Tanuld meg a különböző mesterségek útjait.",
       "Ügyelj még az apró dolgokra is.",
-      "Ne tégy semmi haszontalant."
+      "Ne tégy semmi haszontalant.",
+      "Fogadd el a valóságot olyannak, amilyen.",
+      "Ne tedd az élvezetet egyetlen céloddá.",
+      "Ismerd meg önmagad és értsd meg ellenfeledet.",
+      "A legjobb győzelemhez nem kell harc.",
+      "A felkészülés megelőzi a cselekvést.",
+      "Ítéleteink alakítják szenvedésünket.",
+      "Kívánd, hogy az események úgy történjenek, ahogyan történnek.",
+      "A legjobb bosszú, ha nem válsz olyanná, mint aki ártott neked.",
+      "Tedd azt, ami helyes, még ha nehéz is.",
+      "A vízcsepp kivájja a követ.",
+      "Erőfeszítés nélkül nincs eredmény.",
+      "A kimondott szót nem lehet visszavonni."
     ],
     "sv": [
       "Utan pil och olvon finns inget Ukraina.",
@@ -1118,7 +1390,19 @@ window.SL_WISDOM_DATA = {
       "Utforska olika konstarter.",
       "Lär känna olika yrkens vägar.",
       "Var uppmärksam även på småsaker.",
-      "Gör ingenting onyttigt."
+      "Gör ingenting onyttigt.",
+      "Acceptera verkligheten som den är.",
+      "Gör inte nöjet till ditt enda mål.",
+      "Känn dig själv och förstå din motståndare.",
+      "Den bästa segern kräver ingen strid.",
+      "Förberedelse föregår handling.",
+      "Våra omdömen formar vårt lidande.",
+      "Önska att händelserna sker så som de sker.",
+      "Den bästa hämnden är att inte bli som den som gjort dig illa.",
+      "Gör det rätta, även när det är svårt.",
+      "Droppen urholkar stenen.",
+      "Utan ansträngning inga framgångar.",
+      "Ett yttrat ord kan inte tas tillbaka."
     ],
     "bg": [
       "Без върба и калина няма Украйна.",
@@ -1166,7 +1450,19 @@ window.SL_WISDOM_DATA = {
       "Опознавай различни изкуства.",
       "Изучавай пътищата на различните занаяти.",
       "Обръщай внимание дори на дреболиите.",
-      "Не прави нищо безполезно."
+      "Не прави нищо безполезно.",
+      "Приемай действителността такава, каквато е.",
+      "Не превръщай удоволствието в единствена цел.",
+      "Познай себе си и разбери противника си.",
+      "Най-добрата победа не изисква борба.",
+      "Подготовката предхожда действието.",
+      "Нашите преценки оформят страданието ни.",
+      "Желай събитията да се случват така, както се случват.",
+      "Най-доброто отмъщение е да не заприличаш на онзи, който те е наранил.",
+      "Прави правилното, дори когато е трудно.",
+      "Капката вода дълбае камъка.",
+      "Без усилие няма постижения.",
+      "Казана дума назад не се връща."
     ],
     "az": [
       "Söyüd və kalina olmadan Ukrayna olmaz.",
@@ -1214,7 +1510,19 @@ window.SL_WISDOM_DATA = {
       "Müxtəlif sənətləri öyrən.",
       "Fərqli peşələrin yollarını öyrən.",
       "Kiçik şeylərə belə diqqət yetir.",
-      "Faydasız heç nə etmə."
+      "Faydasız heç nə etmə.",
+      "Gerçəkliyi olduğu kimi qəbul et.",
+      "Zövqü yeganə məqsədinə çevirmə.",
+      "Özünü tanı və rəqibini anla.",
+      "Ən yaxşı qələbə mübarizə tələb etmir.",
+      "Hazırlıq hərəkətdən əvvəl gəlir.",
+      "Mühakimələrimiz əzabımızı formalaşdırır.",
+      "Hadisələrin baş verdiyi kimi baş verməsini arzula.",
+      "Ən yaxşı qisas sənə pislik edənə bənzəməməkdir.",
+      "Çətin olsa belə, doğru olanı et.",
+      "Su damcısı daşı deşər.",
+      "Zəhmətsiz nailiyyət olmaz.",
+      "Deyilən söz geri qayıtmaz."
     ],
     "zh-Hans": [
       "没有柳树和荚蒾，就没有乌克兰。",
@@ -1262,7 +1570,19 @@ window.SL_WISDOM_DATA = {
       "涉猎各种技艺。",
       "了解不同职业的门道。",
       "即使是小事也要留心。",
-      "不做无益之事。"
+      "不做无益之事。",
+      "接受现实本来的样子。",
+      "不要把享乐当作唯一目标。",
+      "认识自己，了解对手。",
+      "最好的胜利不需要争斗。",
+      "先准备，再行动。",
+      "我们的判断塑造了我们的痛苦。",
+      "愿事情如其实际发生的那样发生。",
+      "最好的报复是不成为伤害你的人那样。",
+      "即使困难，也要做正确的事。",
+      "滴水穿石。",
+      "不付出就没有收获。",
+      "一言既出，驷马难追。"
     ],
     "ja": [
       "柳とガマズミがなければウクライナはない。",
@@ -1310,7 +1630,19 @@ window.SL_WISDOM_DATA = {
       "諸藝にさはる所。",
       "諸職の道を知る事。",
       "わづかなる事にも氣を付くる事。",
-      "役に立たぬ事をばせざる事。"
+      "役に立たぬ事をばせざる事。",
+      "現実をありのまま受け入れよ。",
+      "快楽を唯一の目的にするな。",
+      "己を知り、相手を理解せよ。",
+      "最善の勝利は戦いを必要としない。",
+      "行動に先立って準備せよ。",
+      "私たちの判断が苦しみを形づくる。",
+      "物事が起こるとおりに起こることを望め。",
+      "最良の復讐は、自分を傷つけた者と同じにならないことだ。",
+      "難しくても正しいことをせよ。",
+      "雨垂れ石を穿つ。",
+      "努力なくして成果なし。",
+      "一度口にした言葉は取り消せない。"
     ],
     "ko": [
       "버드나무와 가막살나무 없이는 우크라이나도 없다.",
@@ -1358,7 +1690,19 @@ window.SL_WISDOM_DATA = {
       "다양한 예술을 탐구하라.",
       "여러 직업의 길을 배워라.",
       "작은 일에도 주의를 기울여라.",
-      "쓸모없는 일은 하지 마라."
+      "쓸모없는 일은 하지 마라.",
+      "현실을 있는 그대로 받아들여라.",
+      "즐거움을 유일한 목표로 삼지 마라.",
+      "자신을 알고 상대를 이해하라.",
+      "최선의 승리는 싸움을 필요로 하지 않는다.",
+      "준비는 행동에 앞선다.",
+      "우리의 판단이 고통을 빚어낸다.",
+      "일이 일어나는 그대로 일어나기를 바라라.",
+      "최고의 복수는 자신에게 해를 끼친 사람을 닮지 않는 것이다.",
+      "어렵더라도 옳은 일을 하라.",
+      "물방울이 돌을 뚫는다.",
+      "노력 없이는 성취도 없다.",
+      "한번 내뱉은 말은 돌이킬 수 없다."
     ],
     "he": [
       "בלי ערבה ומורן אין אוקראינה.",
@@ -1406,7 +1750,19 @@ window.SL_WISDOM_DATA = {
       "חקור אמנויות שונות.",
       "למד את דרכיהם של מקצועות שונים.",
       "שים לב אפילו לדברים קטנים.",
-      "אל תעשה דבר חסר תועלת."
+      "אל תעשה דבר חסר תועלת.",
+      "קבל את המציאות כפי שהיא.",
+      "אל תהפוך את ההנאה למטרתך היחידה.",
+      "הכר את עצמך והבן את יריבך.",
+      "הניצחון הטוב ביותר אינו מצריך מאבק.",
+      "הכנה קודמת לפעולה.",
+      "שיפוטינו מעצבים את סבלנו.",
+      "ייחל לכך שהאירועים יתרחשו כפי שהם מתרחשים.",
+      "הנקמה הטובה ביותר היא לא להידמות למי שפגע בך.",
+      "עשה את הדבר הנכון גם כשהוא קשה.",
+      "טיפת מים שוחקת את האבן.",
+      "בלי מאמץ אין הישגים.",
+      "מילה שנאמרה אי אפשר להשיב."
     ],
     "hi": [
       "विलो और वाइबर्नम के बिना यूक्रेन नहीं है।",
@@ -1454,7 +1810,19 @@ window.SL_WISDOM_DATA = {
       "विभिन्न कलाओं को जानो।",
       "विभिन्न व्यवसायों के तरीके सीखो।",
       "छोटी बातों पर भी ध्यान दो।",
-      "कोई व्यर्थ काम मत करो।"
+      "कोई व्यर्थ काम मत करो।",
+      "वास्तविकता को जैसी है वैसी स्वीकार करो।",
+      "आनंद को अपना एकमात्र लक्ष्य मत बनाओ।",
+      "स्वयं को जानो और विरोधी को समझो।",
+      "सर्वश्रेष्ठ विजय के लिए संघर्ष की जरूरत नहीं होती।",
+      "कार्य से पहले तैयारी आती है।",
+      "हमारे निर्णय हमारे दुख को आकार देते हैं।",
+      "इच्छा करो कि घटनाएँ वैसे ही घटें जैसे घटती हैं।",
+      "सबसे अच्छा प्रतिशोध है कि तुम उस व्यक्ति जैसे न बनो जिसने तुम्हें चोट पहुँचाई।",
+      "जो सही है वह करो, भले ही कठिन हो।",
+      "पानी की बूँद पत्थर को घिस देती है।",
+      "प्रयास के बिना उपलब्धि नहीं होती।",
+      "कहा हुआ शब्द वापस नहीं लिया जा सकता।"
     ],
     "id": [
       "Tanpa pohon dedalu dan viburnum, tidak ada Ukraina.",
@@ -1502,7 +1870,19 @@ window.SL_WISDOM_DATA = {
       "Jelajahi berbagai seni.",
       "Pelajari jalan berbagai profesi.",
       "Perhatikan bahkan hal-hal kecil.",
-      "Jangan lakukan sesuatu yang sia-sia."
+      "Jangan lakukan sesuatu yang sia-sia.",
+      "Terimalah kenyataan sebagaimana adanya.",
+      "Jangan jadikan kesenangan satu-satunya tujuanmu.",
+      "Kenali dirimu dan pahami lawanmu.",
+      "Kemenangan terbaik tidak memerlukan pertarungan.",
+      "Persiapan mendahului tindakan.",
+      "Penilaian kita membentuk penderitaan kita.",
+      "Harapkan peristiwa terjadi sebagaimana terjadinya.",
+      "Balas dendam terbaik adalah tidak menjadi seperti orang yang menyakitimu.",
+      "Lakukan yang benar meski sulit.",
+      "Tetesan air mengikis batu.",
+      "Tanpa usaha tidak ada pencapaian.",
+      "Kata yang sudah terucap tidak dapat ditarik kembali."
     ],
     "vi": [
       "Không có cây liễu và cây kim ngân viburnum thì không có Ukraine.",
@@ -1550,7 +1930,19 @@ window.SL_WISDOM_DATA = {
       "Hãy tìm hiểu nhiều môn nghệ thuật.",
       "Học hỏi cách làm của các nghề khác nhau.",
       "Chú ý cả những điều nhỏ nhặt.",
-      "Đừng làm việc vô ích."
+      "Đừng làm việc vô ích.",
+      "Hãy chấp nhận thực tại như nó vốn có.",
+      "Đừng coi hưởng thụ là mục tiêu duy nhất.",
+      "Hiểu mình và hiểu đối thủ.",
+      "Chiến thắng tốt nhất không cần giao tranh.",
+      "Chuẩn bị đi trước hành động.",
+      "Những phán xét của ta định hình nỗi khổ của ta.",
+      "Hãy mong sự việc diễn ra đúng như chúng diễn ra.",
+      "Cách trả thù tốt nhất là không trở nên giống người đã làm hại mình.",
+      "Hãy làm điều đúng đắn, dù khó khăn.",
+      "Nước chảy đá mòn.",
+      "Không nỗ lực thì không có thành quả.",
+      "Lời đã nói không thể lấy lại."
     ],
     "sw": [
       "Bila mierebi na viburnum hakuna Ukraini.",
@@ -1598,7 +1990,19 @@ window.SL_WISDOM_DATA = {
       "Chunguza sanaa mbalimbali.",
       "Jifunze njia za taaluma mbalimbali.",
       "Zingatia hata mambo madogo.",
-      "Usifanye jambo lisilo na faida."
+      "Usifanye jambo lisilo na faida.",
+      "Kubali hali halisi jinsi ilivyo.",
+      "Usifanye raha kuwa lengo lako pekee.",
+      "Jitambue na mwelewe mpinzani wako.",
+      "Ushindi bora hauhitaji mapambano.",
+      "Maandalizi hutangulia hatua.",
+      "Hukumu zetu huunda mateso yetu.",
+      "Tamani matukio yatokee jinsi yanavyotokea.",
+      "Kisasi bora ni kutofanana na aliyekukosea.",
+      "Fanya lililo sahihi hata likiwa gumu.",
+      "Tone la maji huchonga jiwe.",
+      "Bila juhudi hakuna mafanikio.",
+      "Neno lililosemwa halirudishwi."
     ],
     "fa": [
       "بدون بید و درختچهٔ ویبرنوم، اوکراینی وجود ندارد.",
@@ -1646,7 +2050,19 @@ window.SL_WISDOM_DATA = {
       "هنرهای گوناگون را بشناس.",
       "راه پیشه‌های گوناگون را بیاموز.",
       "حتی به امور کوچک توجه کن.",
-      "هیچ کار بیهوده‌ای انجام نده."
+      "هیچ کار بیهوده‌ای انجام نده.",
+      "واقعیت را همان‌گونه که هست بپذیر.",
+      "لذت را تنها هدف خود قرار نده.",
+      "خودت را بشناس و حریفت را درک کن.",
+      "بهترین پیروزی به نبرد نیاز ندارد.",
+      "آمادگی پیش از عمل می‌آید.",
+      "داوری‌های ما رنج ما را شکل می‌دهند.",
+      "بخواه رویدادها همان‌گونه رخ دهند که رخ می‌دهند.",
+      "بهترین انتقام این است که مانند کسی که به تو بدی کرده نشوی.",
+      "کار درست را انجام بده، حتی اگر دشوار باشد.",
+      "قطرهٔ آب سنگ را می‌فرساید.",
+      "بدون تلاش دستاوردی نیست.",
+      "سخن گفته‌شده را نمی‌توان پس گرفت."
     ],
     "ur": [
       "بید اور وبرنم کے بغیر یوکرین نہیں ہے۔",
@@ -1694,7 +2110,19 @@ window.SL_WISDOM_DATA = {
       "مختلف فنون کو جانو۔",
       "مختلف پیشوں کے طریقے سیکھو۔",
       "چھوٹی باتوں پر بھی توجہ دو۔",
-      "کوئی بے فائدہ کام نہ کرو۔"
+      "کوئی بے فائدہ کام نہ کرو۔",
+      "حقیقت کو ویسا ہی قبول کرو جیسی وہ ہے۔",
+      "لذت کو اپنا واحد مقصد نہ بناؤ۔",
+      "خود کو پہچانو اور حریف کو سمجھو۔",
+      "بہترین فتح لڑائی کی محتاج نہیں۔",
+      "تیاری عمل سے پہلے ہوتی ہے۔",
+      "ہمارے فیصلے ہمارے دکھ کو شکل دیتے ہیں۔",
+      "خواہش کرو کہ واقعات ویسے ہی پیش آئیں جیسے پیش آتے ہیں۔",
+      "بہترین بدلہ یہ ہے کہ تم اس جیسے نہ بنو جس نے تمہیں نقصان پہنچایا۔",
+      "درست کام کرو، چاہے وہ مشکل ہو۔",
+      "پانی کا قطرہ پتھر کو گھسا دیتا ہے۔",
+      "محنت کے بغیر کامیابی نہیں۔",
+      "کہا ہوا لفظ واپس نہیں لیا جا سکتا۔"
     ],
     "bn": [
       "উইলো ও ভাইবার্নাম ছাড়া ইউক্রেন নেই।",
@@ -1742,7 +2170,19 @@ window.SL_WISDOM_DATA = {
       "বিভিন্ন শিল্পকলার সঙ্গে পরিচিত হও।",
       "বিভিন্ন পেশার পথ শেখো।",
       "ছোট বিষয়েও মনোযোগ দাও।",
-      "কোনো নিরর্থক কাজ করো না।"
+      "কোনো নিরর্থক কাজ করো না।",
+      "বাস্তবতাকে যেমন আছে তেমনই গ্রহণ করো।",
+      "আনন্দকে তোমার একমাত্র লক্ষ্য বানিয়ো না।",
+      "নিজেকে জানো এবং প্রতিপক্ষকে বোঝো।",
+      "সেরা জয়ের জন্য লড়াইয়ের প্রয়োজন হয় না।",
+      "কাজের আগে প্রস্তুতি আসে।",
+      "আমাদের বিচারবোধ আমাদের দুঃখকে রূপ দেয়।",
+      "ঘটনা যেমন ঘটছে তেমনই ঘটুক, এই কামনা করো।",
+      "সেরা প্রতিশোধ হলো যে তোমার ক্ষতি করেছে তার মতো না হওয়া।",
+      "কঠিন হলেও সঠিক কাজটি করো।",
+      "জলের ফোঁটা পাথর ক্ষয় করে।",
+      "প্রচেষ্টা ছাড়া অর্জন নেই।",
+      "একবার বলা কথা ফিরিয়ে নেওয়া যায় না।"
     ],
     "th": [
       "หากไม่มีต้นหลิวและไวเบอร์นัม ก็ไม่มียูเครน",
@@ -1790,7 +2230,19 @@ window.SL_WISDOM_DATA = {
       "ศึกษาศิลปะแขนงต่าง ๆ",
       "เรียนรู้วิถีของอาชีพต่าง ๆ",
       "ใส่ใจแม้แต่เรื่องเล็กน้อย",
-      "อย่าทำสิ่งที่ไร้ประโยชน์"
+      "อย่าทำสิ่งที่ไร้ประโยชน์",
+      "ยอมรับความจริงตามที่เป็นอยู่",
+      "อย่าให้ความสุขสำราญเป็นเป้าหมายเพียงอย่างเดียว",
+      "รู้จักตนเองและเข้าใจคู่ต่อสู้",
+      "ชัยชนะที่ดีที่สุดไม่จำเป็นต้องต่อสู้",
+      "การเตรียมพร้อมมาก่อนการลงมือทำ",
+      "การตัดสินของเราหล่อหลอมความทุกข์ของเรา",
+      "จงปรารถนาให้เหตุการณ์เป็นไปตามที่มันเป็น",
+      "การแก้แค้นที่ดีที่สุดคือไม่กลายเป็นเหมือนคนที่ทำร้ายเรา",
+      "ทำสิ่งที่ถูกต้องแม้จะยาก",
+      "หยดน้ำกัดกร่อนหินได้",
+      "ไม่มีความสำเร็จหากไม่พยายาม",
+      "คำพูดที่เอ่ยไปแล้วไม่อาจเรียกคืน"
     ],
     "ms": [
       "Tanpa pohon dedalu dan viburnum, tiadalah Ukraine.",
@@ -1838,7 +2290,19 @@ window.SL_WISDOM_DATA = {
       "Terokai pelbagai seni.",
       "Pelajari jalan pelbagai pekerjaan.",
       "Beri perhatian walaupun pada perkara kecil.",
-      "Jangan lakukan sesuatu yang sia-sia."
+      "Jangan lakukan sesuatu yang sia-sia.",
+      "Terimalah kenyataan sebagaimana adanya.",
+      "Jangan jadikan keseronokan satu-satunya matlamatmu.",
+      "Kenali dirimu dan fahami lawanmu.",
+      "Kemenangan terbaik tidak memerlukan pertarungan.",
+      "Persediaan mendahului tindakan.",
+      "Penilaian kita membentuk penderitaan kita.",
+      "Harapkan peristiwa berlaku sebagaimana ia berlaku.",
+      "Balas dendam terbaik ialah tidak menjadi seperti orang yang menyakitimu.",
+      "Lakukan perkara yang betul walaupun sukar.",
+      "Titisan air menghakis batu.",
+      "Tanpa usaha tiada pencapaian.",
+      "Kata yang sudah diucapkan tidak dapat ditarik balik."
     ],
     "fil": [
       "Kung walang wilow at viburnum, walang Ukraine.",
@@ -1886,7 +2350,19 @@ window.SL_WISDOM_DATA = {
       "Tuklasin ang iba't ibang sining.",
       "Pag-aralan ang mga paraan ng iba't ibang hanapbuhay.",
       "Bigyang-pansin kahit ang maliliit na bagay.",
-      "Huwag gumawa ng anumang walang kabuluhan."
+      "Huwag gumawa ng anumang walang kabuluhan.",
+      "Tanggapin ang realidad kung ano ito.",
+      "Huwag gawing tanging layunin ang kasiyahan.",
+      "Kilalanin ang sarili at unawain ang kalaban.",
+      "Ang pinakamagandang tagumpay ay hindi nangangailangan ng labanan.",
+      "Nauuna ang paghahanda sa pagkilos.",
+      "Ang ating mga paghuhusga ang humuhubog sa ating pagdurusa.",
+      "Hangarin na mangyari ang mga bagay ayon sa kanilang pagyayari.",
+      "Ang pinakamahusay na paghihiganti ay huwag tularan ang gumawa sa iyo ng masama.",
+      "Gawin ang tama kahit mahirap.",
+      "Kayang ukitin ng patak ng tubig ang bato.",
+      "Walang tagumpay kung walang pagsisikap.",
+      "Hindi na mababawi ang salitang nasabi."
     ],
     "nb": [
       "Uten selje og krossved finnes ikke Ukraina.",
@@ -1934,7 +2410,19 @@ window.SL_WISDOM_DATA = {
       "Utforsk ulike kunstarter.",
       "Lær veiene til ulike yrker.",
       "Vær oppmerksom selv på småting.",
-      "Gjør ingenting unyttig."
+      "Gjør ingenting unyttig.",
+      "Godta virkeligheten slik den er.",
+      "Gjør ikke nytelse til ditt eneste mål.",
+      "Kjenn deg selv og forstå motstanderen din.",
+      "Den beste seieren krever ingen kamp.",
+      "Forberedelse kommer før handling.",
+      "Våre vurderinger former lidelsen vår.",
+      "Ønsk at hendelser skjer slik de skjer.",
+      "Den beste hevnen er å ikke bli som den som har gjort deg vondt.",
+      "Gjør det rette, selv når det er vanskelig.",
+      "En vanndråpe uthuler steinen.",
+      "Uten innsats ingen resultater.",
+      "Et uttalt ord kan ikke tas tilbake."
     ],
     "da": [
       "Uden pil og kvalkved findes intet Ukraine.",
@@ -1982,7 +2470,19 @@ window.SL_WISDOM_DATA = {
       "Udforsk forskellige kunstarter.",
       "Lær forskellige fags veje at kende.",
       "Vær opmærksom selv på småting.",
-      "Gør intet unyttigt."
+      "Gør intet unyttigt.",
+      "Accepter virkeligheden, som den er.",
+      "Gør ikke nydelse til dit eneste mål.",
+      "Kend dig selv og forstå din modstander.",
+      "Den bedste sejr kræver ingen kamp.",
+      "Forberedelse går forud for handling.",
+      "Vores vurderinger former vores lidelse.",
+      "Ønsk, at begivenhederne sker, som de sker.",
+      "Den bedste hævn er ikke at blive som den, der gjorde dig ondt.",
+      "Gør det rigtige, selv når det er svært.",
+      "Vanddråben udhuler stenen.",
+      "Uden indsats ingen resultater.",
+      "Et udtalt ord kan ikke tages tilbage."
     ],
     "fi": [
       "Ilman pajua ja koiranheittä ei ole Ukrainaa.",
@@ -2030,7 +2530,19 @@ window.SL_WISDOM_DATA = {
       "Tutustu erilaisiin taiteisiin.",
       "Opi eri ammattien toimintatavat.",
       "Kiinnitä huomiota pieniinkin asioihin.",
-      "Älä tee mitään hyödytöntä."
+      "Älä tee mitään hyödytöntä.",
+      "Hyväksy todellisuus sellaisena kuin se on.",
+      "Älä tee nautinnosta ainoaa tavoitettasi.",
+      "Tunne itsesi ja ymmärrä vastustajasi.",
+      "Paras voitto ei vaadi taistelua.",
+      "Valmistautuminen edeltää toimintaa.",
+      "Arvostelmamme muovaavat kärsimystämme.",
+      "Toivo, että tapahtumat etenevät niin kuin ne etenevät.",
+      "Paras kosto on olla muuttumatta sellaiseksi kuin sinua vahingoittanut ihminen.",
+      "Tee oikein, vaikka se olisi vaikeaa.",
+      "Vesipisara kuluttaa kiven.",
+      "Ilman ponnistelua ei ole saavutuksia.",
+      "Sanottua sanaa ei voi ottaa takaisin."
     ],
     "sr": [
       "Без врбе и калине нема Украјине.",
@@ -2078,7 +2590,19 @@ window.SL_WISDOM_DATA = {
       "Упознај различите уметности.",
       "Учи путеве различитих заната.",
       "Обрати пажњу чак и на ситнице.",
-      "Не чини ништа бескорисно."
+      "Не чини ништа бескорисно.",
+      "Прихвати стварност онакву каква јесте.",
+      "Не чини задовољство својим јединим циљем.",
+      "Упознај себе и разуми противника.",
+      "Најбоља победа не захтева борбу.",
+      "Припрема претходи деловању.",
+      "Наши судови обликују нашу патњу.",
+      "Пожели да се догађаји одвијају онако како се одвијају.",
+      "Најбоља освета је да не постанеш попут онога ко ти је нанео неправду.",
+      "Чини оно што је исправно, чак и када је тешко.",
+      "Кап воде дуби камен.",
+      "Без труда нема достигнућа.",
+      "Изговорена реч не може се вратити."
     ],
     "en": [
       "Without willow and viburnum, there is no Ukraine.",
@@ -2126,7 +2650,19 @@ window.SL_WISDOM_DATA = {
       "Explore the various arts.",
       "Learn the ways of different professions.",
       "Pay attention even to small matters.",
-      "Do nothing useless."
+      "Do nothing useless.",
+      "Accept reality as it is.",
+      "Do not make pleasure your only goal.",
+      "Know yourself and understand your opponent.",
+      "The finest victory avoids a fight.",
+      "Preparation comes before action.",
+      "Our judgments shape our distress.",
+      "Wish for events to happen as they do.",
+      "The best revenge is not to become like the wrongdoer.",
+      "Do what is right, even when it is difficult.",
+      "A drop of water wears away a stone.",
+      "No pain, no gain.",
+      "A word spoken cannot be recalled."
     ],
     "uk": [
       "Без верби і калини нема України.",
@@ -2174,7 +2710,19 @@ window.SL_WISDOM_DATA = {
       "Пізнавай різні мистецтва.",
       "Вивчай шляхи різних ремесел.",
       "Звертай увагу навіть на дрібниці.",
-      "Не роби нічого марного."
+      "Не роби нічого марного.",
+      "Приймай дійсність такою, якою вона є.",
+      "Не роби задоволення своєю єдиною метою.",
+      "Пізнай себе та зрозумій супротивника.",
+      "Найкраща перемога не потребує боротьби.",
+      "Підготовка передує дії.",
+      "Наші судження формують наші переживання.",
+      "Бажай, щоб події відбувалися так, як вони відбуваються.",
+      "Найкраща помста — не уподібнюватися кривднику.",
+      "Роби те, що правильно, навіть коли це важко.",
+      "Крапля води камінь точить.",
+      "Без зусиль немає здобутків.",
+      "Сказаного слова не повернеш."
     ],
     "ru": [
       "Без вербы и калины нет Украины.",
@@ -2222,7 +2770,19 @@ window.SL_WISDOM_DATA = {
       "Познавай различные искусства.",
       "Изучай пути разных ремёсел.",
       "Обращай внимание даже на мелочи.",
-      "Не делай ничего бесполезного."
+      "Не делай ничего бесполезного.",
+      "Принимай действительность такой, какая она есть.",
+      "Не делай удовольствие своей единственной целью.",
+      "Познай себя и пойми противника.",
+      "Лучшая победа не требует борьбы.",
+      "Подготовка предшествует действию.",
+      "Наши суждения определяют наши переживания.",
+      "Желай, чтобы события происходили так, как они происходят.",
+      "Лучшая месть — не уподобляться обидчику.",
+      "Делай то, что правильно, даже когда это трудно.",
+      "Капля воды камень точит.",
+      "Без усилий нет достижений.",
+      "Сказанного слова не вернёшь."
     ]
   }
 };
