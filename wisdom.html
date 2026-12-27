@@ -24,7 +24,7 @@ header{box-sizing:border-box;max-width:100%;flex-wrap:wrap!important;gap:8px}hea
 #wisdom-language-current,.wisdom-language-option{display:flex;align-items:center;gap:9px;min-width:0}
 #wisdom-language-current bdi,.wisdom-language-option bdi{overflow-wrap:anywhere}
 .wisdom-language-flag{width:26px;height:19px;flex:0 0 26px;display:block;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px #ffffff40}
-#wisdom-language-list{position:fixed;top:var(--wisdom-lang-top,52px);left:var(--wisdom-lang-left,12px);width:260px;max-width:calc(100vw - 20px);max-height:var(--wisdom-lang-height,440px);overflow-y:auto;overscroll-behavior:contain;z-index:1600;background:#211a29;border:1px solid #d9b36e;border-radius:12px;padding:5px;box-shadow:0 9px 32px #000a,0 0 12px #d9b36e35;scrollbar-color:#b48b4b #211a29}
+#wisdom-language-list{position:fixed;top:var(--wisdom-lang-top,52px);left:var(--wisdom-lang-left,12px);width:var(--wisdom-lang-width,260px);max-width:calc(100vw - 20px);max-height:var(--wisdom-lang-height,440px);overflow-y:auto;overscroll-behavior:contain;z-index:25000;background:#211a29;border:1px solid #d9b36e;border-radius:12px;padding:5px;box-shadow:0 9px 32px #000a,0 0 12px #d9b36e35;scrollbar-color:#b48b4b #211a29}
 .wisdom-language-option{width:100%;min-height:38px;text-align:left;background:transparent;border:1px solid transparent;border-radius:7px;color:#fff0d5;padding:7px 8px;font:500 13px/1.3 system-ui,sans-serif;cursor:pointer}
 .wisdom-language-option bdi{flex:1}
 .wisdom-language-tick{color:#f8d486;visibility:hidden}
@@ -32,7 +32,7 @@ header{box-sizing:border-box;max-width:100%;flex-wrap:wrap!important;gap:8px}hea
 .wisdom-language-option[aria-pressed="true"] .wisdom-language-tick{visibility:visible}
 .wisdom-language-option:hover{background:#392c3b}
 #wisdom-language-trigger:focus-visible,.wisdom-language-option:focus-visible{outline:2px solid #ffe09b;outline-offset:1px}
-@media print{#wisdom-language-picker{display:none!important}}
+@media print{#wisdom-language-picker,#wisdom-language-list{display:none!important}}
 </style>
 <link rel="stylesheet" href="./sl-mobile-ui-v1.css" media="(max-width: 760px)">
 <script defer src="https://oleksandryurevych.github.io/sunlight-points/sun-presence.js?v=20261223-sun1"></script>
@@ -50,17 +50,31 @@ function mountWisdomLanguageFlags(){
  const root=el('div'),trigger=el('button'),current=el('span'),arrow=el('span',null,'▾'),list=el('div');
  root.id='wisdom-language-picker';root.hidden=true;trigger.id='wisdom-language-trigger';trigger.type='button';trigger.setAttribute('aria-expanded','false');trigger.setAttribute('aria-controls','wisdom-language-list');current.id='wisdom-language-current';arrow.setAttribute('aria-hidden','true');list.id='wisdom-language-list';list.hidden=true;list.dir='ltr';list.setAttribute('role','group');list.setAttribute('aria-label',select.getAttribute('aria-label')||'Language');
  const items=Array.from(select.options,o=>{const b=el('button','wisdom-language-option'),img=el('img','wisdom-language-flag'),label=el('bdi',null,g[o.value][0]),tick=el('span','wisdom-language-tick','✓');b.type='button';b.lang=o.value;img.src='data:image/svg+xml,'+encodeURIComponent(flags[o.value]);img.alt='';img.width=26;img.height=19;tick.setAttribute('aria-hidden','true');b.append(img,label,tick);list.append(b);return {b,code:o.value,img,label}});
- trigger.append(current,arrow);root.append(trigger,list);select.insertAdjacentElement('afterend',root);
+ trigger.append(current,arrow);root.append(trigger);select.insertAdjacentElement('afterend',root);
+ // Portal the menu out of the glowing/overflow-clipped header. Only the trigger stays in its original layout.
+ document.body.append(list);
  function sync(){const active=items.find(x=>x.code===select.value)||items[0];current.replaceChildren(active.img.cloneNode(true),active.label.cloneNode(true));trigger.setAttribute('aria-label',(select.getAttribute('aria-label')||'Language')+': '+active.label.textContent);items.forEach(x=>x.b.setAttribute('aria-pressed',String(x===active)))}
- function position(){const r=trigger.getBoundingClientRect(),w=Math.min(260,innerWidth-20),h=Math.min(440,Math.max(80,innerHeight-r.bottom-12));list.style.setProperty('--wisdom-lang-top',(r.bottom+6)+'px');list.style.setProperty('--wisdom-lang-left',Math.max(10,Math.min(r.left,innerWidth-w-10))+'px');list.style.setProperty('--wisdom-lang-height',h+'px')}
- function show(open,focus=false){list.hidden=!open;trigger.setAttribute('aria-expanded',String(open));arrow.textContent=open?'▴':'▾';if(open){position();const active=items.find(x=>x.code===select.value);if(active){active.b.scrollIntoView({block:'nearest'});if(focus)active.b.focus({preventScroll:true})}}}
+ function position(){
+  const r=trigger.getBoundingClientRect(),vv=window.visualViewport,margin=10,gap=6;
+  const viewLeft=vv?.offsetLeft||0,viewTop=vv?.offsetTop||0,viewWidth=vv?.width||document.documentElement.clientWidth||innerWidth,viewHeight=vv?.height||innerHeight;
+  const viewRight=viewLeft+viewWidth,viewBottom=viewTop+viewHeight;
+  const width=Math.max(1,Math.min(260,viewWidth-2*margin));
+  const below=Math.max(0,viewBottom-margin-r.bottom-gap),above=Math.max(0,r.top-gap-viewTop-margin),useAbove=below<280&&above>below;
+  const available=useAbove?above:below,height=Math.max(1,Math.min(440,viewHeight-2*margin,Math.max(available,Math.min(80,viewHeight-2*margin))));
+  const wantedTop=useAbove?r.top-gap-height:r.bottom+gap;
+  const left=Math.max(viewLeft+margin,Math.min(r.left,viewRight-width-margin)),top=Math.max(viewTop+margin,Math.min(wantedTop,viewBottom-height-margin));
+  list.style.setProperty('--wisdom-lang-width',width+'px');list.style.setProperty('--wisdom-lang-top',top+'px');list.style.setProperty('--wisdom-lang-left',left+'px');list.style.setProperty('--wisdom-lang-height',height+'px');
+ }
+ function reveal(button){const top=button.offsetTop,bottom=top+button.offsetHeight;if(top<list.scrollTop)list.scrollTop=top;else if(bottom>list.scrollTop+list.clientHeight)list.scrollTop=bottom-list.clientHeight}
+ function show(open,focus=false){list.hidden=!open;trigger.setAttribute('aria-expanded',String(open));arrow.textContent=open?'▴':'▾';if(open){position();const active=items.find(x=>x.code===select.value);if(active){reveal(active.b);if(focus)active.b.focus({preventScroll:true})}}}
  function choose(code){select.value=code;select.dispatchEvent(new Event('change',{bubbles:true}));sync();show(false);trigger.focus({preventScroll:true})}
  items.forEach(x=>x.b.addEventListener('click',()=>choose(x.code)));
  trigger.addEventListener('click',()=>show(list.hidden));
  select.addEventListener('change',sync);
- document.addEventListener('click',e=>{if(!list.hidden&&!root.contains(e.target))show(false)});
- root.addEventListener('keydown',e=>{if(e.key==='Escape'&&!list.hidden){e.preventDefault();show(false);trigger.focus();return}if(!['ArrowDown','ArrowUp','Home','End'].includes(e.key))return;e.preventDefault();if(list.hidden){show(true,true);return}const i=items.findIndex(x=>x.b===document.activeElement);const active=items.findIndex(x=>x.code===select.value);const j=e.key==='Home'?0:e.key==='End'?items.length-1:i<0?Math.max(0,active):(i+(e.key==='ArrowDown'?1:-1)+items.length)%items.length;items[j].b.focus();});
- window.addEventListener('resize',()=>{if(!list.hidden)position()});window.addEventListener('scroll',()=>{if(!list.hidden)position()},{passive:true});
+ document.addEventListener('click',e=>{if(!list.hidden&&!root.contains(e.target)&&!list.contains(e.target))show(false)});
+ function onKey(e){if(e.key==='Escape'&&!list.hidden){e.preventDefault();show(false);trigger.focus({preventScroll:true});return}if(!['ArrowDown','ArrowUp','Home','End'].includes(e.key))return;e.preventDefault();if(list.hidden){show(true,true);return}const i=items.findIndex(x=>x.b===document.activeElement);const active=items.findIndex(x=>x.code===select.value);const j=e.key==='Home'?0:e.key==='End'?items.length-1:i<0?Math.max(0,active):(i+(e.key==='ArrowDown'?1:-1)+items.length)%items.length;items[j].b.focus({preventScroll:true});reveal(items[j].b)}
+ root.addEventListener('keydown',onKey);list.addEventListener('keydown',onKey);
+ window.addEventListener('resize',()=>{if(!list.hidden)position()});window.addEventListener('scroll',()=>{if(!list.hidden)position()},{passive:true});window.visualViewport?.addEventListener('resize',()=>{if(!list.hidden)position()});window.visualViewport?.addEventListener('scroll',()=>{if(!list.hidden)position()});
  sync();root.hidden=false;select.hidden=true;
 }
 
