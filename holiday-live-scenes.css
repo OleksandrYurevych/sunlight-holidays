@@ -19,7 +19,7 @@ body>.holiday-scene-deck::after{
 @keyframes holiday-scene-drift{from{transform:scale(1)}to{transform:scale(1.035)}}
 body.holiday-scene-static>.holiday-scene-deck>img{animation:none!important;transition:none!important;transform:none}
 body.holiday-scene-hidden>.holiday-scene-deck>img{animation-play-state:paused!important}
-body.holiday-scene-ready>main>h1,body.holiday-scene-ready>main>div>small,body.holiday-scene-ready>main>#intro{
+body.holiday-scene-ready>main>h1,body.holiday-scene-ready>main>div>small,body.holiday-scene-ready>main>#intro,body.holiday-scene-ready>main>#status{
  text-shadow:0 2px 5px #100b1c,0 4px 18px #100b1cbb
 }
 body.holiday-scene-ready>main>#intro{
@@ -62,7 +62,7 @@ html body>header.sl-holiday-toolbar{
  box-sizing:border-box;overflow:visible!important
 }
 html body>header.sl-holiday-toolbar>.sl-titanium-ecg{
- background-size:120px 33px!important;background-repeat:repeat-x!important;
+ background-size:auto 34px!important;background-repeat:repeat-x!important;
  background-position-y:center!important;opacity:.66!important;pointer-events:none
 }
 html body>header.sl-holiday-toolbar>a:first-of-type{
@@ -120,7 +120,7 @@ html body>header.sl-holiday-toolbar :is(a,button):not([hidden]):focus-visible{ou
  html body>header.sl-holiday-toolbar>#sl-holiday-account{justify-content:center!important;gap:4px!important}
  html body>header.sl-holiday-toolbar :is(a:first-of-type,.sl-full-language-button,#sl-holiday-account button):not([hidden]){padding-inline:7px!important;font-size:12px!important}
  html.lp-signed-in body>header.sl-holiday-toolbar #sl-holiday-login:not([hidden]){font-size:0!important;padding:0!important}
- html body>header.sl-holiday-toolbar>.sl-titanium-ecg{background-size:112px 29px!important}
+ html body>header.sl-holiday-toolbar>.sl-titanium-ecg{background-size:auto 29px!important}
 }
 @media(prefers-reduced-motion:reduce){
  html body>header.sl-holiday-toolbar :is(button,a){transition:none!important}
