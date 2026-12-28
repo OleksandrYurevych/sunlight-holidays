@@ -1,0 +1,128 @@
+/* Site-local festive wallpaper gallery. All controls stay above the artwork. */
+body.sl-holiday-live-wallpaper{isolation:isolate;position:relative;min-height:100vh}
+body>.holiday-scene-deck{
+ position:fixed;inset:0;overflow:hidden;z-index:-1;pointer-events:none;
+ width:100%;height:100%;contain:layout paint;
+}
+body>.holiday-scene-deck>img{
+ position:absolute;inset:0;display:block;width:100%!important;height:100%!important;
+ margin:0!important;padding:0!important;border:0!important;border-radius:0!important;
+ object-fit:cover;object-position:50% 50%;opacity:0;filter:none!important;
+ transform:scale(1);transition:opacity 2s ease-in-out;will-change:opacity;
+}
+body>.holiday-scene-deck>img.is-visible{opacity:1;animation:holiday-scene-drift 56s linear both}
+body>.holiday-scene-deck::after{
+ content:"";position:absolute;inset:0;
+ background:radial-gradient(ellipse at 50% 28%,rgba(18,12,30,.44),rgba(14,10,24,.22) 64%,rgba(12,9,20,.16)),linear-gradient(0deg,rgba(13,9,23,.77),rgba(16,11,27,.22) 38%,rgba(14,9,25,.30));
+ pointer-events:none
+}
+@keyframes holiday-scene-drift{from{transform:scale(1)}to{transform:scale(1.035)}}
+body.holiday-scene-static>.holiday-scene-deck>img{animation:none!important;transition:none!important;transform:none}
+body.holiday-scene-hidden>.holiday-scene-deck>img{animation-play-state:paused!important}
+body.holiday-scene-ready>main>h1,body.holiday-scene-ready>main>div>small,body.holiday-scene-ready>main>#intro{
+ text-shadow:0 2px 5px #100b1c,0 4px 18px #100b1cbb
+}
+body.holiday-scene-ready>main>#intro{
+ display:table;max-width:min(91vw,680px);margin:12px auto 0;padding:7px 16px;
+ border-radius:14px;background:#160f23a8;color:#fff6e8;backdrop-filter:blur(2px)
+}
+body.holiday-scene-ready>main .cards>.card{
+ background:linear-gradient(145deg,rgba(45,30,48,.90),rgba(24,18,36,.82))!important;
+ border-color:#e0b66eaa;box-shadow:0 8px 22px #0e071650;
+ backdrop-filter:blur(4px)
+}
+@media(hover:hover){
+ body.holiday-scene-ready>main .cards>.card:is(a,[role=button]):hover{
+ background:linear-gradient(145deg,rgba(70,47,63,.94),rgba(36,23,47,.91))!important;
+ border-color:#ffe0a3;box-shadow:0 6px 24px #100b1d88,0 0 12px #e9b56530
+ }
+}
+body.holiday-scene-ready>main :is(#directory,#holiday-calendar):not([hidden]){
+ background:linear-gradient(155deg,rgba(24,18,37,.92),rgba(17,13,28,.89));
+ border:1px solid #c79c5c7e;border-radius:19px;
+ padding:18px;box-shadow:0 10px 28px #0e091788;
+}
+body.holiday-scene-ready>main #directory #todayHero{background-color:#211828d9}
+body.holiday-scene-ready>footer{color:#ffe8b7;text-shadow:0 2px 6px #120d20;position:relative}
+body.holiday-scene-ready>footer .holiday-artwork-credit{display:block;font-size:11px;letter-spacing:0;line-height:1.4;color:#f1dcb8;opacity:.9;margin-top:5px}
+@media(max-width:760px){
+ body>.holiday-scene-deck::after{background:linear-gradient(0deg,rgba(17,11,28,.72),rgba(18,13,30,.50) 48%,rgba(17,12,28,.36))}
+ body.holiday-scene-ready>main :is(#directory,#holiday-calendar):not([hidden]){padding:12px 9px;border-radius:14px}
+ body.holiday-scene-ready>main .cards>.card{backdrop-filter:none}
+}
+@media(prefers-reduced-motion:reduce){body>.holiday-scene-deck>img{transition:none;animation:none!important;transform:none}}
+
+/* Compact ECG toolbar with matching controls, local to this Holidays landing. */
+html body>header.sl-holiday-toolbar{
+ --holiday-control-height:36px;--holiday-control-border:rgba(224,183,105,.78);
+ --holiday-control-background:linear-gradient(150deg,rgba(42,32,51,.88),rgba(15,24,39,.90));
+ display:flex!important;align-items:center!important;justify-content:flex-end!important;
+ flex-wrap:wrap!important;gap:5px!important;max-width:100%!important;width:100%;
+ min-height:48px!important;padding:5px clamp(7px,1vw,16px)!important;
+ box-sizing:border-box;overflow:visible!important
+}
+html body>header.sl-holiday-toolbar>.sl-titanium-ecg{
+ background-size:120px 33px!important;background-repeat:repeat-x!important;
+ background-position-y:center!important;opacity:.66!important;pointer-events:none
+}
+html body>header.sl-holiday-toolbar>a:first-of-type{
+ margin-inline-end:auto!important;flex:0 1 auto!important;
+ max-width:min(100%,180px);text-decoration:none!important
+}
+html body>header.sl-holiday-toolbar>#sl-holiday-account{
+ display:inline-flex!important;align-items:center!important;justify-content:flex-end!important;
+ flex:0 1 auto!important;flex-wrap:wrap!important;gap:5px!important;margin:0!important;padding:0!important;
+ min-width:0!important;max-width:100%!important
+}
+html body>header.sl-holiday-toolbar .sl-full-language{flex:0 1 auto!important;max-width:100%;min-width:0}
+html body>header.sl-holiday-toolbar>a:first-of-type,
+html body>header.sl-holiday-toolbar .sl-full-language-button,
+html body>header.sl-holiday-toolbar #sl-holiday-account :is(button,[data-lp-status],[data-lp-vip-wallet]):not([hidden]),
+html body>header.sl-holiday-toolbar #sl-project-refresh-button:not([hidden]){
+ box-sizing:border-box!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ flex:0 1 auto!important;gap:5px!important;min-height:var(--holiday-control-height)!important;
+ height:auto!important;max-width:100%;margin:0;padding:5px 10px!important;
+ background:var(--holiday-control-background)!important;color:#f9e9bf!important;
+ border:1px solid var(--holiday-control-border)!important;border-radius:10px!important;
+ box-shadow:inset 0 1px 0 #ffe5b51c,0 2px 5px #0005!important;
+ font:650 12px/1.18 system-ui,"Noto Sans",sans-serif!important;
+ white-space:normal!important;overflow-wrap:anywhere!important;text-align:center;vertical-align:middle;
+ touch-action:manipulation;transition:border-color .2s,box-shadow .2s,filter .2s
+}
+html body>header.sl-holiday-toolbar .sl-full-language-button{max-width:min(100%,165px)!important}
+html body>header.sl-holiday-toolbar #sl-holiday-account :is(#sl-holiday-notice-button,#sl-radio-inbox-button):not([hidden]),
+html body>header.sl-holiday-toolbar #sl-project-refresh-button:not([hidden]){
+ min-width:var(--holiday-control-height)!important;height:var(--holiday-control-height)!important;
+ padding:0 6px!important;border-radius:50%!important;white-space:nowrap!important;
+ font-size:16px!important;line-height:1!important
+}
+html body>header.sl-holiday-toolbar #sl-project-refresh-button:not([hidden]){width:var(--holiday-control-height)!important;max-width:var(--holiday-control-height)!important;padding:0!important}
+html body>header.sl-holiday-toolbar #sl-project-refresh-button>span{font-size:21px!important}
+html body>header.sl-holiday-toolbar [data-lp-vip-wallet]:not([hidden]){
+ --holiday-control-background:linear-gradient(150deg,#44334bd9,#1d2136ec);
+ --holiday-control-border:#bda0d8bd;color:#f8e9ff!important
+}
+html body>header.sl-holiday-toolbar #sl-holiday-account :is(button,span,a)[hidden]{display:none!important}
+html.lp-signed-in body>header.sl-holiday-toolbar #sl-holiday-login:not([hidden]){
+ height:var(--holiday-control-height)!important;width:var(--holiday-control-height)!important;
+ min-width:var(--holiday-control-height)!important;max-width:var(--holiday-control-height)!important;
+ border-radius:10px!important;padding:0!important;font-size:0!important
+}
+html body>header.sl-holiday-toolbar :is(a,button):not([hidden]):focus-visible{outline:2px solid #ffe0a0!important;outline-offset:2px!important}
+@media(hover:hover){
+ html body>header.sl-holiday-toolbar :is(a:first-of-type,.sl-full-language-button,#sl-holiday-account button,#sl-project-refresh-button):not([hidden]):not(:disabled):hover{
+ border-color:#ffe0a0!important;box-shadow:0 0 9px #e7b85f50!important;filter:brightness(1.1)
+ }
+}
+@media(max-width:760px){
+ html body>header.sl-holiday-toolbar{--holiday-control-height:40px;gap:4px!important;padding:5px 6px!important;justify-content:center!important}
+ html body>header.sl-holiday-toolbar>a:first-of-type{margin-inline-end:0!important}
+ html body>header.sl-holiday-toolbar>#sl-holiday-account{justify-content:center!important;gap:4px!important}
+ html body>header.sl-holiday-toolbar :is(a:first-of-type,.sl-full-language-button,#sl-holiday-account button):not([hidden]){padding-inline:7px!important;font-size:12px!important}
+ html.lp-signed-in body>header.sl-holiday-toolbar #sl-holiday-login:not([hidden]){font-size:0!important;padding:0!important}
+ html body>header.sl-holiday-toolbar>.sl-titanium-ecg{background-size:112px 29px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ html body>header.sl-holiday-toolbar :is(button,a){transition:none!important}
+ html body>header.sl-holiday-toolbar>.sl-titanium-ecg{animation:none!important}
+}
