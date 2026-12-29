@@ -24,17 +24,26 @@ body.holiday-scene-ready>main>h1,body.holiday-scene-ready>main>div>small,body.ho
 }
 body.holiday-scene-ready>main>#intro{
  display:table;max-width:min(91vw,680px);margin:12px auto 0;padding:7px 16px;
- border-radius:14px;background:#160f23a8;color:#fff6e8;backdrop-filter:blur(2px)
+ border:1px solid #dfb66c80;border-radius:14px;background:rgba(22,15,35,.40);color:#ffe8b3;backdrop-filter:blur(1px);-webkit-backdrop-filter:blur(1px)
 }
 body.holiday-scene-ready>main .cards>.card{
- background:linear-gradient(145deg,rgba(45,30,48,.90),rgba(24,18,36,.82))!important;
- border-color:#e0b66eaa;box-shadow:0 8px 22px #0e071650;
- backdrop-filter:blur(4px)
+ background:linear-gradient(145deg,rgba(45,30,48,.32),rgba(24,18,36,.48))!important;
+ border:1px solid #e6bc6c!important;box-shadow:inset 0 1px 0 #ffe8b944,0 0 10px #efc06a28,0 5px 18px #0e071638;
+ backdrop-filter:blur(1px);-webkit-backdrop-filter:blur(1px);
+ transition:background .2s,border-color .2s,box-shadow .2s
 }
+body.holiday-scene-ready>main .cards>.card h2{
+ color:#ffe0a0;text-shadow:0 1px 2px #160b1b,1px 1px 3px #160b1b,-1px -1px 2px #160b1b,0 0 10px #e5ae5266;
+ overflow-wrap:anywhere
+}
+body.holiday-scene-ready>main .cards>.card.hc-active{
+ border-color:#ffdf91!important;box-shadow:inset 0 1px 0 #fff0b855,0 0 14px #e9bc6066,0 5px 18px #0e071638
+}
+body.holiday-scene-ready>main .cards>.card:focus-visible{outline:2px solid #ffe7b1;outline-offset:3px}
 @media(hover:hover){
  body.holiday-scene-ready>main .cards>.card:is(a,[role=button]):hover{
- background:linear-gradient(145deg,rgba(70,47,63,.94),rgba(36,23,47,.91))!important;
- border-color:#ffe0a3;box-shadow:0 6px 24px #100b1d88,0 0 12px #e9b56530
+ background:linear-gradient(145deg,rgba(70,47,63,.36),rgba(36,23,47,.48))!important;
+ border-color:#ffe9ae!important;box-shadow:0 6px 24px #100b1d55,0 0 16px #e9b56566
  }
 }
 body.holiday-scene-ready>main :is(#directory,#holiday-calendar):not([hidden]){
@@ -48,7 +57,7 @@ body.holiday-scene-ready>footer .holiday-artwork-credit{display:block;font-size:
 @media(max-width:760px){
  body>.holiday-scene-deck::after{background:linear-gradient(0deg,rgba(17,11,28,.72),rgba(18,13,30,.50) 48%,rgba(17,12,28,.36))}
  body.holiday-scene-ready>main :is(#directory,#holiday-calendar):not([hidden]){padding:12px 9px;border-radius:14px}
- body.holiday-scene-ready>main .cards>.card{backdrop-filter:none}
+ body.holiday-scene-ready>main .cards>.card{backdrop-filter:none;-webkit-backdrop-filter:none}
 }
 @media(prefers-reduced-motion:reduce){body>.holiday-scene-deck>img{transition:none;animation:none!important;transform:none}}
 
