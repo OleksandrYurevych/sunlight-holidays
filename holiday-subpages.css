@@ -1,0 +1,43 @@
+/* Festive gold-glass surfaces for greetings and wisdom, reusing the shared gallery. */
+body.holiday-subpage.holiday-scene-ready>main{
+ color:#fff1d5;
+}
+body.holiday-subpage.holiday-scene-ready>main :is(h1,.brand,#count){
+ color:#ffe0a0;
+ text-shadow:0 2px 6px #130b1c,0 0 14px #e4ab5655;
+}
+body.holiday-subpage.holiday-scene-ready>main :is(.greeting,.wisdom-card,.favorites-panel){
+ background:linear-gradient(145deg,rgba(36,23,43,.43),rgba(20,15,32,.60));
+ border:1px solid #e6bc6c;
+ box-shadow:inset 0 1px 0 #ffe8b92b,0 0 12px #e3b45a28,0 6px 20px #0e07163d;
+ backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);
+}
+body.holiday-subpage.holiday-scene-ready>main :is(.greeting p,.favorite-text,.image-panel label,#image-status,#wisdom-page-status,#wisdom-reward){
+ color:#fff0d5;text-shadow:0 1px 3px #130b1c,0 1px 6px #130b1caa;
+}
+body.holiday-subpage.holiday-scene-ready>main :is(.wisdom-card .original,.favorites-panel h2,.greeting a){
+ color:#ffe0a0;text-shadow:0 1px 2px #160b1b,1px 1px 3px #160b1b,0 0 10px #e5ae5270;
+}
+body.holiday-subpage.holiday-scene-ready>main :is(.greeting .actions button,.quote-copy,.favorite-star,.favorite-remove,.image-panel button:not(.image-primary),.image-panel select){
+ background:rgba(29,22,39,.50);
+ border-color:#e1b567;color:#ffe3aa;
+ box-shadow:inset 0 1px 0 #ffe6b51c;
+ text-shadow:0 1px 2px #150c1b;
+}
+body.holiday-subpage.holiday-scene-ready>main :is(.greeting .actions button.copied,.favorite-star[aria-pressed=true],.quote-copy[data-copied=true]){
+ background:rgba(104,70,27,.70);color:#fff0c6;border-color:#ffdb83;box-shadow:0 0 11px #f3c36466;
+}
+body.holiday-subpage.holiday-scene-ready>main .image-panel select option{background:#211a29;color:#ffe3aa}
+body.holiday-subpage.holiday-scene-ready>main .image-panel button:disabled{opacity:.48;cursor:default}
+body.holiday-subpage.holiday-scene-ready>main .image-panel #image-generate{background:linear-gradient(135deg,#ffe9ad,#c79a46);color:#211a29;text-shadow:none;box-shadow:0 0 12px #e5bd5555}
+@media(hover:hover){
+ body.holiday-subpage.holiday-scene-ready>main :is(.greeting .actions button,.quote-copy,.favorite-star,.favorite-remove,.image-panel button:not(.image-primary)):not(:disabled):hover{
+  border-color:#ffebaf;box-shadow:0 0 12px #edbf6a77;filter:brightness(1.12)
+ }
+}
+@media(max-width:760px){
+ body.holiday-subpage.holiday-scene-ready>main :is(.greeting,.wisdom-card,.favorites-panel){backdrop-filter:none;-webkit-backdrop-filter:none}
+}
+@media print{
+ body.holiday-subpage>.holiday-scene-deck{display:none!important}
+}
