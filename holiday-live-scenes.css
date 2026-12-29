@@ -135,3 +135,24 @@ html body>header.sl-holiday-toolbar :is(a,button):not([hidden]):focus-visible{ou
  html body>header.sl-holiday-toolbar :is(button,a){transition:none!important}
  html body>header.sl-holiday-toolbar>.sl-titanium-ecg{animation:none!important}
 }
+
+/* Mobile: quick circular actions first; navigation, language and role on the lower line. */
+.sl-holiday-toolbar-break{display:none!important}
+@media(max-width:760px){
+ html body>header.sl-holiday-toolbar{--holiday-control-height:38px;justify-content:center!important;align-content:center!important;gap:4px 6px!important;padding:6px 7px!important}
+ html body>header.sl-holiday-toolbar>#sl-holiday-account{display:contents!important}
+ html body>header.sl-holiday-toolbar>.sl-holiday-toolbar-break{display:block!important;flex:0 0 100%!important;height:0!important;margin:0!important;padding:0!important;order:5;pointer-events:none}
+ html body>header.sl-holiday-toolbar>#sl-project-refresh-button{order:1}
+ html body>header.sl-holiday-toolbar #sl-holiday-notice-button{order:2}
+ html body>header.sl-holiday-toolbar #sl-radio-inbox-button{order:3}
+ html.lp-signed-in body>header.sl-holiday-toolbar #sl-holiday-login:not([hidden]){order:4;border-radius:50%!important;min-width:38px!important;width:38px!important;max-width:38px!important;height:38px!important}
+ html body>header.sl-holiday-toolbar>a:first-of-type{order:6;flex:0 1 auto!important;max-width:min(42%,140px)!important;min-width:0!important;margin-inline-end:0!important;white-space:normal!important}
+ html body>header.sl-holiday-toolbar>:is(#lang,.sl-full-language){order:7;flex:0 1 auto!important;max-width:min(48%,155px)!important;min-width:0!important}
+ html body>header.sl-holiday-toolbar .sl-full-language-button{min-width:0!important;max-width:100%!important;padding-inline:7px!important;overflow-wrap:normal!important}
+ html body>header.sl-holiday-toolbar #sl-holiday-role-host{order:8;flex:0 1 auto!important;min-width:0!important;max-width:100%!important;gap:4px!important}
+ html body>header.sl-holiday-toolbar #sl-holiday-role-host:not([hidden]){display:inline-flex!important;justify-content:center!important}
+ html body>header.sl-holiday-toolbar #sl-holiday-role-host[hidden]{display:none!important}
+ html:not(.lp-signed-in) body>header.sl-holiday-toolbar #sl-holiday-login{order:9;max-width:100%!important}
+ html body>header.sl-holiday-toolbar #sl-holiday-account :is(button,span,a)[hidden]{display:none!important}
+ html body>header.sl-holiday-toolbar>.sl-titanium-ecg{position:absolute!important;inset:0;pointer-events:none}
+}
