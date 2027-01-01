@@ -9,7 +9,8 @@ const L=i=>(ui[locale()]||ui.en)[i];
 const storeKey='sl-holidays-language';
 function readLang(){try{return localStorage.getItem(storeKey)}catch(e){return null}}
 function storeLang(){try{localStorage.setItem(storeKey,locale())}catch(e){}}
-const selected=new URLSearchParams(location.search).get('lang')||readLang()||'en';
+const normalizeLocale=value=>{const raw=String(value||'').trim().toLowerCase().split('-')[0];const code=({ua:'uk',zh:'zh-Hans',no:'nb',tl:'fil',iw:'he'})[raw]||raw;return codes.includes(code)&&Object.hasOwn(ui,code)?code:'';};
+const selected=normalizeLocale(new URLSearchParams(location.search).get('lang'))||normalizeLocale(readLang())||'en';
 select.replaceChildren(...codes.map(code=>new Option(greetings[code][1]+' '+greetings[code][0],code)));
 select.value=ui[selected]?selected:'en';
 const sourceMaps=new Map(), machineMaps=new Map();
