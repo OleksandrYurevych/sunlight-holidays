@@ -5,8 +5,12 @@ self.onmessage=({data})=>{
  const year=data?.year;
  if(!Number.isInteger(year)||year<1900||year>2100){self.postMessage({error:'Invalid year'});return}
  try{
-  if(typeof self.Holidays!=='function')importScripts('https://cdn.jsdelivr.net/npm/date-holidays@3.37.0/dist/umd.min.js');
-  const Holidays=self.Holidays;
+  let Holidays=typeof self.Holidays==='function'?self.Holidays:self.Holidays?.default;
+  if(typeof Holidays!=='function'){
+   importScripts('./vendor/date-holidays-3.37.0/umd.min.js');
+   Holidays=typeof self.Holidays==='function'?self.Holidays:self.Holidays?.default;
+  }
+  if(typeof Holidays!=='function')throw new Error('Calendar constructor unavailable');
   const countries=new Holidays().getCountries('en');
   const rows=[],failed=[];
   for(const [code,country] of Object.entries(countries)){
